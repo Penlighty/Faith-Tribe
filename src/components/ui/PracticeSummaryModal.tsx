@@ -20,7 +20,7 @@ export interface PracticeSummaryModalProps {
 
 export const PracticeSummaryModal: React.FC<PracticeSummaryModalProps> = ({
   isOpen,
-  title = 'Practice Complete',
+  title = 'Game Complete',
   subtitle = "You tested your discernment on God's Word!",
   icon = '📜',
   score,
@@ -117,7 +117,7 @@ export const PracticeSummaryModal: React.FC<PracticeSummaryModalProps> = ({
             className="w-full"
             onClick={onExit}
           >
-            Exit Practice
+            Back to Games
           </Button>
         </div>
       </Card>

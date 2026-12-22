@@ -280,38 +280,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </Card>
       )}
 
-      {/* Hero Action Row: Host & Join */}
-      <div className="grid grid-cols-2 gap-3 sm:gap-4">
-        <button
-          type="button"
-          onClick={() => {
-            triggerHaptic('medium');
-            if (!isAuthenticated) {
-              setShowAuthModal(true);
-            } else {
-              setShowGamePicker(true);
-            }
-          }}
-          className="min-h-[54px] sm:min-h-[60px] px-3 sm:px-5 py-3.5 rounded-2xl bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:bg-[var(--primary-action-hover)] active:scale-[0.98] transition-all flex items-center justify-center gap-1.5 sm:gap-2.5 shadow-sm font-extrabold text-[13px] sm:text-base whitespace-nowrap cursor-pointer"
-        >
-          <Icon name="host" size={18} className="shrink-0 sm:w-5 sm:h-5" />
-          <span>Host Game</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => {
-            triggerHaptic('light');
-            onQuickJoin();
-          }}
-          className="min-h-[54px] sm:min-h-[60px] px-3 sm:px-5 py-3.5 rounded-2xl bg-[var(--surface-card)] text-[var(--on-container)] hover:bg-[var(--surface-container)] border border-[var(--border-tint)] active:scale-[0.98] transition-all flex items-center justify-center gap-1.5 sm:gap-2.5 shadow-xs font-extrabold text-[13px] sm:text-base whitespace-nowrap cursor-pointer"
-        >
-          <Icon name="join" size={18} className="shrink-0 sm:w-5 sm:h-5" />
-          <span>Join with Code</span>
-        </button>
-      </div>
-
-      {/* Sleek Daily Journey Banner */}
+      {/* Sleek Daily Journey Banner (Solo-first entry point) */}
       {onOpenJourneyPath && (
         <div
           onClick={onOpenJourneyPath}
@@ -469,6 +438,26 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
         )}
       </div>
+
+      {/* Subtle Multiplayer Hint */}
+      <button
+        type="button"
+        onClick={() => {
+          triggerHaptic('light');
+          onQuickJoin();
+        }}
+        className="w-full px-4 py-3 rounded-2xl bg-[var(--surface-container)]/70 hover:bg-[var(--surface-container)] border border-[var(--border-tint)] flex items-center justify-between gap-3 transition-colors cursor-pointer group"
+      >
+        <div className="flex items-center gap-2.5 min-w-0">
+          <span className="w-8 h-8 rounded-full bg-[var(--surface-card)] text-[var(--primary-action)] flex items-center justify-center shrink-0 border border-[var(--border-tint)]">
+            <Icon name="team" size={16} />
+          </span>
+          <span className="text-xs sm:text-sm font-semibold text-[var(--on-container-variant)] truncate">
+            Playing with a group? <strong className="text-[var(--on-container)]">Host or join a game</strong>
+          </span>
+        </div>
+        <Icon name="arrow-right" size={15} className="text-[var(--on-container-variant)] group-hover:text-[var(--primary-action)] group-hover:translate-x-0.5 transition-all shrink-0" />
+      </button>
 
       {/* Game Selector Modal for Hosting */}
       <SelectGameModal

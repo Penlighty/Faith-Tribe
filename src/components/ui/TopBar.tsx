@@ -26,7 +26,7 @@ export interface TopBarProps {
 const NAV_ITEMS: { id: NavTabId; label: string; icon: IconName }[] = [
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'path', label: 'Journey', icon: 'star' },
-  { id: 'play', label: 'Join', icon: 'play' },
+  { id: 'play', label: 'Play', icon: 'play' },
   { id: 'games', label: 'Games', icon: 'games' },
   { id: 'tribe', label: 'Fellowship', icon: 'team' },
 ];

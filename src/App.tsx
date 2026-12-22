@@ -181,7 +181,7 @@ const AppContent: React.FC = () => {
                 : currentView === 'settings'
                 ? 'Settings'
                 : currentView === 'join'
-                ? 'Join Session'
+                ? 'Multiplayer'
                 : currentView === 'tribe'
                 ? 'Fellowship Tribe'
                 : 'Faith Tribe'
@@ -198,7 +198,10 @@ const AppContent: React.FC = () => {
             {currentView === 'home' && (
               <HomeScreen
                 onSelectGame={handleSelectGame}
-                onQuickJoin={() => setCurrentView('join')}
+                onQuickJoin={() => {
+                  setCurrentView('join');
+                  setActiveNavTab('play');
+                }}
                 onOpenJourneyPath={() => {
                   setCurrentView('path');
                   setActiveNavTab('path');
@@ -265,8 +268,11 @@ const AppContent: React.FC = () => {
                     window.history.replaceState({}, document.title, window.location.pathname);
                   }
                   setCurrentView('home');
+                  setActiveNavTab('home');
                 }}
                 onJoined={() => setCurrentView('lobby')}
+                onHostGame={(id) => handleHostSession(id, 'individuals')}
+                onHostSession={handleHostSession}
               />
             )}
 

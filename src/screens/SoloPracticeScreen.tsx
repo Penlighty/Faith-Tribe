@@ -331,7 +331,7 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
           className="flex items-center gap-1.5 text-sm font-semibold text-[var(--on-container-variant)] hover:text-[var(--on-container)] transition-colors cursor-pointer"
         >
           <span>←</span>
-          <span>Practice Hub</span>
+          <span>Back to Games</span>
         </button>
 
         <div className="flex items-center gap-3">
@@ -463,7 +463,7 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title={currentLevel === 4 && levelProgress >= currentTarget ? "Mastery Achieved! 👑" : "Practice Complete"}
+        title={currentLevel === 4 && levelProgress >= currentTarget ? "Mastery Achieved! 👑" : "Game Complete"}
         subtitle="You tested your discernment on God's Word!"
         icon="📜"
         score={score}
@@ -715,7 +715,7 @@ const WhoSaidSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => vo
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You recognized the voices of prophets, apostles, and kings!"
         icon="🗣️"
         score={score}
@@ -1020,7 +1020,7 @@ const TestamentSortSoloPractice: React.FC<{ onBack: () => void; onDirectExit: ()
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You sorted the sacred treasures of the Old and New Testaments!"
         icon="⚖️"
         score={score}
@@ -1264,7 +1264,7 @@ const FakeAProverbSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You discerned true biblical wisdom from worldly wit!"
         icon="🕊️"
         score={score}
@@ -1501,7 +1501,7 @@ const TaresSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => void
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You guarded the wheat and rooted out the deceptive tares!"
         icon="🌾"
         score={score}
@@ -1740,7 +1740,7 @@ const HotCoalSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => vo
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You stood firm under the altar fire of the Sanctuary!"
         icon="🔥"
         score={score}
@@ -1886,7 +1886,7 @@ const SearchTheScripturesSoloPractice: React.FC<{
 
       <PracticeSummaryModal
         isOpen={showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You searched the scriptures and uncovered sacred truth!"
         icon="🔍"
         score={score}
@@ -2138,7 +2138,7 @@ const FourSignsSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You decoded the prophetic signs across holy scripture!"
         icon="🧩"
         score={score}
@@ -2471,7 +2471,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You transcribed the sacred words of the biblical manuscripts!"
         icon="✍️"
         score={score}

@@ -63,15 +63,15 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
         {/* Heading */}
         <div className="flex flex-col gap-1.5 px-2">
           <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--on-container-variant)]">
-            {isMultiplayer ? 'Active Multiplayer Session' : 'Solo Practice In Progress'}
+            {isMultiplayer ? 'Active Multiplayer Session' : 'Game In Progress'}
           </span>
           <h2 className="text-2xl font-black text-[var(--on-container)]">
-            {isMultiplayer ? 'Leave Multiplayer Game?' : 'End Practice Game?'}
+            {isMultiplayer ? 'Leave Multiplayer Game?' : 'Leave Game?'}
           </h2>
           <p className="text-sm font-medium text-[var(--on-container-variant)] leading-relaxed mt-1">
             {isMultiplayer
               ? 'Leaving now will remove you from this game. Other players in the room will continue playing without you.'
-              : 'Leaving now will end your practice session and discard your current score and streak.'}
+              : 'Leaving now will end your current game and discard your score and streak.'}
           </p>
         </div>
 
