@@ -1,0 +1,502 @@
+{
+  "puzzles": [
+    {
+      "id": "creation-eden",
+      "title": "Creation & Eden",
+      "subtitle": "In the beginning, God created the heavens and the earth.",
+      "scripture": "Genesis 1\u20139",
+      "difficulty": "Easy",
+      "rows": 8,
+      "cols": 9,
+      "entries": [
+        {
+          "word": "ARK",
+          "clue": "Vessel that saved a family from the flood",
+          "ref": "Genesis 6:14",
+          "row": 5,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "NOAH",
+          "clue": "Builder of the great ark",
+          "ref": "Genesis 6:14",
+          "row": 3,
+          "col": 2,
+          "dir": "down"
+        },
+        {
+          "word": "GENESIS",
+          "clue": "First book of the Bible",
+          "ref": "Genesis 1:1",
+          "row": 3,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "LIGHT",
+          "clue": "God's very first spoken creation",
+          "ref": "Genesis 1:3",
+          "row": 1,
+          "col": 0,
+          "dir": "down"
+        },
+        {
+          "word": "SEVEN",
+          "clue": "Day on which God rested",
+          "ref": "Genesis 2:2",
+          "row": 3,
+          "col": 6,
+          "dir": "down"
+        },
+        {
+          "word": "DOVE",
+          "clue": "Bird sent out by Noah after the rain",
+          "ref": "Genesis 8:8",
+          "row": 0,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "EVE",
+          "clue": "Mother of all the living",
+          "ref": "Genesis 3:20",
+          "row": 4,
+          "col": 6,
+          "dir": "across"
+        },
+        {
+          "word": "EDEN",
+          "clue": "Garden where God placed Adam and Eve",
+          "ref": "Genesis 2:8",
+          "row": 7,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "ADAM",
+          "clue": "The first man formed from dust",
+          "ref": "Genesis 2:7",
+          "row": 0,
+          "col": 2,
+          "dir": "across"
+        }
+      ]
+    },
+    {
+      "id": "exodus-sinai",
+      "title": "Exodus & Sinai",
+      "subtitle": "Deliverance from bondage and the covenant at the mountain.",
+      "scripture": "Exodus 3\u201320",
+      "difficulty": "Easy",
+      "rows": 8,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "AARON",
+          "clue": "Moses' brother and first high priest",
+          "ref": "Exodus 28:1",
+          "row": 5,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "MIRIAM",
+          "clue": "Sister of Moses who sang with a timbrel",
+          "ref": "Exodus 15:20",
+          "row": 1,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "SINAI",
+          "clue": "Mountain where the Ten Commandments were given",
+          "ref": "Exodus 19:20",
+          "row": 2,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "SEA",
+          "clue": "Red ___ parted by the power of God",
+          "ref": "Exodus 14:21",
+          "row": 0,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "MANNA",
+          "clue": "Bread from heaven in the wilderness",
+          "ref": "Exodus 16:15",
+          "row": 3,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "MOSES",
+          "clue": "Prophet who led Israel out of Egypt",
+          "ref": "Exodus 3:10",
+          "row": 3,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "LAW",
+          "clue": "Covenant instructions inscribed on stone",
+          "ref": "Exodus 24:12",
+          "row": 7,
+          "col": 4,
+          "dir": "across"
+        },
+        {
+          "word": "STAFF",
+          "clue": "Shepherd's rod turned into a serpent",
+          "ref": "Exodus 4:2",
+          "row": 0,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "EGYPT",
+          "clue": "Land of bondage from which Israel fled",
+          "ref": "Exodus 12:41",
+          "row": 3,
+          "col": 8,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "kings-prophets",
+      "title": "Kings & Prophets",
+      "subtitle": "Voices of courage, psalms, and wisdom across Israel.",
+      "scripture": "1 Samuel \u2013 Daniel",
+      "difficulty": "Medium",
+      "rows": 10,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "ELIJAH",
+          "clue": "Prophet who called down fire on Carmel",
+          "ref": "1 Kings 18:38",
+          "row": 3,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "DAVID",
+          "clue": "Shepherd boy who defeated Goliath",
+          "ref": "1 Samuel 17:50",
+          "row": 0,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "HARP",
+          "clue": "Instrument David played for King Saul",
+          "ref": "1 Samuel 16:23",
+          "row": 2,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "JONAH",
+          "clue": "Prophet swallowed by a great fish",
+          "ref": "Jonah 1:17",
+          "row": 1,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "PSALM",
+          "clue": "A sacred song or hymn of praise",
+          "ref": "Psalm 23:1",
+          "row": 5,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "SOLOMON",
+          "clue": "Wisest king who built the Temple",
+          "ref": "1 Kings 3:12",
+          "row": 1,
+          "col": 9,
+          "dir": "down"
+        },
+        {
+          "word": "ESTHER",
+          "clue": "Brave queen who saved her people",
+          "ref": "Esther 4:14",
+          "row": 3,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "TEMPLE",
+          "clue": "House of God built in Jerusalem",
+          "ref": "1 Kings 6:1",
+          "row": 7,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "DANIEL",
+          "clue": "Faithful exile spared in the lions' den",
+          "ref": "Daniel 6:22",
+          "row": 4,
+          "col": 7,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "life-of-jesus",
+      "title": "Life of Jesus",
+      "subtitle": "The Gospels, miracles, parables, and resurrection.",
+      "scripture": "Matthew \u2013 John",
+      "difficulty": "Medium",
+      "rows": 10,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "PARABLE",
+          "clue": "Earthly story with a heavenly meaning",
+          "ref": "Matthew 13:34",
+          "row": 4,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "JESUS",
+          "clue": "Name meaning 'The Lord saves'",
+          "ref": "Matthew 1:21",
+          "row": 3,
+          "col": 8,
+          "dir": "down"
+        },
+        {
+          "word": "GALILEE",
+          "clue": "Sea where Jesus calmed the storm",
+          "ref": "Mark 4:39",
+          "row": 3,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "TOMB",
+          "clue": "Empty place on Resurrection morning",
+          "ref": "Luke 24:3",
+          "row": 1,
+          "col": 6,
+          "dir": "down"
+        },
+        {
+          "word": "CROSS",
+          "clue": "Wooden instrument of redemption",
+          "ref": "John 19:17",
+          "row": 7,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "BREAD",
+          "clue": "Jesus called Himself the ___ of Life",
+          "ref": "John 6:35",
+          "row": 9,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "NAZARETH",
+          "clue": "Hometown where Jesus grew up",
+          "ref": "Luke 2:39",
+          "row": 1,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "MARY",
+          "clue": "Mother of Jesus, blessed among women",
+          "ref": "Luke 1:30",
+          "row": 0,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "LAMB",
+          "clue": "John called Jesus the ___ of God",
+          "ref": "John 1:29",
+          "row": 6,
+          "col": 1,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "apostles-epistles",
+      "title": "Apostles & Epistles",
+      "subtitle": "The early church, missionary journeys, and letters of grace.",
+      "scripture": "Acts \u2013 Jude",
+      "difficulty": "Hard",
+      "rows": 9,
+      "cols": 9,
+      "entries": [
+        {
+          "word": "GRACE",
+          "clue": "Unmerited favor of God through Christ",
+          "ref": "Ephesians 2:8",
+          "row": 0,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "ANTIOCH",
+          "clue": "City where believers were first called Christians",
+          "ref": "Acts 11:26",
+          "row": 0,
+          "col": 4,
+          "dir": "down"
+        },
+        {
+          "word": "FAITH",
+          "clue": "Confidence in what we hope for",
+          "ref": "Hebrews 11:1",
+          "row": 6,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "PAUL",
+          "clue": "Apostle to the Gentiles who wrote 13 letters",
+          "ref": "Romans 11:13",
+          "row": 5,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "TIMOTHY",
+          "clue": "Young pastor mentored by Paul",
+          "ref": "1 Timothy 1:2",
+          "row": 2,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "ROMANS",
+          "clue": "Paul's letter explaining justification by faith",
+          "ref": "Romans 1:16",
+          "row": 4,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "PETER",
+          "clue": "Fisherman apostle given the keys",
+          "ref": "Matthew 16:19",
+          "row": 0,
+          "col": 0,
+          "dir": "down"
+        },
+        {
+          "word": "LUKE",
+          "clue": "Beloved physician who wrote a Gospel and Acts",
+          "ref": "Colossians 4:14",
+          "row": 8,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "ACTS",
+          "clue": "Book recording the birth of the Church",
+          "ref": "Acts 2:1",
+          "row": 4,
+          "col": 6,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "armor-promises",
+      "title": "Armor & Promises",
+      "subtitle": "Stand firm in the spiritual armor and hope of Scripture.",
+      "scripture": "Ephesians 6 & Galatians 5",
+      "difficulty": "Hard",
+      "rows": 10,
+      "cols": 9,
+      "entries": [
+        {
+          "word": "SHIELD",
+          "clue": "Armor piece that extinguishes flaming arrows",
+          "ref": "Ephesians 6:16",
+          "row": 4,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "HELMET",
+          "clue": "Armor piece representing salvation",
+          "ref": "Ephesians 6:17",
+          "row": 4,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "LOVE",
+          "clue": "Greatest of faith, hope, and ___",
+          "ref": "1 Corinthians 13:13",
+          "row": 4,
+          "col": 4,
+          "dir": "down"
+        },
+        {
+          "word": "PEACE",
+          "clue": "Readiness of the gospel fitted on the feet",
+          "ref": "Ephesians 6:15",
+          "row": 7,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "HOPE",
+          "clue": "An anchor for the soul, firm and secure",
+          "ref": "Hebrews 6:19",
+          "row": 4,
+          "col": 7,
+          "dir": "down"
+        },
+        {
+          "word": "TRUTH",
+          "clue": "Belt buckled around the waist",
+          "ref": "Ephesians 6:14",
+          "row": 9,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "SWORD",
+          "clue": "The Word of God is the ___ of the Spirit",
+          "ref": "Ephesians 6:17",
+          "row": 0,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "CROWN",
+          "clue": "Prize of righteousness for the faithful",
+          "ref": "2 Timothy 4:8",
+          "row": 1,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "JOY",
+          "clue": "Strength of the Lord and fruit of the Spirit",
+          "ref": "Nehemiah 8:10",
+          "row": 5,
+          "col": 6,
+          "dir": "across"
+        }
+      ]
+    }
+  ]
+}

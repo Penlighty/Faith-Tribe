@@ -11,9 +11,17 @@
     "test": "vitest run",
     "seed:db": "tsx scripts/seed-firebase.ts",
     "design:build": "tsx scripts/gen-theme.ts && tsx scripts/gen-shapes.ts",
-    "design:check": "tsx scripts/check-contrast.ts"
+    "design:check": "tsx scripts/check-contrast.ts",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:build": "npm run build && npx cap sync android && cd android && ./gradlew assembleDebug"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3",
     "@supabase/supabase-js": "^2.118.0",
     "autoprefixer": "^10.6.1",
     "canvas-confetti": "^1.9.4",
@@ -29,6 +37,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
     "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.18",

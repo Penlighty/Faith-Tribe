@@ -20,6 +20,12 @@ import { ErrorBoundary } from './components/ui/ErrorBoundary';
 import { DisconnectedOverlay } from './components/session/DisconnectedOverlay';
 import { PlayMode, ConnectionMode, HotspotInfo } from './engine/types';
 import { syncAllGamesContent } from './engine/services/gameDataService';
+import {
+  syncNativeStatusBar,
+  hideNativeSplashScreen,
+  registerAndroidBackButton,
+} from './engine/services/nativeAndroid';
+import { SplashIntro } from './components/ui/SplashIntro';
 
 // Initialize launch games once
 registerLaunchGames();
@@ -54,7 +60,38 @@ const AppContent: React.FC = () => {
     reconnect,
     isHost,
   } = useSession();
-  const { setPaletteKey } = useTheme();
+  const { setPaletteKey, isDark } = useTheme();
+
+  // Sync native Android status bar color with active Light/Dark theme
+  useEffect(() => {
+    syncNativeStatusBar(isDark);
+  }, [isDark]);
+
+  // Hide native splash screen once mounted
+  useEffect(() => {
+    hideNativeSplashScreen();
+  }, []);
+
+  // Native Android hardware back button handling
+  useEffect(() => {
+    return registerAndroidBackButton(() => {
+      if (currentView === 'game_detail') {
+        setCurrentView('home');
+        setActiveNavTab('home');
+        return true;
+      }
+      if (currentView === 'solo_practice') {
+        setCurrentView('game_detail');
+        return true;
+      }
+      if (currentView === 'join' || currentView === 'path' || currentView === 'tribe' || currentView === 'settings') {
+        setCurrentView('home');
+        setActiveNavTab('home');
+        return true;
+      }
+      return false;
+    });
+  }, [currentView]);
 
   // Watch snapshot status to transition in-game and leaderboard automatically
   useEffect(() => {
@@ -319,6 +356,7 @@ export const App: React.FC = () => {
       <AuthProvider>
         <TribeProvider>
           <SessionProvider>
+            <SplashIntro />
             <AppContent />
           </SessionProvider>
         </TribeProvider>
