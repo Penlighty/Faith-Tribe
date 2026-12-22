@@ -1984,13 +1984,12 @@ function buildTenChronicleQuestions(
   // 3. Four Signs Puzzle (Draw from 100 unique puzzles)
   if (allFourSignsPuzzles && allFourSignsPuzzles.length > 0) {
     const fsP = allFourSignsPuzzles[(dayNumber - 1) % allFourSignsPuzzles.length];
-    const cleanedClues = fsP.clues.map((c) => c.replace(/^[iw]:/, ''));
     addUnique({
-      prompt: `Four Signs: What sacred person, place, or event do these 4 clues describe: ${cleanedClues.join(' • ')}?`,
-      speechText: `Four signs: ${cleanedClues.join(', ')}!`,
+      prompt: 'Four Signs: What sacred person, place, or event do these 4 signs describe?',
+      speechText: '',
       category: 'Four Signs',
       questionType: 'four-signs',
-      fourSignsClues: cleanedClues,
+      fourSignsClues: fsP.clues,
       options: [fsP.answer, ...fsP.distractors].sort(() => 0.5 - Math.random()),
       answer: fsP.answer,
       ref: fsP.ref,
