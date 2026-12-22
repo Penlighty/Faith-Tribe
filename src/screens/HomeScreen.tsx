@@ -87,6 +87,7 @@ export const GAME_SEARCH_KEYWORDS: Record<string, string[]> = {
   'scribes-tiles': ['scribe', 'scribes', 'tiles', 'letters', 'anagram', 'word', 'spelling', 'unscramble', 'crossword', 'parchment'],
   'bible-or-not': ['bible or not', 'bible', 'scripture', 'flashcard', 'swipe', 'myth', 'proverb', 'saying', 'in the bible', 'not in the bible', 'cards', 'quote'],
   'search-the-scriptures': ['search', 'scriptures', 'word search', 'grid', 'letters', 'puzzle', 'find', 'hidden', 'word', 'john 5:39', 'theme'],
+  'bible-crossword': ['crossword', 'bible crossword', 'puzzle', 'grid', 'across', 'down', 'clues', 'words', 'scripture', 'letters'],
   'blueprint-from-the-mountain': ['blueprint', 'mountain', 'tabernacle', 'architecture', 'dimensions', 'exodus', 'ark'],
   'one-accord': ['accord', 'unity', 'harmony', 'acts', 'scripture', 'co-op', 'team'],
   'six-degrees-of-abraham': ['abraham', 'genealogy', 'degrees', 'covenant', 'generations', 'lineage', 'family tree'],

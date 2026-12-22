@@ -25,6 +25,7 @@ import {
   hideNativeSplashScreen,
   registerAndroidBackButton,
 } from './engine/services/nativeAndroid';
+import { SplashIntro } from './components/ui/SplashIntro';
 
 // Initialize launch games once
 registerLaunchGames();
@@ -355,6 +356,7 @@ export const App: React.FC = () => {
       <AuthProvider>
         <TribeProvider>
           <SessionProvider>
+            <SplashIntro />
             <AppContent />
           </SessionProvider>
         </TribeProvider>

@@ -31,6 +31,7 @@ import { HotCoalCategory } from '../games/hot-coal/types';
 import { getPassageDifficulty } from '../games/tares-among-the-wheat/reducer';
 import { ShelfRushPlayerView } from '../games/shelf-rush/PlayerView';
 import { SearchTheScripturesPlayerView } from '../games/search-the-scriptures/PlayerView';
+import { BibleCrosswordSoloView } from '../games/bible-crossword/SoloView';
 import { recordSoloPracticeScore } from '../theme/gamifiedTokens';
 
 
@@ -93,7 +94,8 @@ export const SoloPracticeScreen: React.FC<SoloPracticeScreenProps> = ({ gameId, 
       {gameId === 'tares-among-the-wheat' && <TaresSoloPractice onBack={handleRequestExit} onDirectExit={onBack} endTrigger={intentionalEndTrigger} />}
       {gameId === 'hot-coal' && <HotCoalSoloPractice onBack={handleRequestExit} onDirectExit={onBack} endTrigger={intentionalEndTrigger} />}
       {gameId === 'fake-a-proverb' && <FakeAProverbSoloPractice onBack={handleRequestExit} onDirectExit={onBack} endTrigger={intentionalEndTrigger} />}
-      {!['bible-or-not', 'four-signs', 'scribes-tiles', 'who-said', 'testament-sort', 'shelf-rush', 'search-the-scriptures', 'tares-among-the-wheat', 'hot-coal', 'fake-a-proverb'].includes(gameId) && (
+      {gameId === 'bible-crossword' && <BibleCrosswordSoloView onBack={onBack} />}
+      {!['bible-or-not', 'four-signs', 'scribes-tiles', 'who-said', 'testament-sort', 'shelf-rush', 'search-the-scriptures', 'tares-among-the-wheat', 'hot-coal', 'fake-a-proverb', 'bible-crossword'].includes(gameId) && (
         <FakeAProverbSoloPractice onBack={handleRequestExit} onDirectExit={onBack} endTrigger={intentionalEndTrigger} />
       )}
 
