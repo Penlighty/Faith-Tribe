@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Faith Tribe</string>
+    <string name="title_activity_main">Faith Tribe</string>
+    <string name="package_name">app.faithtribe.games</string>
+    <string name="custom_url_scheme">app.faithtribe.games</string>
+</resources>
