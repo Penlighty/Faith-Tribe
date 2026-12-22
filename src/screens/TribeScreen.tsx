@@ -58,7 +58,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
     return (
       <div className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-28 pt-4 sm:pt-8 flex flex-col gap-6">
         <div className="text-center flex flex-col items-center gap-3">
-          <div className="w-16 h-16 rounded-3xl bg-[var(--surface-container-high)] text-[var(--primary-action)] flex items-center justify-center text-3xl shadow-expressive">
+          <div className="w-16 h-16 rounded-2xl bg-[var(--surface-container-high)] text-[var(--primary-action)] flex items-center justify-center text-3xl shadow-expressive">
             <Icon name="tribe" size={32} />
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-[var(--on-container)]">
@@ -749,7 +749,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
           <Card
             variant="elevated"
             padding="lg"
-            className="w-full max-w-sm bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-4"
+            className="w-full max-w-sm bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-4"
           >
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-black text-[var(--on-container)]">

@@ -127,7 +127,7 @@ export const HostSessionModal: React.FC<HostSessionModalProps> = ({
         <Card
           variant="elevated"
           padding="lg"
-          className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-5 text-center items-center relative"
+          className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-5 text-center items-center relative"
         >
           <button
             onClick={() => {
@@ -201,7 +201,7 @@ export const HostSessionModal: React.FC<HostSessionModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-4 relative overflow-hidden animate-scaleUp max-h-[90vh] overflow-y-auto"
+        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-4 relative overflow-hidden animate-scaleUp max-h-[90vh] overflow-y-auto"
       >
         {/* Top Header with step progress */}
         <div className="flex items-start justify-between gap-4 border-b border-[var(--border-tint)]/60 pb-3">

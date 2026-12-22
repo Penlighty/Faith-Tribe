@@ -164,7 +164,7 @@ export const StreakMilestoneModal: React.FC<StreakMilestoneModalProps> = ({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-sm rounded-3xl p-6 sm:p-8 text-center flex flex-col items-center gap-4 relative overflow-hidden shadow-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] text-[var(--on-container)] cursor-default animate-scaleUp"
+        className="w-full max-w-sm rounded-2xl p-6 sm:p-8 text-center flex flex-col items-center gap-4 relative overflow-hidden shadow-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] text-[var(--on-container)] cursor-default animate-scaleUp"
       >
         {/* Subtle warm sanctuary aura */}
         <div
@@ -179,7 +179,7 @@ export const StreakMilestoneModal: React.FC<StreakMilestoneModalProps> = ({
 
         {/* Animated Icon / Badge */}
         <div className="relative my-2 z-10">
-          <div className="w-20 h-20 rounded-3xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center select-none border border-[var(--accent-secondary)]/30 shadow-sm">
+          <div className="w-20 h-20 rounded-2xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center select-none border border-[var(--accent-secondary)]/30 shadow-sm">
             <Icon name={milestone.icon} size={42} />
           </div>
           <div className="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] font-black text-xs font-mono shadow-sm">

@@ -38,7 +38,7 @@ export const SelectGameModal: React.FC<SelectGameModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-2xl bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-3.5 relative overflow-hidden animate-scaleUp max-h-[90vh]"
+        className="w-full max-w-2xl bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-3.5 relative overflow-hidden animate-scaleUp max-h-[90vh]"
       >
         {/* Close Button */}
         <button

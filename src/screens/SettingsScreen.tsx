@@ -211,7 +211,7 @@ export const SettingsScreen: React.FC = () => {
                   soundManager.playChime(soundEnabled);
                   triggerHaptic('light');
                 }}
-                className="px-3 py-1 rounded-full text-[11px] font-bold bg-[var(--surface-card)] hover:bg-[var(--primary-action)] hover:text-[var(--primary-action-text)] transition-colors cursor-pointer border border-[var(--border-tint)] flex items-center gap-1"
+                className="h-9 px-3.5 rounded-full text-[11px] font-bold bg-[var(--surface-card)] hover:bg-[var(--primary-action)] hover:text-[var(--primary-action-text)] transition-colors cursor-pointer border border-[var(--border-tint)] flex items-center gap-1.5 whitespace-nowrap"
               >
                 <span>Test Chime</span>
                 <Icon name="sound-on" size={13} />

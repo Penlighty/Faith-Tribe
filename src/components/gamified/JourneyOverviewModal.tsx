@@ -79,7 +79,7 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/60 backdrop-blur-md animate-fadeIn">
-      <div className="w-full max-w-2xl max-h-[92vh] bg-[var(--surface-card)] rounded-3xl shadow-2xl border border-[var(--border-tint)] flex flex-col overflow-hidden select-none">
+      <div className="w-full max-w-2xl max-h-[92vh] bg-[var(--surface-card)] rounded-2xl shadow-2xl border border-[var(--border-tint)] flex flex-col overflow-hidden select-none">
         {/* Header */}
         <div className="p-4 sm:p-5 border-b border-[var(--border-tint)] flex items-center justify-between bg-[var(--surface-container)]">
           <div className="flex items-center gap-3">

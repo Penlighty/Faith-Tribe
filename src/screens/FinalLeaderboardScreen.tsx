@@ -174,7 +174,7 @@ export const FinalLeaderboardScreen: React.FC<FinalLeaderboardScreenProps> = ({
               <span className="text-xs sm:text-sm font-bold truncate max-w-[100px] text-center">
                 {thirdPlace.name}
               </span>
-              <div className="w-full h-18 sm:h-28 rounded-t-3xl bg-[var(--surface-container)] flex flex-col items-center justify-center border border-[var(--border-tint)] shadow-sm">
+              <div className="w-full h-[72px] sm:h-28 rounded-t-2xl bg-[var(--surface-container)] flex flex-col items-center justify-center border border-[var(--border-tint)] shadow-sm">
                 <span className="text-lg sm:text-xl font-black text-amber-700">3</span>
                 <span className="text-[11px] sm:text-xs font-mono font-bold">
                   {thirdPlace.score} pts

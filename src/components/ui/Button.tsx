@@ -41,13 +41,13 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       if (onClick) onClick(e);
     };
 
-    // Base sizing with consistent typography & vertical rhythm
+    // Base sizing with comfortable touch heights & consistent typography
     const sizeClasses = {
-      sm: 'h-9 px-4 text-xs font-bold tracking-tight gap-1.5',
-      md: 'h-11 px-5 text-sm font-bold tracking-tight gap-2',
-      lg: 'h-13 px-7 text-sm sm:text-base font-extrabold tracking-tight gap-2.5',
-      hero: 'h-14 px-8 text-base font-extrabold tracking-tight gap-2.5',
-      icon: 'w-10 h-10 p-0 flex items-center justify-center',
+      sm: 'h-10 px-4 text-xs font-bold tracking-tight gap-1.5 whitespace-nowrap',
+      md: 'h-11 px-5 text-sm font-bold tracking-tight gap-2 whitespace-nowrap',
+      lg: 'h-12 px-7 text-sm sm:text-base font-extrabold tracking-tight gap-2.5 whitespace-nowrap',
+      hero: 'h-14 px-8 text-base font-extrabold tracking-tight gap-2.5 whitespace-nowrap',
+      icon: 'w-11 h-11 p-0 flex items-center justify-center',
     }[size];
 
     const isFinalOrSuccess = variant === 'success' || variant === 'final';

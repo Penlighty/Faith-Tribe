@@ -145,7 +145,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
         <Card
           variant="elevated"
           padding="none"
-          className="w-full bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-[28px] sm:rounded-[32px] flex flex-col relative overflow-hidden animate-scaleUp max-h-[88vh]"
+          className="w-full bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-2xl rounded-[20px] flex flex-col relative overflow-hidden animate-scaleUp max-h-[88vh]"
         >
           {/* Fixed Pinned Header (Never cut off or lost during scroll) */}
           <div className="p-5 sm:p-6 pb-3 border-b border-[var(--border-tint)] flex flex-col gap-2 relative bg-[var(--surface-card)] shrink-0">

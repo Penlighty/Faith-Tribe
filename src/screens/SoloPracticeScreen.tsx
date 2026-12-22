@@ -2389,7 +2389,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
               key={idx}
               onClick={() => slot && handleRemoveSlot(idx)}
               disabled={isSolved || !slot}
-              className={`w-11 h-14 sm:w-13 sm:h-16 rounded-xl flex items-center justify-center font-black text-xl sm:text-2xl transition-all cursor-pointer ${
+              className={`w-11 h-14 sm:w-[52px] sm:h-16 rounded-xl flex items-center justify-center font-black text-xl sm:text-2xl transition-all cursor-pointer ${
                 slot
                   ? 'bg-gradient-to-b from-amber-200 to-amber-400 dark:from-amber-600 dark:to-amber-800 text-amber-950 dark:text-white shadow-md border-b-3 border-amber-600 dark:border-amber-950 active:scale-95'
                   : 'bg-[var(--surface-container)] border-2 border-dashed border-[var(--border-tint)]/80 text-[var(--on-container-variant)] opacity-50'
@@ -2434,7 +2434,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
               <button
                 key={tile.id}
                 onClick={() => handlePlaceTile(tile.id)}
-                className="w-11 h-13 sm:w-12 sm:h-14 rounded-xl bg-gradient-to-b from-amber-100 to-amber-200 dark:from-amber-700 dark:to-amber-900 text-amber-950 dark:text-amber-100 font-black text-xl sm:text-2xl shadow-md border-b-3 border-amber-400 dark:border-amber-950 active:scale-95 hover:brightness-105 transition-all cursor-pointer flex items-center justify-center"
+                className="w-11 h-[52px] sm:w-12 sm:h-14 rounded-xl bg-gradient-to-b from-amber-100 to-amber-200 dark:from-amber-700 dark:to-amber-900 text-amber-950 dark:text-amber-100 font-black text-xl sm:text-2xl shadow-md border-b-3 border-amber-400 dark:border-amber-950 active:scale-95 hover:brightness-105 transition-all cursor-pointer flex items-center justify-center"
               >
                 {tile.letter}
               </button>

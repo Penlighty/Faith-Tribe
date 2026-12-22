@@ -35,7 +35,7 @@ export const DisconnectedOverlay: React.FC<DisconnectedOverlayProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-sm bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col items-center text-center gap-5 relative overflow-hidden animate-scaleUp"
+        className="w-full max-w-sm bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col items-center text-center gap-5 relative overflow-hidden animate-scaleUp"
       >
         {/* Status Icon */}
         <div

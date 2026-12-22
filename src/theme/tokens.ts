@@ -211,12 +211,12 @@ PALETTE_PRESETS['bible-or-not'] = PALETTE_PRESETS.cyan;
 
 
 export const SHAPE_TOKENS = {
-  cardRadius: '28px',
-  heroRadius: '32px',
+  cardRadius: '16px',
+  heroRadius: '20px',
   pillRadius: '9999px',
-  sheetRadius: '32px',
+  sheetRadius: '24px',
   buttonPill: '9999px',
-  buttonMorphed: '22px',
+  buttonMorphed: '16px',
 } as const;
 
 export const TYPOGRAPHY = {

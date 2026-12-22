@@ -108,7 +108,7 @@ export const GamifiedChestModal: React.FC<GamifiedChestModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm select-none animate-fadeIn">
-      <div className="w-full max-w-sm rounded-3xl p-6 bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-2xl flex flex-col items-center gap-4 text-center">
+      <div className="w-full max-w-sm rounded-2xl p-6 bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-2xl flex flex-col items-center gap-4 text-center">
         {/* Rarity Label */}
         <span className={`text-2xl font-black uppercase tracking-tight ${rarityTextColor}`}>
           {rarity} Chest

@@ -41,7 +41,7 @@ export const Card: React.FC<CardProps> = ({
   }[variant];
 
   const isHero = variant === 'hero';
-  const borderRadius = isHero ? '32px' : '28px';
+  const borderRadius = isHero ? '20px' : '16px';
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if (interactive) triggerHaptic('selection');

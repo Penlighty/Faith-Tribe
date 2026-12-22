@@ -170,7 +170,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
             triggerHaptic('light');
             setMode(mode === 'online' ? 'onsite' : 'online');
           }}
-          className={`px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer border ${
+          className={`h-9 px-3.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer border whitespace-nowrap ${
             isOnsiteMode
               ? 'bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] border-[var(--primary-action)]/30'
               : 'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)]'
@@ -213,7 +213,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 min-w-0">
               <div
-                className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${
+                className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${
                   wifiConnected
                     ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300'
                     : 'bg-[var(--surface-container)] text-[var(--on-container-variant)]'
@@ -233,7 +233,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
 
             <div className="flex items-center gap-1.5 shrink-0">
               {wifiConnected ? (
-                <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-950/60 px-2.5 py-1 rounded-full flex items-center gap-1">
+                <span className="h-8 text-xs font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-950/60 px-3 rounded-full flex items-center gap-1 whitespace-nowrap">
                   <Icon name="check" size={12} /> Connected
                 </span>
               ) : (
@@ -241,7 +241,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
                   <button
                     type="button"
                     onClick={handleTriggerWifi}
-                    className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border border-[var(--border-tint)] cursor-pointer"
+                    className="h-9 text-xs font-semibold px-3 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border border-[var(--border-tint)] cursor-pointer whitespace-nowrap"
                   >
                     Wi-Fi Settings
                   </button>
@@ -249,7 +249,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
                     type="button"
                     onClick={checkWifiConnectivity}
                     disabled={wifiChecking}
-                    className="text-xs font-bold px-3 py-1 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:opacity-90 cursor-pointer disabled:opacity-50"
+                    className="h-9 text-xs font-bold px-3.5 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:opacity-90 cursor-pointer disabled:opacity-50 whitespace-nowrap"
                   >
                     {wifiChecking ? 'Checking…' : 'Check'}
                   </button>
@@ -292,7 +292,7 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
             value={code}
             onChange={(e) => setCode(e.target.value.toUpperCase())}
             placeholder="ZION"
-            className="w-full h-16 rounded-3xl bg-[var(--surface-card)] text-[var(--on-container)] border-2 border-[var(--border-tint)] focus:border-[var(--primary-action)] text-center font-mono text-3xl font-black tracking-widest uppercase outline-none shadow-xs"
+            className="w-full h-16 rounded-2xl bg-[var(--surface-card)] text-[var(--on-container)] border-2 border-[var(--border-tint)] focus:border-[var(--primary-action)] text-center font-mono text-3xl font-black tracking-widest uppercase outline-none shadow-xs"
             required
           />
         </div>

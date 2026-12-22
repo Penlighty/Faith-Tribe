@@ -33,8 +33,8 @@ export const Chip: React.FC<ChipProps> = ({
   };
 
   const sizeClasses = {
-    sm: 'h-8 px-3 text-xs gap-1.5',
-    md: 'h-10 px-4 text-sm gap-2',
+    sm: 'h-9 px-2.5 sm:px-3.5 text-xs gap-1 sm:gap-1.5 whitespace-nowrap',
+    md: 'h-11 px-4 text-sm gap-2 whitespace-nowrap',
   }[size];
 
   const styleClasses = selected

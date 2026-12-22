@@ -158,7 +158,7 @@ export const QrScannerModal: React.FC<QrScannerModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col items-center text-center gap-4 relative overflow-hidden animate-scaleUp"
+        className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col items-center text-center gap-4 relative overflow-hidden animate-scaleUp"
       >
         <button
           onClick={() => {

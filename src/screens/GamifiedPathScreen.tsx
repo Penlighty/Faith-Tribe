@@ -151,28 +151,28 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
       {/* Main Content Area */}
       <div className="w-full max-w-xl px-4 mx-auto flex flex-col items-center flex-1">
         {/* Sleek Chronicle Header */}
-        <div className="w-full mt-3 px-3.5 py-2.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] flex items-center justify-between shadow-xs">
-          <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1.5 text-xs font-extrabold text-[var(--accent-secondary)]">
+        <div className="w-full mt-3 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] flex items-center justify-between gap-2 shadow-xs">
+          <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+            <div className="flex items-center gap-1 text-xs font-extrabold text-[var(--accent-secondary)] whitespace-nowrap">
               <Calendar size={13} className="shrink-0" />
               <span>Day {todayDayOfYear}</span>
             </div>
             <span className="text-xs text-[var(--on-container-variant)]/50">•</span>
-            <span className="text-xs font-bold text-[var(--on-container-variant)]">
-              {stats.completedDays.length}/365 Done
+            <span className="text-xs font-bold text-[var(--on-container-variant)] whitespace-nowrap">
+              {stats.completedDays.length}/365<span className="hidden sm:inline"> Done</span>
             </span>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1.5 shrink-0">
             <button
               type="button"
               onClick={() => {
                 triggerHaptic('light');
                 handleScrollToToday();
               }}
-              className="px-2.5 py-1 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] text-[11px] font-bold hover:brightness-95 active:scale-95 transition-all cursor-pointer flex items-center gap-1"
+              className="h-9 px-3 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] text-[11px] font-bold hover:brightness-95 active:scale-95 transition-all cursor-pointer flex items-center gap-1 whitespace-nowrap"
             >
-              <Compass size={12} />
+              <Compass size={13} />
               <span>Today</span>
             </button>
 
@@ -182,10 +182,10 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('light');
                 setShowOverviewModal(true);
               }}
-              className="px-2.5 py-1 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border border-[var(--border-tint)] text-[11px] font-bold active:scale-95 transition-all cursor-pointer flex items-center gap-1"
+              className="h-9 px-3 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border border-[var(--border-tint)] text-[11px] font-bold active:scale-95 transition-all cursor-pointer flex items-center gap-1 whitespace-nowrap"
             >
               <span>Index</span>
-              <ArrowRight size={12} />
+              <ArrowRight size={13} />
             </button>
           </div>
         </div>
@@ -200,7 +200,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('selection');
                 setSelectedActIndex((prev) => Math.max(1, prev - 1));
               }}
-              className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
               aria-label="Previous Act"
             >
               <ChevronLeft size={18} />
@@ -222,7 +222,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('selection');
                 setSelectedActIndex((prev) => Math.min(allActs.length, prev + 1));
               }}
-              className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
               aria-label="Next Act"
             >
               <ChevronRight size={18} />

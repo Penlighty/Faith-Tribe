@@ -56,7 +56,7 @@ export const PracticeSummaryModal: React.FC<PracticeSummaryModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fadeIn select-none">
-      <Card variant="elevated" padding="lg" className="max-w-sm w-full text-center shadow-2xl rounded-3xl border border-[var(--border-tint)] bg-[var(--surface-card)] animate-scaleUp relative">
+      <Card variant="elevated" padding="lg" className="max-w-sm w-full text-center shadow-2xl rounded-2xl border border-[var(--border-tint)] bg-[var(--surface-card)] animate-scaleUp relative">
         {/* Optional close / dismiss button to resume if tapped accidentally */}
         {onClose && (
           <button
