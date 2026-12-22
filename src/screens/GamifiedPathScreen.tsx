@@ -147,18 +147,18 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
   };
 
   return (
-    <div className="flex-1 min-h-[calc(100vh-4rem)] w-full max-w-full overflow-x-hidden bg-white dark:bg-zinc-950 text-[var(--c-text)] flex flex-col justify-between select-none animate-fadeIn relative">
+    <div className="flex-1 min-h-[calc(100vh-4rem)] w-full max-w-full overflow-x-hidden bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col justify-between select-none animate-fadeIn relative">
       {/* Main Content Area */}
       <div className="w-full max-w-xl px-4 mx-auto flex flex-col items-center flex-1">
         {/* Sleek Chronicle Header */}
-        <div className="w-full mt-3 px-3.5 py-2.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900 border border-[var(--c-border)] flex items-center justify-between shadow-xs">
+        <div className="w-full mt-3 px-3.5 py-2.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] flex items-center justify-between shadow-xs">
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1.5 text-xs font-black text-amber-600 dark:text-amber-400">
+            <div className="flex items-center gap-1.5 text-xs font-extrabold text-[var(--accent-secondary)]">
               <Calendar size={13} className="shrink-0" />
               <span>Day {todayDayOfYear}</span>
             </div>
-            <span className="text-xs text-zinc-400">•</span>
-            <span className="text-xs font-bold text-zinc-500">
+            <span className="text-xs text-[var(--on-container-variant)]/50">•</span>
+            <span className="text-xs font-bold text-[var(--on-container-variant)]">
               {stats.completedDays.length}/365 Done
             </span>
           </div>
@@ -170,7 +170,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('light');
                 handleScrollToToday();
               }}
-              className="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[11px] font-black uppercase tracking-wider hover:bg-emerald-500/20 active:scale-95 transition-all cursor-pointer flex items-center gap-1"
+              className="px-2.5 py-1 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] text-[11px] font-bold hover:brightness-95 active:scale-95 transition-all cursor-pointer flex items-center gap-1"
             >
               <Compass size={12} />
               <span>Today</span>
@@ -182,7 +182,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('light');
                 setShowOverviewModal(true);
               }}
-              className="px-2.5 py-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-[var(--c-text)] text-[11px] font-black uppercase tracking-wider hover:bg-zinc-300 active:scale-95 transition-all cursor-pointer flex items-center gap-1"
+              className="px-2.5 py-1 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border border-[var(--border-tint)] text-[11px] font-bold active:scale-95 transition-all cursor-pointer flex items-center gap-1"
             >
               <span>Index</span>
               <ArrowRight size={12} />
@@ -190,14 +190,8 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
           </div>
         </div>
 
-        {/* Unified Compact Act Card */}
-        <div
-          className="w-full mt-3 p-3.5 rounded-2xl text-white select-none transition-all shadow-sm"
-          style={{
-            backgroundColor: activeAct.color,
-            boxShadow: `0 3px 0 ${activeAct.lipColor}`,
-          }}
-        >
+        {/* Unified Act Card */}
+        <div className="w-full mt-3 p-4 rounded-2xl bg-[#2F5D3A] dark:bg-[#1B3723] text-white border border-black/5 dark:border-[#86D696]/20 select-none transition-all shadow-sm">
           <div className="flex items-center justify-between">
             <button
               type="button"
@@ -206,17 +200,17 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('selection');
                 setSelectedActIndex((prev) => Math.max(1, prev - 1));
               }}
-              className="w-8 h-8 rounded-full bg-black/20 hover:bg-black/30 disabled:opacity-20 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
               aria-label="Previous Act"
             >
               <ChevronLeft size={18} />
             </button>
 
             <div className="text-center px-2 flex-1 min-w-0">
-              <span className="text-[10px] font-black uppercase tracking-wider text-white/80 block truncate">
+              <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#E9DFAC] block truncate">
                 Act {activeAct.actIndex} of {allActs.length}
               </span>
-              <h2 className="text-sm sm:text-base font-black tracking-tight text-white truncate">
+              <h2 className="text-sm sm:text-base font-extrabold tracking-tight text-white truncate">
                 {activeAct.subtitle}
               </h2>
             </div>
@@ -228,7 +222,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                 triggerHaptic('selection');
                 setSelectedActIndex((prev) => Math.min(allActs.length, prev + 1));
               }}
-              className="w-8 h-8 rounded-full bg-black/20 hover:bg-black/30 disabled:opacity-20 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 disabled:opacity-25 flex items-center justify-center transition-all cursor-pointer shrink-0"
               aria-label="Next Act"
             >
               <ChevronRight size={18} />
@@ -244,7 +238,7 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
             style={{ WebkitOverflowScrolling: 'touch' }}
           >
             {/* Horizontal Track Line */}
-            <div className="absolute top-[48%] left-4 right-4 h-2.5 bg-zinc-200 dark:bg-zinc-800 -translate-y-1/2 -z-0 rounded-full" />
+            <div className="absolute top-[48%] left-4 right-4 h-2 bg-[var(--surface-container-high)] -translate-y-1/2 -z-0 rounded-full" />
 
             {activeActDays.map((day) => {
               const status = getChronicleDayStatus(day.dayNumber, stats.completedDays, todayDayOfYear);
@@ -283,22 +277,22 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                     onClick={isPlayable ? () => handleDayNodeClick(day) : undefined}
                   >
                     {isCurrent ? (
-                      <div className="flex items-center gap-1 bg-emerald-500 text-white text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-md animate-pulse">
+                      <div className="flex items-center gap-1 bg-[var(--primary-action)] text-[var(--primary-action-text)] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-sm">
                         <Star size={10} fill="currentColor" stroke="none" />
-                        <span>TODAY</span>
+                        <span>Today</span>
                       </div>
                     ) : isMissed ? (
-                      <div className="flex items-center gap-1 bg-amber-500 text-white text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-xs">
+                      <div className="flex items-center gap-1 bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary-ink)] border border-[var(--accent-secondary)]/30 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
                         <Sparkles size={10} />
-                        <span>CATCH UP</span>
+                        <span>Catch Up</span>
                       </div>
                     ) : isCompleted ? (
-                      <div className="flex items-center gap-1 text-[10px] font-black text-emerald-600 dark:text-emerald-400 font-mono">
+                      <div className="flex items-center gap-1 text-[10px] font-extrabold text-[var(--primary-action)] font-mono">
                         <Check size={11} strokeWidth={3} />
                         <span>DAY {day.dayNumber}</span>
                       </div>
                     ) : (
-                      <div className="text-[10px] font-black text-zinc-400 font-mono">
+                      <div className="text-[10px] font-bold text-[var(--on-container-variant)] opacity-60 font-mono">
                         DAY {day.dayNumber}
                       </div>
                     )}
@@ -321,10 +315,10 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
                     }`}
                     onClick={isPlayable ? () => handleDayNodeClick(day) : undefined}
                   >
-                    <span className="text-[10px] font-bold text-zinc-500 uppercase tracking-wide">
+                    <span className="text-[10px] font-bold text-[var(--on-container)] uppercase tracking-wide">
                       {formatDayDate(day.dayNumber)}
                     </span>
-                    <span className="text-[10px] font-medium text-zinc-400 truncate w-full" title={day.storyTitle}>
+                    <span className="text-[10px] font-medium text-[var(--on-container-variant)] truncate w-full" title={day.storyTitle}>
                       {day.scriptureRef}
                     </span>
                   </div>
@@ -358,9 +352,9 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
               handleDayNodeClick(todayChronicle);
             }}
             aria-label={isTodayCompleted ? 'Practice Today' : 'Play Today'}
-            className="w-16 h-16 sm:w-[72px] sm:h-[72px] min-w-[64px] min-h-[64px] rounded-2xl sm:rounded-3xl bg-emerald-500 hover:bg-emerald-600 active:translate-y-1 text-white shadow-[0_5px_0_#047857] flex items-center justify-center shrink-0 transition-all cursor-pointer group"
+            className="w-16 h-16 sm:w-[68px] sm:h-[68px] min-w-[64px] min-h-[64px] rounded-2xl bg-[var(--primary-action)] hover:bg-[var(--primary-action-hover)] active:scale-95 text-[var(--primary-action-text)] shadow-expressive flex items-center justify-center shrink-0 transition-all cursor-pointer group"
           >
-            <Play size={28} fill="currentColor" stroke="none" className="ml-1 group-hover:scale-110 transition-transform" />
+            <Play size={26} fill="currentColor" stroke="none" className="ml-0.5 group-hover:scale-105 transition-transform" />
           </button>
         </div>
       </div>

@@ -79,18 +79,18 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/60 backdrop-blur-md animate-fadeIn">
-      <div className="w-full max-w-2xl max-h-[92vh] bg-white dark:bg-zinc-900 rounded-3xl shadow-2xl border-2 border-[var(--c-border)] flex flex-col overflow-hidden select-none">
+      <div className="w-full max-w-2xl max-h-[92vh] bg-[var(--surface-card)] rounded-3xl shadow-2xl border border-[var(--border-tint)] flex flex-col overflow-hidden select-none">
         {/* Header */}
-        <div className="p-4 sm:p-5 border-b-2 border-[var(--c-border)] flex items-center justify-between bg-zinc-50 dark:bg-zinc-800/60">
+        <div className="p-4 sm:p-5 border-b border-[var(--border-tint)] flex items-center justify-between bg-[var(--surface-container)]">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-amber-400/20 border-2 border-amber-400 text-amber-600 flex items-center justify-center shadow-xs">
-              <Calendar size={24} />
+            <div className="w-11 h-11 rounded-2xl bg-[var(--accent-secondary-soft)] border border-[var(--accent-secondary)]/30 text-[var(--accent-secondary)] flex items-center justify-center shadow-xs">
+              <Calendar size={22} />
             </div>
             <div>
-              <span className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400 block">
-                365-DAY BIBLICAL CHRONICLE
+              <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--accent-secondary)] block">
+                365-Day Biblical Chronicle
               </span>
-              <h2 className="text-lg sm:text-xl font-black text-[var(--c-text)]">
+              <h2 className="text-lg sm:text-xl font-black text-[var(--on-container)]">
                 Genesis to Revelation Index
               </h2>
             </div>
@@ -101,61 +101,61 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
               triggerHaptic('light');
               onClose();
             }}
-            className="w-9 h-9 rounded-full bg-zinc-200 dark:bg-zinc-700 hover:bg-zinc-300 dark:hover:bg-zinc-600 text-zinc-700 dark:text-zinc-200 flex items-center justify-center transition-all cursor-pointer"
+            className="w-9 h-9 rounded-full bg-[var(--surface-container-high)] hover:bg-[var(--surface-container-highest)] text-[var(--on-container)] flex items-center justify-center transition-all cursor-pointer"
           >
             <X size={18} />
           </button>
         </div>
 
         {/* Global Progress Bar & Stats */}
-        <div className="p-4 sm:p-5 bg-gradient-to-r from-amber-500/10 via-teal-500/10 to-indigo-500/10 border-b border-[var(--c-border)]">
-          <div className="flex items-center justify-between text-xs font-black text-[var(--c-text)] mb-2">
+        <div className="p-4 sm:p-5 bg-[var(--surface-card)] border-b border-[var(--border-tint)]">
+          <div className="flex items-center justify-between text-xs font-extrabold text-[var(--on-container)] mb-2">
             <span>Overall Scripture Journey</span>
-            <span className="font-mono text-amber-600 dark:text-amber-400">
+            <span className="font-mono text-[var(--primary-action)]">
               {completedCount} / 365 Days ({completionPercentage}%)
             </span>
           </div>
           {/* Progress bar */}
-          <div className="w-full h-3.5 bg-zinc-200 dark:bg-zinc-700 rounded-full overflow-hidden p-0.5">
+          <div className="w-full h-3 bg-[var(--surface-container-high)] rounded-full overflow-hidden p-0.5">
             <div
-              className="h-full bg-gradient-to-r from-amber-400 via-emerald-400 to-indigo-500 rounded-full transition-all duration-500"
+              className="h-full bg-[var(--primary-action)] rounded-full transition-all duration-500"
               style={{ width: `${Math.max(2, completionPercentage)}%` }}
             />
           </div>
 
           {/* Quick Stats Pills */}
           <div className="grid grid-cols-3 gap-2 mt-3">
-            <div className="p-2 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 flex items-center gap-2">
-              <CheckCircle2 size={18} className="text-emerald-500 shrink-0" />
+            <div className="p-2.5 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] flex items-center gap-2">
+              <CheckCircle2 size={17} className="text-[var(--primary-action)] shrink-0" />
               <div>
-                <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-300 uppercase block">
+                <span className="text-[10px] font-bold text-[var(--on-container-variant)] uppercase block">
                   Completed
                 </span>
-                <span className="text-sm font-black text-emerald-900 dark:text-emerald-100 font-mono">
+                <span className="text-sm font-black text-[var(--on-container)] font-mono">
                   {completedCount} Days
                 </span>
               </div>
             </div>
 
-            <div className="p-2 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 flex items-center gap-2">
-              <AlertCircle size={18} className="text-amber-500 shrink-0" />
+            <div className="p-2.5 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] flex items-center gap-2">
+              <AlertCircle size={17} className="text-[var(--accent-secondary)] shrink-0" />
               <div>
-                <span className="text-[10px] font-bold text-amber-700 dark:text-amber-300 uppercase block">
+                <span className="text-[10px] font-bold text-[var(--on-container-variant)] uppercase block">
                   Catch-up
                 </span>
-                <span className="text-sm font-black text-amber-900 dark:text-amber-100 font-mono">
+                <span className="text-sm font-black text-[var(--on-container)] font-mono">
                   {missedCount} Missed
                 </span>
               </div>
             </div>
 
-            <div className="p-2 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 flex items-center gap-2">
-              <Calendar size={18} className="text-indigo-500 shrink-0" />
+            <div className="p-2.5 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] flex items-center gap-2">
+              <Calendar size={17} className="text-[var(--primary-action)] shrink-0" />
               <div>
-                <span className="text-[10px] font-bold text-indigo-700 dark:text-indigo-300 uppercase block">
+                <span className="text-[10px] font-bold text-[var(--on-container-variant)] uppercase block">
                   Today
                 </span>
-                <span className="text-sm font-black text-indigo-900 dark:text-indigo-100 font-mono">
+                <span className="text-sm font-black text-[var(--on-container)] font-mono">
                   Day {todayDayOfYear}
                 </span>
               </div>
@@ -164,63 +164,38 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
         </div>
 
         {/* Filter Segmented Control */}
-        <div className="px-4 py-2.5 border-b border-[var(--c-border)] flex items-center gap-2 overflow-x-auto bg-white dark:bg-zinc-900 scrollbar-none">
-          <button
-            type="button"
-            onClick={() => {
-              triggerHaptic('selection');
-              setActiveFilter('all');
-            }}
-            className={`px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-wider transition-all whitespace-nowrap cursor-pointer ${activeFilter === 'all'
-                ? 'bg-[var(--c-blue)] text-white shadow-xs'
-                : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200'
-              }`}
-          >
-            All 365 Days
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              triggerHaptic('selection');
-              setActiveFilter('completed');
-            }}
-            className={`px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-wider transition-all whitespace-nowrap cursor-pointer ${activeFilter === 'completed'
-                ? 'bg-emerald-500 text-white shadow-xs'
-                : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200'
-              }`}
-          >
-            Completed ({completedCount})
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              triggerHaptic('selection');
-              setActiveFilter('missed');
-            }}
-            className={`px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-wider transition-all whitespace-nowrap cursor-pointer ${activeFilter === 'missed'
-                ? 'bg-amber-500 text-white shadow-xs'
-                : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200'
-              }`}
-          >
-            Catch Up ({missedCount})
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              triggerHaptic('selection');
-              setActiveFilter('upcoming');
-            }}
-            className={`px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-wider transition-all whitespace-nowrap cursor-pointer ${activeFilter === 'upcoming'
-                ? 'bg-zinc-600 text-white shadow-xs'
-                : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200'
-              }`}
-          >
-            Upcoming (Locked)
-          </button>
+        <div className="px-4 py-2.5 border-b border-[var(--border-tint)] flex items-center gap-2 overflow-x-auto bg-[var(--surface-card)] scrollbar-none">
+          {(
+            [
+              { id: 'all', label: 'All 365 Days' },
+              { id: 'completed', label: `Completed (${completedCount})` },
+              { id: 'missed', label: `Catch Up (${missedCount})` },
+              { id: 'upcoming', label: 'Upcoming' },
+            ] as const
+          ).map((tab) => {
+            const isActive = activeFilter === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => {
+                  triggerHaptic('selection');
+                  setActiveFilter(tab.id);
+                }}
+                className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer border ${
+                  isActive
+                    ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] border-[var(--primary-action)] shadow-xs'
+                    : 'bg-[var(--surface-container)] text-[var(--on-container-variant)] border-[var(--border-tint)] hover:text-[var(--on-container)] hover:bg-[var(--surface-container-high)]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
         </div>
 
         {/* Scrollable Acts and Days List */}
-        <div className="flex-1 overflow-y-auto p-4 space-y-4">
+        <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-[var(--bg-tint)]">
           {allActs.map((act) => {
             const actDays = allDays.filter((d) => d.actIndex === act.actIndex);
             const actCompletedCount = actDays.filter((d) => completedDays.includes(d.dayNumber)).length;
@@ -243,48 +218,42 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
             return (
               <div
                 key={act.actIndex}
-                className="rounded-3xl border-2 border-[var(--c-border)] overflow-hidden bg-white dark:bg-zinc-900 shadow-xs"
+                className="rounded-2xl border border-[var(--border-tint)] overflow-hidden bg-[var(--surface-card)] shadow-xs"
               >
                 {/* Act Header (Collapsible) */}
                 <button
                   type="button"
                   onClick={() => toggleActExpanded(act.actIndex)}
-                  className="w-full p-4 flex items-center justify-between text-left transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-800/50 cursor-pointer"
-                  style={{
-                    borderLeft: `6px solid ${act.color}`,
-                  }}
+                  className="w-full p-4 flex items-center justify-between text-left transition-colors hover:bg-[var(--surface-container)]/60 cursor-pointer"
                 >
                   <div className="flex items-center gap-3">
                     <BiblicalCharacter character={act.characterId} pose="idle" size={44} showGroundShadow={false} />
                     <div>
                       <div className="flex items-center gap-2">
-                        <span
-                          className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full text-white"
-                          style={{ backgroundColor: act.color }}
-                        >
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)]">
                           Days {act.startDay}–{act.endDay}
                         </span>
-                        <span className="text-xs font-bold text-zinc-500">
+                        <span className="text-xs font-bold text-[var(--on-container-variant)]">
                           {actCompletedCount}/{act.totalDays} Done
                         </span>
                       </div>
-                      <h3 className="text-base font-black text-[var(--c-text)] mt-0.5">
+                      <h3 className="text-base font-extrabold text-[var(--on-container)] mt-0.5">
                         {act.actTitle}
                       </h3>
-                      <p className="text-xs text-zinc-500 font-medium line-clamp-1">
+                      <p className="text-xs text-[var(--on-container-variant)] font-medium line-clamp-1">
                         {act.subtitle}
                       </p>
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-2 text-zinc-400">
+                  <div className="flex items-center gap-2 text-[var(--on-container-variant)]">
                     {isActExpanded ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                   </div>
                 </button>
 
                 {/* Expanded Days Grid */}
                 {isActExpanded && (
-                  <div className="p-3 bg-zinc-50 dark:bg-zinc-950/40 border-t border-[var(--c-border)] grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div className="p-3 bg-[var(--surface-container)]/50 border-t border-[var(--border-tint)] grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     {filteredDays.map((day) => {
                       const status: ChronicleDayStatus = getChronicleDayStatus(
                         day.dayNumber,
@@ -305,64 +274,65 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
                               triggerHaptic('heavy');
                             }
                           }}
-                          className={`p-3 rounded-2xl border-2 transition-all flex flex-col justify-between select-none ${status === 'completed'
-                              ? 'bg-emerald-500/10 border-emerald-500/40 hover:border-emerald-500 cursor-pointer'
+                          className={`p-3 rounded-2xl border transition-all flex flex-col justify-between select-none ${
+                            status === 'completed'
+                              ? 'bg-[var(--surface-card)] border-[var(--primary-action)]/40 hover:border-[var(--primary-action)] cursor-pointer'
                               : status === 'today'
-                                ? 'bg-amber-400/15 border-amber-400 shadow-md ring-2 ring-amber-400/30 hover:scale-[1.01] cursor-pointer'
-                                : status === 'missed'
-                                  ? 'bg-amber-50 dark:bg-amber-950/20 border-amber-300 dark:border-amber-800/60 hover:border-amber-500 cursor-pointer'
-                                  : 'bg-zinc-100 dark:bg-zinc-900 border-zinc-200 dark:border-zinc-800 opacity-60 cursor-not-allowed'
-                            }`}
+                              ? 'bg-[var(--surface-card)] border-[var(--primary-action)] shadow-sm ring-2 ring-[var(--primary-action)]/20 cursor-pointer'
+                              : status === 'missed'
+                              ? 'bg-[var(--surface-card)] border-[var(--accent-secondary)]/40 hover:border-[var(--accent-secondary)] cursor-pointer'
+                              : 'bg-[var(--surface-container)] border-[var(--border-tint)] opacity-60 cursor-not-allowed'
+                          }`}
                         >
                           <div>
                             {/* Day Badge & Status Row */}
                             <div className="flex items-center justify-between mb-1.5">
-                              <span className="text-[10px] font-black uppercase tracking-wider text-zinc-500 font-mono">
+                              <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--on-container-variant)] font-mono">
                                 Day {day.dayNumber} • {formatDayDate(day.dayNumber)}
                               </span>
 
                               {status === 'completed' && (
-                                <span className="flex items-center gap-1 text-[10px] font-black uppercase text-emerald-600 bg-emerald-100 dark:bg-emerald-950 px-2 py-0.5 rounded-full">
-                                  <CheckCircle2 size={12} />
-                                  <span>Completed</span>
+                                <span className="flex items-center gap-1 text-[10px] font-bold text-[var(--ft-on-primary-container)] bg-[var(--ft-primary-container)] px-2 py-0.5 rounded-full">
+                                  <CheckCircle2 size={11} />
+                                  <span>Done</span>
                                 </span>
                               )}
 
                               {status === 'today' && (
-                                <span className="flex items-center gap-1 text-[10px] font-black uppercase text-amber-700 bg-amber-200 dark:bg-amber-900 px-2 py-0.5 rounded-full animate-pulse">
-                                  <Sparkles size={12} />
+                                <span className="flex items-center gap-1 text-[10px] font-bold text-[var(--primary-action-text)] bg-[var(--primary-action)] px-2 py-0.5 rounded-full">
+                                  <Sparkles size={11} />
                                   <span>Today</span>
                                 </span>
                               )}
 
                               {status === 'missed' && (
-                                <span className="flex items-center gap-1 text-[10px] font-black uppercase text-amber-600 bg-amber-100 dark:bg-amber-900/60 px-2 py-0.5 rounded-full">
+                                <span className="flex items-center gap-1 text-[10px] font-bold text-[var(--accent-secondary-ink)] bg-[var(--accent-secondary-soft)] px-2 py-0.5 rounded-full">
                                   <span>Catch Up</span>
                                 </span>
                               )}
 
                               {status === 'locked' && (
-                                <span className="flex items-center gap-1 text-[10px] font-black uppercase text-zinc-400 bg-zinc-200 dark:bg-zinc-800 px-2 py-0.5 rounded-full">
-                                  <Lock size={11} />
+                                <span className="flex items-center gap-1 text-[10px] font-bold text-[var(--on-container-variant)] bg-[var(--surface-container-high)] px-2 py-0.5 rounded-full">
+                                  <Lock size={10} />
                                   <span>Locked</span>
                                 </span>
                               )}
                             </div>
 
                             {/* Title & Scripture */}
-                            <h4 className="text-xs font-black text-[var(--c-text)] line-clamp-1">
+                            <h4 className="text-xs font-extrabold text-[var(--on-container)] line-clamp-1">
                               {day.storyTitle}
                             </h4>
-                            <span className="text-[11px] font-semibold text-zinc-500 block">
+                            <span className="text-[11px] font-medium text-[var(--on-container-variant)] block">
                               {day.scriptureRef}
                             </span>
                           </div>
 
                           {/* Footer with Character & Action Button */}
-                          <div className="flex items-center justify-between mt-3 pt-2 border-t border-zinc-200/60 dark:border-zinc-800/60">
-                            <span className="text-[10px] font-bold text-zinc-400 flex items-center gap-1">
-                              <span>Character:</span>
-                              <span className="text-zinc-600 dark:text-zinc-300 font-black">
+                          <div className="flex items-center justify-between mt-3 pt-2 border-t border-[var(--border-tint)]">
+                            <span className="text-[10px] font-semibold text-[var(--on-container-variant)] flex items-center gap-1">
+                              <span>Guide:</span>
+                              <span className="text-[var(--on-container)] font-bold">
                                 {day.characterName}
                               </span>
                             </span>
@@ -376,15 +346,15 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
                                   onSelectDay(day.dayNumber);
                                   onClose();
                                 }}
-                                className="px-2.5 py-1 rounded-xl text-[10px] font-black uppercase tracking-wider bg-white dark:bg-zinc-800 border border-[var(--c-border)] shadow-xs hover:bg-zinc-100 dark:hover:bg-zinc-700 text-[var(--c-text)] flex items-center gap-1 cursor-pointer active:scale-95 transition-all"
+                                className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-[var(--surface-container)] hover:bg-[var(--primary-action)] hover:text-[var(--primary-action-text)] border border-[var(--border-tint)] text-[var(--on-container)] flex items-center gap-1 cursor-pointer active:scale-95 transition-all"
                               >
                                 <span>{status === 'completed' ? 'Replay' : 'Play'}</span>
                                 <ArrowRight size={11} />
                               </button>
                             ) : (
-                              <span className="text-[10px] font-bold text-zinc-400 flex items-center gap-1">
+                              <span className="text-[10px] font-semibold text-[var(--on-container-variant)] flex items-center gap-1">
                                 <Lock size={10} />
-                                <span>Unlocks on {formatDayDate(day.dayNumber)}</span>
+                                <span>Unlocks {formatDayDate(day.dayNumber)}</span>
                               </span>
                             )}
                           </div>
@@ -399,14 +369,14 @@ export const JourneyOverviewModal: React.FC<JourneyOverviewModalProps> = ({
         </div>
 
         {/* Modal Bottom Close Bar */}
-        <div className="p-3 border-t border-[var(--c-border)] bg-zinc-50 dark:bg-zinc-800/50 flex justify-end">
+        <div className="p-3.5 border-t border-[var(--border-tint)] bg-[var(--surface-container)] flex justify-end">
           <button
             type="button"
             onClick={() => {
               triggerHaptic('light');
               onClose();
             }}
-            className="px-5 py-2 rounded-2xl bg-zinc-800 dark:bg-zinc-200 text-white dark:text-zinc-900 text-xs font-black uppercase tracking-wider hover:opacity-90 active:scale-95 transition-all cursor-pointer"
+            className="px-5 py-2 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:bg-[var(--primary-action-hover)] text-xs font-bold active:scale-95 transition-all cursor-pointer"
           >
             Close Index
           </button>

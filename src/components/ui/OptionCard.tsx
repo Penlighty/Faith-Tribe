@@ -29,19 +29,24 @@ export const OptionCard: React.FC<OptionCardProps> = ({
   className = '',
   align = 'left',
 }) => {
-  // Determine color and 3D bevel state based on selection and reveal
-  let stateClasses = 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 border-slate-200/90 dark:border-slate-700 border-b-slate-300 dark:border-b-slate-600 hover:border-slate-300 dark:hover:border-slate-500';
+  // Determine color and tactile border state using Faith Tribe semantic tokens
+  let stateClasses =
+    'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)] hover:border-[var(--primary-action)]/45 hover:bg-[var(--surface-container)]/50';
 
   if (isRevealed) {
     if (isCorrect === true) {
-      stateClasses = '!bg-emerald-500 !text-white !border-emerald-600 !border-b-emerald-700 shadow-lg shadow-emerald-500/20';
+      stateClasses =
+        '!bg-[var(--ft-success)] !text-white dark:!text-[#0A2E14] !border-[var(--ft-success)] shadow-md';
     } else if (isSelected && isCorrect === false) {
-      stateClasses = '!bg-rose-500 !text-white !border-rose-600 !border-b-rose-700 shadow-md shadow-rose-500/20';
+      stateClasses =
+        '!bg-[var(--ft-error)] !text-[var(--ft-on-error)] !border-[var(--ft-error)] shadow-md';
     } else if (!isSelected) {
-      stateClasses = 'bg-slate-100/60 dark:bg-slate-800/40 text-slate-400 dark:text-slate-500 border-slate-200 dark:border-slate-700 border-b-slate-300 dark:border-b-slate-700 opacity-40';
+      stateClasses =
+        'bg-[var(--surface-container)] text-[var(--on-container-variant)] border-[var(--border-tint)] opacity-45';
     }
   } else if (isSelected) {
-    stateClasses = 'bg-cyan-50 dark:bg-cyan-950/40 text-cyan-900 dark:text-cyan-100 border-cyan-400 border-b-cyan-600 ring-2 ring-cyan-400/30';
+    stateClasses =
+      'bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] border-[var(--primary-action)] ring-2 ring-[var(--primary-action)]/25';
   }
 
   const defaultKey = shortcutKey || (index !== undefined ? String(index + 1) : undefined);
@@ -51,17 +56,17 @@ export const OptionCard: React.FC<OptionCardProps> = ({
       type="button"
       disabled={disabled}
       onClick={onClick}
-      whileHover={!disabled && !isRevealed ? { y: -2 } : {}}
-      whileTap={!disabled && !isRevealed ? { y: 2 } : {}}
+      whileHover={!disabled && !isRevealed ? { y: -1 } : {}}
+      whileTap={!disabled && !isRevealed ? { scale: 0.99 } : {}}
       transition={{ duration: 0.12 }}
-      className={`group relative w-full py-4 px-5 sm:px-6 rounded-2xl border border-b-4 font-bold text-sm sm:text-base tracking-wider uppercase transition-colors select-none flex items-center justify-between shadow-xs ${stateClasses} ${
-        disabled ? 'cursor-not-allowed' : 'cursor-pointer active:border-b-2'
+      className={`group relative w-full py-4 px-5 sm:px-6 rounded-2xl border-[1.5px] font-bold text-sm sm:text-base tracking-tight transition-colors select-none flex items-center justify-between shadow-xs ${stateClasses} ${
+        disabled ? 'cursor-not-allowed' : 'cursor-pointer'
       } ${className}`}
     >
       <div className={`flex flex-col ${align === 'center' ? 'items-center mx-auto' : 'items-start'} leading-snug`}>
         <span className="truncate max-w-full">{label}</span>
         {sublabel && (
-          <span className="text-[11px] font-normal normal-case opacity-75 mt-0.5">
+          <span className="text-[11px] font-normal opacity-75 mt-0.5">
             {sublabel}
           </span>
         )}
@@ -73,7 +78,7 @@ export const OptionCard: React.FC<OptionCardProps> = ({
           <motion.div
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
-            className="w-6 h-6 rounded-full bg-white text-emerald-600 flex items-center justify-center shadow-xs"
+            className="w-6 h-6 rounded-full bg-white/90 text-[#1E7B3A] flex items-center justify-center shadow-xs"
           >
             <Icon name="check" size={16} />
           </motion.div>
@@ -83,7 +88,7 @@ export const OptionCard: React.FC<OptionCardProps> = ({
           <motion.div
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
-            className="w-6 h-6 rounded-full bg-white text-rose-600 flex items-center justify-center shadow-xs"
+            className="w-6 h-6 rounded-full bg-white/90 text-[#B3261E] flex items-center justify-center shadow-xs"
           >
             <Icon name="close" size={16} />
           </motion.div>
@@ -91,14 +96,14 @@ export const OptionCard: React.FC<OptionCardProps> = ({
 
         {/* Selected indicator when answering */}
         {!isRevealed && isSelected && (
-          <div className="w-5 h-5 rounded-full bg-cyan-500 text-white flex items-center justify-center text-xs">
+          <div className="w-5 h-5 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] flex items-center justify-center text-xs">
             <Icon name="check" size={13} />
           </div>
         )}
 
         {/* Optional keyboard shortcut hint */}
         {!isRevealed && !isSelected && defaultKey && (
-          <span className="hidden sm:inline-block px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold opacity-40 border border-current">
+          <span className="hidden sm:inline-block px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold opacity-45 border border-current">
             {defaultKey}
           </span>
         )}

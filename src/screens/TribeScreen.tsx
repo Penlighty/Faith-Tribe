@@ -71,7 +71,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <Card variant="elevated" padding="md" className="flex flex-col gap-2">
-            <span className="text-2xl text-amber-500"><Icon name="bolt" size={24} /></span>
+            <span className="w-10 h-10 rounded-xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center"><Icon name="bolt" size={20} /></span>
             <h3 className="font-extrabold text-sm text-[var(--on-container)]">Zero-Friction Start</h3>
             <p className="text-xs text-[var(--on-container-variant)]">
               When an admin or host starts a round, members see a 1-click Join button — no typing room codes or scanning required.
@@ -79,7 +79,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
           </Card>
 
           <Card variant="elevated" padding="md" className="flex flex-col gap-2">
-            <span className="text-2xl text-emerald-500"><Icon name="host" size={24} /></span>
+            <span className="w-10 h-10 rounded-xl bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] flex items-center justify-center"><Icon name="host" size={20} /></span>
             <h3 className="font-extrabold text-sm text-[var(--on-container)]">Online & Onsite</h3>
             <p className="text-xs text-[var(--on-container-variant)]">
               Works both online over cloud and offline via the host’s local hotspot or church Wi-Fi.
@@ -87,7 +87,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
           </Card>
 
           <Card variant="elevated" padding="md" className="flex flex-col gap-2">
-            <span className="text-2xl text-amber-500"><Icon name="trophy" size={24} /></span>
+            <span className="w-10 h-10 rounded-xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center"><Icon name="trophy" size={20} /></span>
             <h3 className="font-extrabold text-sm text-[var(--on-container)]">Tribe Leaderboards</h3>
             <p className="text-xs text-[var(--on-container-variant)]">
               Keep lifetime scores, victories, and stats across your small group over time.
@@ -271,20 +271,20 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
         <Card
           variant="elevated"
           padding="lg"
-          className="border-2 border-emerald-500 bg-gradient-to-r from-emerald-500/15 via-emerald-500/5 to-transparent relative overflow-hidden shadow-lg animate-pulse"
+          className="border-[1.5px] border-[var(--primary-action)] bg-[var(--ft-primary-container)]/35 relative overflow-hidden shadow-sm"
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <span className="w-12 h-12 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-2xl shrink-0 shadow-md">
+              <span className="w-12 h-12 rounded-2xl bg-[var(--primary-action)] text-[var(--primary-action-text)] flex items-center justify-center text-2xl shrink-0 shadow-sm">
                 <Icon name="games" size={24} />
               </span>
               <div className="flex flex-col">
-                <div className="flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping" />
-                  <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span className="w-2 h-2 rounded-full bg-[var(--primary-action)] animate-ping" />
+                  <span className="text-[11px] font-extrabold uppercase tracking-wider text-[var(--primary-action)]">
                     Live Fellowship Session in Progress
                   </span>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-200 flex items-center gap-1">
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[var(--surface-card)] text-[var(--on-container)] border border-[var(--border-tint)] flex items-center gap-1">
                     <Icon name={liveActiveSession.session.connectionMode === 'onsite' ? 'host' : 'link'} size={10} />
                     <span>{liveActiveSession.session.connectionMode === 'onsite' ? 'Onsite Hotspot' : 'Online Cloud'}</span>
                   </span>
@@ -307,7 +307,7 @@ export const TribeScreen: React.FC<TribeScreenProps> = ({ onJoinSession }) => {
                 triggerHaptic('heavy');
                 onJoinSession(liveActiveSession.session.roomCode, liveActiveSession.session.connectionMode);
               }}
-              className="w-full sm:w-auto font-black bg-emerald-600 hover:bg-emerald-500 text-white shadow-expressive flex items-center justify-center gap-2"
+              className="w-full sm:w-auto shadow-sm"
             >
               Join Fellowship Game Now
             </Button>

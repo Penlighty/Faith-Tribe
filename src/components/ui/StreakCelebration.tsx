@@ -16,14 +16,14 @@ export function fireConfettiBurst(intensity: 'light' | 'medium' | 'high' = 'medi
         particleCount: 25,
         spread: 45,
         origin: { y: 0.7 },
-        colors: ['#10B981', '#34D399', '#6EE7B7', '#F59E0B'],
+        colors: ['#2F5D3A', '#86D696', '#D9A436', '#CFEFD2'],
       });
     } else if (intensity === 'medium') {
       confetti({
         particleCount: 50,
         spread: 70,
         origin: { y: 0.6 },
-        colors: ['#6366F1', '#EC4899', '#F59E0B', '#10B981', '#3B82F6'],
+        colors: ['#2F5D3A', '#D9A436', '#86D696', '#F9D6DB', '#FCE3C8'],
       });
     } else {
       // High intensity (Elijah Level / Milestones)
@@ -31,7 +31,7 @@ export function fireConfettiBurst(intensity: 'light' | 'medium' | 'high' = 'medi
         particleCount: 90,
         spread: 100,
         origin: { y: 0.5 },
-        colors: ['#F59E0B', '#EF4444', '#EC4899', '#8B5CF6', '#10B981', '#3B82F6'],
+        colors: ['#2F5D3A', '#D9A436', '#86D696', '#EDE58C', '#F9D6DB', '#CFEFD2'],
       });
       // Second staggered wave
       setTimeout(() => {
@@ -40,12 +40,14 @@ export function fireConfettiBurst(intensity: 'light' | 'medium' | 'high' = 'medi
           angle: 60,
           spread: 55,
           origin: { x: 0 },
+          colors: ['#2F5D3A', '#D9A436', '#86D696', '#EDE58C'],
         });
         confetti({
           particleCount: 40,
           angle: 120,
           spread: 55,
           origin: { x: 1 },
+          colors: ['#2F5D3A', '#D9A436', '#86D696', '#EDE58C'],
         });
       }, 200);
     }
@@ -77,35 +79,32 @@ export const AnswerFeedbackBanner: React.FC<AnswerFeedbackProps> = ({
   const count = streakCount ?? streak ?? 0;
   return (
     <div
-      className={`fixed top-16 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 px-5 py-3 rounded-full shadow-2xl backdrop-blur-md border animate-bounce ${
+      className={`fixed top-16 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 px-5 py-3 rounded-full shadow-expressive-lg backdrop-blur-md border ${
         isCorrect
-          ? 'bg-emerald-600/95 text-white border-emerald-400 shadow-emerald-500/30'
-          : 'bg-rose-700/95 text-white border-rose-400 shadow-rose-500/30'
+          ? 'bg-[#2F5D3A]/95 text-white border-[#86D696]/40'
+          : 'bg-[#B3261E]/95 text-white border-[#F2B8B5]/40'
       }`}
-      style={{
-        animation: 'bounce 0.8s ease-in-out infinite alternate',
-      }}
     >
       <span className="flex items-center justify-center">
         {isCorrect ? (
           count >= 7 ? (
-            <div className="flex items-center gap-0.5 text-amber-300">
+            <div className="flex items-center gap-0.5 text-[#F2CD7E]">
               <Icon name="bolt" size={20} />
               <Icon name="flame" size={20} />
             </div>
           ) : count >= 3 ? (
-            <Icon name="flame" size={20} className="text-amber-400" />
+            <Icon name="flame" size={20} className="text-[#F2CD7E]" />
           ) : (
-            <Icon name="star" size={20} className="text-yellow-300" />
+            <Icon name="star" size={20} className="text-[#EDE58C]" />
           )
         ) : (
-          <Icon name="heart" size={20} className="text-white/60" />
+          <Icon name="heart" size={20} className="text-white/75" />
         )}
       </span>
       <div className="flex flex-col text-left">
-        <span className="text-sm font-black tracking-wide leading-tight">{message}</span>
+        <span className="text-sm font-extrabold tracking-tight leading-tight">{message}</span>
         {isCorrect && pointsEarned !== undefined && pointsEarned > 0 && (
-          <span className="text-xs font-semibold text-emerald-100 font-mono">
+          <span className="text-xs font-semibold text-[#CFEFD2] font-mono">
             +{pointsEarned} Points {count >= 2 ? `• ${count} in a row!` : ''}
           </span>
         )}
@@ -114,7 +113,7 @@ export const AnswerFeedbackBanner: React.FC<AnswerFeedbackProps> = ({
         <button
           type="button"
           onClick={onDismiss}
-          className="ml-2 text-white/70 hover:text-white transition-colors"
+          className="ml-2 text-white/70 hover:text-white transition-colors cursor-pointer"
           aria-label="Dismiss feedback"
         >
           <Icon name="close" size={16} />
@@ -156,8 +155,7 @@ export const StreakMilestoneModal: React.FC<StreakMilestoneModalProps> = ({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [handleDismiss]);
 
-  const isElijah = milestone.count === 7;
-  const isSolomon = milestone.count === 10;
+  const isHighMilestone = milestone.count >= 7;
 
   return (
     <div
@@ -166,71 +164,50 @@ export const StreakMilestoneModal: React.FC<StreakMilestoneModalProps> = ({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className={`w-full max-w-sm rounded-3xl p-6 sm:p-8 text-center flex flex-col items-center gap-4 relative overflow-hidden shadow-2xl border-4 cursor-default ${
-          isElijah
-            ? 'bg-gradient-to-b from-amber-950 via-zinc-900 to-black border-amber-500 text-white shadow-amber-500/50'
-            : isSolomon
-            ? 'bg-gradient-to-b from-purple-950 via-zinc-900 to-black border-purple-400 text-white shadow-purple-500/50'
-            : 'bg-gradient-to-b from-zinc-900 to-zinc-950 border-amber-400/80 text-white shadow-amber-400/30'
-        }`}
+        className="w-full max-w-sm rounded-3xl p-6 sm:p-8 text-center flex flex-col items-center gap-4 relative overflow-hidden shadow-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] text-[var(--on-container)] cursor-default animate-scaleUp"
       >
-        {/* Glowing aura background circle */}
+        {/* Subtle warm sanctuary aura */}
         <div
-          className={`absolute -top-12 left-1/2 -translate-x-1/2 w-48 h-48 rounded-full blur-3xl pointer-events-none opacity-40 ${
-            isElijah ? 'bg-amber-500' : isSolomon ? 'bg-purple-500' : 'bg-emerald-500'
-          }`}
+          className="absolute -top-14 left-1/2 -translate-x-1/2 w-56 h-56 rounded-full blur-3xl pointer-events-none opacity-25"
+          style={{ backgroundColor: isHighMilestone ? 'var(--accent-secondary)' : 'var(--primary-action)' }}
         />
 
         {/* Level Tag Pill */}
-        <span
-          className={`px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-widest border ${
-            isElijah
-              ? 'bg-amber-500/20 text-amber-300 border-amber-400/60'
-              : isSolomon
-              ? 'bg-purple-500/20 text-purple-300 border-purple-400/60'
-              : 'bg-white/10 text-amber-300 border-amber-300/40'
-          }`}
-        >
+        <span className="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary-ink)] border border-[var(--accent-secondary)]/25 relative z-10">
           {milestone.levelTag}
         </span>
 
-        {/* Big Animated Icon / Badge */}
-        <div className="relative my-2">
-          <div className="w-20 h-20 rounded-3xl bg-amber-500/20 text-amber-400 flex items-center justify-center animate-pulse select-none filter drop-shadow-[0_0_20px_rgba(245,158,11,0.6)] border border-amber-400/40">
-            <Icon name={milestone.icon} size={44} />
+        {/* Animated Icon / Badge */}
+        <div className="relative my-2 z-10">
+          <div className="w-20 h-20 rounded-3xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center select-none border border-[var(--accent-secondary)]/30 shadow-sm">
+            <Icon name={milestone.icon} size={42} />
           </div>
-          <div className="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-full bg-amber-500 text-zinc-950 font-black text-xs font-mono shadow-md">
+          <div className="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] font-black text-xs font-mono shadow-sm">
             {milestone.count}x
           </div>
         </div>
 
         {/* Milestone Title */}
-        <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-snug">
+        <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-snug text-[var(--on-container)] relative z-10">
           {milestone.title}
         </h3>
 
         {/* Biblical / Uplifting Subtitle */}
-        <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed max-w-xs font-medium">
+        <p className="text-xs sm:text-sm text-[var(--on-container-variant)] leading-relaxed max-w-xs font-medium relative z-10">
           {milestone.subtitle}
         </p>
 
         {/* Action Button */}
-        <div className="w-full mt-2">
+        <div className="w-full mt-2 relative z-10">
           <Button
-            variant="primary"
+            variant={isHighMilestone ? 'amber' : 'primary'}
             size="lg"
             pill
             onClick={handleDismiss}
-            className={`w-full font-black tracking-wide shadow-lg ${
-              isElijah
-                ? '!bg-gradient-to-r !from-amber-500 !to-rose-500 !text-black !border-none'
-                : isSolomon
-                ? '!bg-gradient-to-r !from-purple-500 !to-indigo-500 !text-white !border-none'
-                : '!bg-amber-500 !text-black !border-none'
-            }`}
+            className="w-full shadow-sm"
           >
             <span className="flex items-center justify-center gap-1.5">
-              <span>Keep Crushing It!</span>
+              <span>Keep Going</span>
               <Icon name="flame" size={18} />
             </span>
           </Button>

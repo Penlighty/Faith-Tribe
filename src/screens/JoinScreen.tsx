@@ -172,8 +172,8 @@ export const JoinScreen: React.FC<JoinScreenProps> = ({
           }}
           className={`px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer border ${
             isOnsiteMode
-              ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-500/30'
-              : 'bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border-blue-500/30'
+              ? 'bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] border-[var(--primary-action)]/30'
+              : 'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)]'
           }`}
         >
           <Icon name={isOnsiteMode ? 'host' : 'link'} size={12} />

@@ -80,7 +80,8 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
           <Button
             variant="tonal"
             size="lg"
-            className="w-full order-2 sm:order-1 font-bold"
+            pill
+            className="w-full order-2 sm:order-1"
             onClick={() => {
               triggerHaptic('light');
               onCancel();
@@ -89,15 +90,18 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
             {isMultiplayer ? 'Stay in Game' : 'Continue Playing'}
           </Button>
 
-          <button
+          <Button
+            variant="danger"
+            size="lg"
+            pill
+            className="w-full order-1 sm:order-2"
             onClick={() => {
               triggerHaptic('heavy');
               onConfirm();
             }}
-            className="w-full order-1 sm:order-2 py-3 px-5 rounded-full font-black text-sm bg-rose-600 hover:bg-rose-700 text-white shadow-md active:scale-98 transition-all cursor-pointer flex items-center justify-center gap-1.5"
           >
             {isMultiplayer ? 'Leave Game' : 'End Game'}
-          </button>
+          </Button>
         </div>
       </Card>
     </div>

@@ -37,9 +37,8 @@ export const Chip: React.FC<ChipProps> = ({
     md: 'h-10 px-4 text-sm gap-2',
   }[size];
 
-  // M3 Expressive segmented filter pill: selected is a clean brand pill; unselected is a clean minimal card-surface pill
   const styleClasses = selected
-    ? 'bg-[var(--primary-action)] text-white font-bold shadow-xs'
+    ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] font-bold shadow-xs'
     : 'bg-[var(--surface-card)] text-[var(--on-container-variant)] hover:text-[var(--on-container)] hover:bg-[var(--surface-container)] border border-[var(--border-tint)] font-semibold';
 
   return (

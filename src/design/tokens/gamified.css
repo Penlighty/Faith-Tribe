@@ -1,147 +1,176 @@
 /**
- * Playful Gamified UI Design Tokens
+ * Faith Tribe Unified Gamified & Journey UI Design Tokens
+ * Harmonized with Sacred Forest (#2F5D3A) & Warm Sanctuary Gold (#C88A1E)
  */
 
 :root {
-  /* Semantic Color Palette */
-  --c-green: #58CC02;
-  --c-green-lip: #58A700;
-  --c-green-tint: #D7FFB8;
-  --c-green-border: #A6EB74;
+  /* Semantic Color Palette mapped to Faith Tribe brand */
+  --c-primary: var(--primary-action, #2F5D3A);
+  --c-green: #2F5D3A;
+  --c-green-lip: #1E4027;
+  --c-green-tint: #E2F2E5;
+  --c-green-border: #9AC9A3;
 
-  --c-blue: #1CB0F6;
-  --c-blue-lip: #1899D6;
-  --c-blue-tint: #DDF3FE;
-  --c-blue-soft: #84D7FF;
-  --c-blue-soft-lip: #6AACCC;
+  --c-blue: #2F5D3A;
+  --c-blue-lip: #1E4027;
+  --c-blue-tint: #E2F2E5;
+  --c-blue-soft: #3D734A;
+  --c-blue-soft-lip: #24482D;
 
-  --c-orange: #FF9600;
-  --c-orange-deep: #CE7C00;
+  --c-orange: #C88A1E;
+  --c-orange-deep: #96640E;
 
-  --c-yellow: #FFC800;
+  --c-yellow: #D9A436;
 
-  --c-red: #FF4B4B;
-  --c-red-lip: #EA2B2B;
-  --c-red-tint: #FFDFE0;
+  --c-red: #B3261E;
+  --c-red-lip: #871B15;
+  --c-red-tint: #FCE8E6;
 
-  --c-purple: #CE82FF;
-  --c-purple-deep: #7B4ECF;
-  --c-purple-tint: #E0D1FC;
+  --c-purple: #6B4E84;
+  --c-purple-deep: #4D3562;
+  --c-purple-tint: #EFEAF5;
 
-  --c-pink: #F28DC9;
+  --c-pink: #B86578;
 
-  /* Neutral Surface & Typography */
-  --c-canvas: #FFFFFF;
-  --c-text: #4B4B4B;
-  --c-text-2: #777777;
-  --c-text-off: #AFAFAF;
-  --c-border: #E5E5E5;
-  --c-surface-muted: #F7F7F7;
-  --c-shadow-blob: #E5E5E5;
+  /* Neutral Surface & Typography aligned with canonical app shell */
+  --c-canvas: var(--bg-tint, #F6F5F0);
+  --c-text: var(--on-container, #1B2A21);
+  --c-text-2: var(--on-container-variant, #4A5A4F);
+  --c-text-off: var(--ft-outline, #7A8479);
+  --c-border: var(--border-tint, rgba(27, 42, 33, 0.12));
+  --c-surface-muted: var(--surface-container, #ECEBE4);
+  --c-shadow-blob: var(--surface-container-high, #E2E0D7);
 
-  /* Radii */
-  --r-tile: 12px;
-  --r-card: 16px;
+  /* Radii aligned with Faith Tribe */
+  --r-tile: 14px;
+  --r-card: 20px;
   --r-button: 16px;
-  --r-banner: 16px;
+  --r-banner: 20px;
   --r-pill: 999px;
-  --r-nav: 14px;
+  --r-nav: 16px;
 
-  /* Elevation Lip */
-  --lip: 4px;
+  /* Subtle Tactile Lip */
+  --lip: 3px;
   --lip-tile: 2px;
-  --lip-node: 8px;
+  --lip-node: 5px;
 
-  /* Typography */
-  --font-gamified: 'Nunito', 'DIN Round Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  /* Unified Typography */
+  --font-gamified: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif;
 }
 
 .dark {
-  --c-canvas: #131F24;
-  --c-surface-muted: #202F36;
-  --c-border: #37464F;
-  --c-text: #F1F5F9;
-  --c-text-2: #94A3B8;
-  --c-text-off: #64748B;
-  --c-shadow-blob: #202F36;
-  --c-blue-tint: #183344;
-  --c-green-tint: #16361C;
-  --c-red-tint: #3B1C1D;
-  --c-purple-tint: #2A1D3D;
+  --c-primary: var(--primary-action, #86D696);
+  --c-green: #86D696;
+  --c-green-lip: #55A666;
+  --c-green-tint: rgba(134, 214, 150, 0.14);
+  --c-green-border: rgba(134, 214, 150, 0.35);
+
+  --c-blue: #86D696;
+  --c-blue-lip: #55A666;
+  --c-blue-tint: rgba(134, 214, 150, 0.14);
+  --c-blue-soft: #2F5D3A;
+  --c-blue-soft-lip: #1D3D25;
+
+  --c-orange: #E4B45A;
+  --c-orange-deep: #B5862F;
+  --c-yellow: #E4B45A;
+
+  --c-red: #E87D76;
+  --c-red-lip: #B84C46;
+  --c-red-tint: rgba(232, 125, 118, 0.14);
+
+  /* Avoid purple accents on dark backgrounds — use warm sanctuary gold */
+  --c-purple: #E4B45A;
+  --c-purple-deep: #B5862F;
+  --c-purple-tint: rgba(228, 180, 90, 0.14);
+
+  --c-canvas: var(--bg-tint, #111714);
+  --c-surface-muted: var(--surface-container, #18211C);
+  --c-border: var(--border-tint, rgba(230, 236, 231, 0.12));
+  --c-text: var(--on-container, #E6ECE7);
+  --c-text-2: var(--on-container-variant, #A8B7AC);
+  --c-text-off: #748479;
+  --c-shadow-blob: var(--surface-container-high, #212D26);
 }
 
-/* 3D Tactile Lip Buttons */
+/* Tactile Brand Buttons (Journey & Lesson screens) */
 .btn-gamified {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 52px;
+  height: 50px;
   padding: 0 24px;
   border-radius: var(--r-button);
   font-family: var(--font-gamified);
   font-weight: 800;
-  font-size: 16px;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.03em;
   border: none;
   cursor: pointer;
   user-select: none;
   position: relative;
-  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
   outline: none;
 }
 
+.btn-gamified:hover:not(:disabled) {
+  filter: brightness(1.04);
+}
+
 .btn-gamified:active:not(:disabled) {
-  transform: translateY(4px);
+  transform: translateY(3px);
   box-shadow: 0 0 0 transparent !important;
 }
 
-.btn-gamified-green {
-  background: var(--c-green);
-  color: #FFFFFF;
-  box-shadow: 0 4px 0 var(--c-green-lip);
-}
-
+.btn-gamified-green,
 .btn-gamified-blue {
-  background: var(--c-blue);
-  color: #FFFFFF;
-  box-shadow: 0 4px 0 var(--c-blue-lip);
+  background: var(--primary-action, #2F5D3A);
+  color: var(--primary-action-text, #FFFFFF);
+  box-shadow: 0 3px 0 var(--c-green-lip);
 }
 
 .btn-gamified-red {
   background: var(--c-red);
   color: #FFFFFF;
-  box-shadow: 0 4px 0 var(--c-red-lip);
+  box-shadow: 0 3px 0 var(--c-red-lip);
+}
+
+.dark .btn-gamified-red {
+  color: #2B0B09;
 }
 
 .btn-gamified-yellow {
   background: var(--c-yellow);
-  color: #4B4B4B;
-  box-shadow: 0 4px 0 var(--c-orange-deep);
+  color: #1B2A21;
+  box-shadow: 0 3px 0 var(--c-orange-deep);
 }
 
 .btn-gamified-purple {
   background: var(--c-purple);
   color: #FFFFFF;
-  box-shadow: 0 4px 0 var(--c-purple-deep);
+  box-shadow: 0 3px 0 var(--c-purple-deep);
+}
+
+.dark .btn-gamified-purple {
+  color: #1B2A21;
 }
 
 .btn-gamified-secondary {
-  background: #FFFFFF;
-  color: var(--c-blue);
-  border: 2px solid var(--c-border);
-  box-shadow: 0 4px 0 var(--c-border);
+  background: var(--surface-card, #FFFFFF);
+  color: var(--on-container, #1B2A21);
+  border: 1.5px solid var(--border-tint);
+  box-shadow: 0 3px 0 var(--border-tint);
 }
 
 .btn-gamified-outline {
   background: transparent;
-  color: var(--c-green-lip);
-  border: 2px solid var(--c-green-border);
-  box-shadow: 0 4px 0 var(--c-green-border);
+  color: var(--primary-action, #2F5D3A);
+  border: 1.5px solid var(--c-green-border);
+  box-shadow: 0 3px 0 var(--c-green-border);
 }
 
 .btn-gamified:disabled {
-  background: var(--c-border) !important;
+  background: var(--surface-container-high, #E2E0D7) !important;
   color: var(--c-text-off) !important;
   box-shadow: none !important;
   cursor: not-allowed;
@@ -153,12 +182,12 @@
   height: 44px;
   padding: 0 16px;
   border-radius: var(--r-tile);
-  background: #FFFFFF;
-  border: 2px solid var(--c-border);
-  box-shadow: 0 2px 0 var(--c-border);
+  background: var(--surface-card, #FFFFFF);
+  border: 1.5px solid var(--border-tint);
+  box-shadow: 0 2px 0 var(--border-tint);
   font-family: var(--font-gamified);
   font-weight: 700;
-  font-size: 16px;
+  font-size: 15px;
   color: var(--c-text);
   display: inline-flex;
   align-items: center;
@@ -176,29 +205,29 @@
 .tile-gamified-slot {
   height: 44px;
   border-radius: var(--r-tile);
-  background: var(--c-border);
-  opacity: 0.6;
+  background: var(--surface-container-high);
+  opacity: 0.7;
 }
 
 .tile-gamified-correct {
   background: var(--c-green-tint);
   border-color: var(--c-green-border);
-  color: var(--c-green-lip);
+  color: var(--c-green);
   box-shadow: 0 2px 0 var(--c-green-border);
 }
 
 .tile-gamified-incorrect {
   background: var(--c-red-tint);
   border-color: var(--c-red);
-  color: var(--c-red-lip);
+  color: var(--c-red);
   box-shadow: 0 2px 0 var(--c-red-lip);
 }
 
-/* Glossy Tube Progress Bar */
+/* Smooth Progress Bar */
 .progress-gamified {
-  height: 14px;
+  height: 12px;
   border-radius: var(--r-pill);
-  background: var(--c-border);
+  background: var(--surface-container-high, #E2E0D7);
   position: relative;
   overflow: hidden;
 }
@@ -206,7 +235,7 @@
 .progress-gamified-fill {
   height: 100%;
   border-radius: var(--r-pill);
-  background: var(--c-orange);
+  background: var(--primary-action, #2F5D3A);
   position: relative;
   transition: width 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
@@ -219,67 +248,70 @@
   top: 2px;
   height: 3px;
   border-radius: 2px;
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.3);
 }
 
-/* Sine-Wave Journey Path Square Milestone Nodes */
+/* Journey Path Milestone Nodes */
 .path-node-puck {
-  width: 72px;
-  height: 72px;
-  border-radius: 18px;
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   user-select: none;
-  transition: transform 0.12s ease;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 
 .path-node-current {
-  background: var(--c-blue-soft);
-  box-shadow: 0 8px 0 var(--c-blue-soft-lip);
+  background: var(--primary-action, #2F5D3A);
+  color: var(--primary-action-text, #FFFFFF);
+  box-shadow: 0 5px 0 var(--c-green-lip);
 }
 
 .path-node-current:active {
-  transform: translateY(8px);
+  transform: translateY(5px);
   box-shadow: 0 0 0 transparent;
 }
 
 .path-node-complete {
-  background: var(--c-green);
-  box-shadow: 0 8px 0 var(--c-green-lip);
+  background: #3B7349;
+  color: #FFFFFF;
+  box-shadow: 0 5px 0 #24482D;
+}
+
+.dark .path-node-complete {
+  background: #2F5D3A;
+  color: #CFEFD2;
+  box-shadow: 0 5px 0 #1B3922;
 }
 
 .path-node-complete:active {
-  transform: translateY(8px);
+  transform: translateY(5px);
   box-shadow: 0 0 0 transparent;
 }
 
-.path-node-gold {
-  background: var(--c-yellow);
-  box-shadow: 0 8px 0 var(--c-orange-deep);
-}
-
-.path-node-gold:active {
-  transform: translateY(8px);
-  box-shadow: 0 0 0 transparent;
-}
-
+.path-node-gold,
 .path-node-missed {
   background: var(--c-yellow);
-  box-shadow: 0 8px 0 var(--c-orange-deep);
+  color: #1B2A21;
+  box-shadow: 0 5px 0 var(--c-orange-deep);
   cursor: pointer;
 }
 
+.path-node-gold:active,
 .path-node-missed:active {
-  transform: translateY(8px);
+  transform: translateY(5px);
   box-shadow: 0 0 0 transparent;
 }
 
 .path-node-locked {
-  background: var(--c-border);
-  box-shadow: 0 8px 0 #B8B8B8;
+  background: var(--surface-container-high, #E2E0D7);
+  color: var(--c-text-off);
+  border: 1.5px solid var(--border-tint);
+  box-shadow: 0 4px 0 var(--surface-container-highest, #D7D5CA);
   cursor: not-allowed;
 }
 

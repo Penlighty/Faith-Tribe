@@ -106,12 +106,12 @@ export const SettingsScreen: React.FC = () => {
                 <Icon name="tribe" size={14} /> Ancestral Tribe Calling
               </span>
               {user?.tribalAssessment ? (
-                <span className="text-[10px] font-mono font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                <span className="text-[10px] font-mono font-bold bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] px-2.5 py-0.5 rounded-full flex items-center gap-1">
                   <Icon name="check" size={10} />
                   <span>{user.tribalAssessment.matchPercentage}% Alignment</span>
                 </span>
               ) : (
-                <span className="text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 px-2 py-0.5 rounded-full">
+                <span className="text-[10px] font-bold bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary-ink)] px-2.5 py-0.5 rounded-full">
                   Unassessed
                 </span>
               )}
@@ -136,11 +136,11 @@ export const SettingsScreen: React.FC = () => {
             <div className="pt-2 border-t border-[var(--border-tint)] flex items-center justify-between gap-2 flex-wrap">
               <div className="text-[11px] text-[var(--on-container-variant)] flex items-center gap-1">
                 {cooldown.canRetake ? (
-                  <span className="text-emerald-700 dark:text-emerald-300 font-bold flex items-center gap-1">
+                  <span className="text-[var(--primary-action)] font-bold flex items-center gap-1">
                     <Icon name="bolt" size={12} /> Calling Assessment Ready
                   </span>
                 ) : (
-                  <span className="text-amber-700 dark:text-amber-300 font-medium flex items-center gap-1">
+                  <span className="text-[var(--accent-secondary)] font-medium flex items-center gap-1">
                     <Icon name="lock" size={12} /> Locked &bull; Retake in {cooldown.daysRemaining} days
                   </span>
                 )}
@@ -155,7 +155,7 @@ export const SettingsScreen: React.FC = () => {
                   triggerHaptic('light');
                   setShowAssessmentModal(true);
                 }}
-                className="font-black text-xs px-3 shadow-xs"
+                className="px-3.5"
               >
                 {user?.tribalAssessment ? 'Retake Assessment' : 'Take 7-Trait Assessment'}
               </Button>
@@ -211,7 +211,7 @@ export const SettingsScreen: React.FC = () => {
                   soundManager.playChime(soundEnabled);
                   triggerHaptic('light');
                 }}
-                className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-[var(--surface-container-high)] hover:bg-[var(--primary-action)] hover:text-white transition-colors cursor-pointer border border-[var(--border-tint)] flex items-center gap-1"
+                className="px-3 py-1 rounded-full text-[11px] font-bold bg-[var(--surface-card)] hover:bg-[var(--primary-action)] hover:text-[var(--primary-action-text)] transition-colors cursor-pointer border border-[var(--border-tint)] flex items-center gap-1"
               >
                 <span>Test Chime</span>
                 <Icon name="sound-on" size={13} />
@@ -222,7 +222,7 @@ export const SettingsScreen: React.FC = () => {
             <div className="flex flex-col gap-1.5">
               <div className="flex items-center justify-between text-xs font-bold">
                 <span className="flex items-center gap-1.5">
-                  {masterVolume === 0 ? <Icon name="sound-off" size={16} className="text-rose-500" /> : <Icon name="sound-on" size={16} className="text-[var(--primary-action)]" />}
+                  {masterVolume === 0 ? <Icon name="sound-off" size={16} className="text-[var(--ft-error)]" /> : <Icon name="sound-on" size={16} className="text-[var(--primary-action)]" />}
                   Master Volume
                 </span>
                 <span className="font-mono text-[var(--primary-action)]">{Math.round(masterVolume * 100)}%</span>
@@ -241,7 +241,7 @@ export const SettingsScreen: React.FC = () => {
             <div className="flex flex-col gap-1.5 pt-2 border-t border-[var(--border-tint)]">
               <div className="flex items-center justify-between text-xs font-bold">
                 <span className="flex items-center gap-1.5">
-                  {sfxVolume === 0 ? <Icon name="sound-off" size={16} className="text-rose-500" /> : <Icon name="sound-on" size={16} className="text-[var(--primary-action)]" />}
+                  {sfxVolume === 0 ? <Icon name="sound-off" size={16} className="text-[var(--ft-error)]" /> : <Icon name="sound-on" size={16} className="text-[var(--primary-action)]" />}
                   Sound Effects (SFX)
                 </span>
                 <span className="font-mono text-[var(--primary-action)]">{Math.round(sfxVolume * 100)}%</span>
@@ -260,7 +260,7 @@ export const SettingsScreen: React.FC = () => {
             <div className="flex flex-col gap-1.5 pt-2 border-t border-[var(--border-tint)]">
               <div className="flex items-center justify-between text-xs font-bold">
                 <span className="flex items-center gap-1.5">
-                  <Sparkles size={14} className="text-amber-500" />
+                  <Sparkles size={14} className="text-[var(--accent-secondary)]" />
                   Ambient &amp; Chime Tone
                 </span>
                 <span className="font-mono text-[var(--primary-action)]">{Math.round(ambientVolume * 100)}%</span>
@@ -296,13 +296,13 @@ export const SettingsScreen: React.FC = () => {
               <button
                 onClick={() => setSoundEnabled(!soundEnabled)}
                 className={`w-12 h-7 rounded-full transition-colors relative cursor-pointer ${
-                  soundEnabled ? 'bg-[var(--primary-action)]' : 'bg-gray-300 dark:bg-gray-700'
+                  soundEnabled ? 'bg-[var(--primary-action)]' : 'bg-[var(--surface-container-highest)]'
                 }`}
                 aria-label="Toggle Sound Effects"
               >
                 <div
-                  className={`w-5 h-5 rounded-full bg-white transition-transform ${
-                    soundEnabled ? 'translate-x-6' : 'translate-x-1'
+                  className={`w-5 h-5 rounded-full transition-transform shadow-xs ${
+                    soundEnabled ? 'translate-x-6 bg-[var(--primary-action-text)]' : 'translate-x-1 bg-[var(--surface-card)]'
                   }`}
                 />
               </button>
@@ -325,13 +325,13 @@ export const SettingsScreen: React.FC = () => {
                   setHapticsEnabled(!hapticsEnabled);
                 }}
                 className={`w-12 h-7 rounded-full transition-colors relative cursor-pointer ${
-                  hapticsEnabled ? 'bg-[var(--primary-action)]' : 'bg-gray-300 dark:bg-gray-700'
+                  hapticsEnabled ? 'bg-[var(--primary-action)]' : 'bg-[var(--surface-container-highest)]'
                 }`}
                 aria-label="Toggle Haptic Feedback"
               >
                 <div
-                  className={`w-5 h-5 rounded-full bg-white transition-transform ${
-                    hapticsEnabled ? 'translate-x-6' : 'translate-x-1'
+                  className={`w-5 h-5 rounded-full transition-transform shadow-xs ${
+                    hapticsEnabled ? 'translate-x-6 bg-[var(--primary-action-text)]' : 'translate-x-1 bg-[var(--surface-card)]'
                   }`}
                 />
               </button>
@@ -351,13 +351,13 @@ export const SettingsScreen: React.FC = () => {
               <button
                 onClick={() => setReducedMotion(!reducedMotion)}
                 className={`w-12 h-7 rounded-full transition-colors relative cursor-pointer ${
-                  reducedMotion ? 'bg-[var(--primary-action)]' : 'bg-gray-300 dark:bg-gray-700'
+                  reducedMotion ? 'bg-[var(--primary-action)]' : 'bg-[var(--surface-container-highest)]'
                 }`}
                 aria-label="Toggle Reduced Motion"
               >
                 <div
-                  className={`w-5 h-5 rounded-full bg-white transition-transform ${
-                    reducedMotion ? 'translate-x-6' : 'translate-x-1'
+                  className={`w-5 h-5 rounded-full transition-transform shadow-xs ${
+                    reducedMotion ? 'translate-x-6 bg-[var(--primary-action-text)]' : 'translate-x-1 bg-[var(--surface-card)]'
                   }`}
                 />
               </button>

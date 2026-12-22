@@ -243,10 +243,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <Card
           variant="elevated"
           padding="md"
-          className="border-2 border-emerald-500 bg-emerald-500/10 flex items-center justify-between gap-3 shadow-md"
+          className="border-[1.5px] border-[var(--primary-action)] bg-[var(--ft-primary-container)]/40 flex items-center justify-between gap-3 shadow-sm"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="w-9 h-9 rounded-xl bg-emerald-500 text-white flex items-center justify-center shrink-0">
+            <span className="w-9 h-9 rounded-xl bg-[var(--primary-action)] text-[var(--primary-action-text)] flex items-center justify-center shrink-0">
               <Icon name="games" size={18} />
             </span>
             <div className="flex flex-col min-w-0">
@@ -273,7 +273,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 onQuickJoin();
               }
             }}
-            className="font-black text-xs bg-emerald-600 hover:bg-emerald-500 text-white shrink-0"
+            className="shrink-0"
           >
             Join
           </Button>
@@ -292,7 +292,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               setShowGamePicker(true);
             }
           }}
-          className="p-4 sm:p-5 rounded-2xl bg-[var(--primary-action)] text-white hover:brightness-105 active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-sm font-black text-sm sm:text-base cursor-pointer"
+          className="p-4 sm:p-5 rounded-2xl bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:bg-[var(--primary-action-hover)] active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-sm font-extrabold text-sm sm:text-base cursor-pointer"
         >
           <Icon name="host" size={20} />
           <span>Host Game</span>
@@ -304,7 +304,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             triggerHaptic('light');
             onQuickJoin();
           }}
-          className="p-4 sm:p-5 rounded-2xl bg-[var(--surface-container-high)] text-[var(--on-container)] hover:bg-[var(--surface-container-highest)] border border-[var(--border-tint)] active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-xs font-black text-sm sm:text-base cursor-pointer"
+          className="p-4 sm:p-5 rounded-2xl bg-[var(--surface-card)] text-[var(--on-container)] hover:bg-[var(--surface-container)] border border-[var(--border-tint)] active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-xs font-extrabold text-sm sm:text-base cursor-pointer"
         >
           <Icon name="join" size={20} />
           <span>Join with Code</span>
@@ -315,10 +315,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {onOpenJourneyPath && (
         <div
           onClick={onOpenJourneyPath}
-          className="group w-full p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] hover:border-[var(--primary-action)]/50 hover:shadow-xs transition-all cursor-pointer flex items-center justify-between gap-3 select-none"
+          className="group w-full p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] hover:border-[var(--primary-action)]/45 hover:shadow-xs transition-all cursor-pointer flex items-center justify-between gap-3 select-none"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
+            <span className="w-9 h-9 rounded-xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
               <Icon name="star" variant="tonal" size={18} />
             </span>
             <div className="flex flex-col min-w-0">
@@ -331,7 +331,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
           </div>
 
-          <span className="shrink-0 px-3.5 py-1.5 rounded-full bg-[var(--primary-action)] text-white text-xs font-bold flex items-center gap-1.5 shadow-xs group-hover:brightness-105 transition-all">
+          <span className="shrink-0 px-3.5 py-1.5 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] text-xs font-bold flex items-center gap-1.5 shadow-xs group-hover:bg-[var(--primary-action-hover)] transition-colors">
             <span>Continue</span>
             <Icon name="arrow-right" size={13} className="group-hover:translate-x-0.5 transition-transform" />
           </span>
@@ -521,7 +521,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
 const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onClick }) => {
   const visual = GAME_VISUALS[toVisualGameId(game.id)];
+  const { isDark } = useTheme();
   const isSoloAndGroup = game.minPlayers === 1;
+
+  const cardBg = isDark
+    ? `color-mix(in srgb, ${visual.ink} 36%, #18211C 64%)`
+    : visual.container;
+  const cardInk = isDark ? visual.container : visual.ink;
 
   return (
     <Card
@@ -530,18 +536,18 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
       interactive
       onClick={onClick}
       style={{
-        backgroundColor: visual.container,
-        color: visual.ink,
+        backgroundColor: cardBg,
+        color: cardInk,
       }}
       className="group flex flex-col justify-between rounded-[24px] border border-black/5 dark:border-white/10 hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-pointer overflow-hidden relative"
     >
       {/* Visual illustration / badge area */}
       <div className="p-4 pb-1 flex flex-col gap-2 relative z-10">
         <div className="flex items-center justify-between">
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/15">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-black/8 dark:bg-white/12">
             {isSoloAndGroup ? 'Devotional' : 'Fellowship'}
           </span>
-          <span className="text-xs font-mono font-bold flex items-center gap-1 opacity-75">
+          <span className="text-xs font-mono font-bold flex items-center gap-1 opacity-80">
             <Icon name="timer" size={13} /> {game.estimatedMinutes}m
           </span>
         </div>
@@ -557,8 +563,8 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
           {game.name}
         </h3>
 
-        <div className="flex items-center justify-end text-[11px] font-bold opacity-75">
-          <Icon name="arrow-right" size={15} className="opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
+        <div className="flex items-center justify-end text-[11px] font-bold opacity-80">
+          <Icon name="arrow-right" size={15} className="opacity-65 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
         </div>
       </div>
     </Card>
@@ -567,8 +573,13 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
 
 const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
   const visual = GAME_VISUALS[toVisualGameId(game.id)] || GAME_VISUALS[game.id];
-  const { triggerHaptic } = useTheme();
+  const { triggerHaptic, isDark } = useTheme();
   const canPlaySolo = game.minPlayers === 1;
+
+  const cardBg = isDark
+    ? `color-mix(in srgb, ${visual.ink} 36%, #18211C 64%)`
+    : visual.container;
+  const cardInk = isDark ? visual.container : visual.ink;
 
   return (
     <Card
@@ -576,18 +587,18 @@ const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
       padding="none"
       onClick={() => triggerHaptic('light')}
       style={{
-        backgroundColor: visual.container,
-        color: visual.ink,
+        backgroundColor: cardBg,
+        color: cardInk,
       }}
       className="flex flex-col justify-between rounded-[24px] border border-black/5 dark:border-white/10 opacity-75 transition-all duration-200 overflow-hidden relative cursor-default"
     >
       {/* Visual illustration / badge area */}
       <div className="p-4 pb-1 flex flex-col gap-2 relative z-10">
         <div className="flex items-center justify-between">
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/15">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-black/8 dark:bg-white/12">
             {game.categoryTag}
           </span>
-          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-black/10 dark:bg-white/15 text-current">
+          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-black/10 dark:bg-white/12 text-current">
             Coming soon
           </span>
         </div>
@@ -603,7 +614,7 @@ const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
           {game.name}
         </h3>
 
-        <div className="flex items-center justify-between text-[11px] font-bold opacity-75">
+        <div className="flex items-center justify-between text-[11px] font-bold opacity-80">
           <span
             title={canPlaySolo ? "1+ players (Solo or Group)" : "Multiplayer only (2+ players)"}
             aria-label={canPlaySolo ? "1 or more players" : "Multiplayer only"}

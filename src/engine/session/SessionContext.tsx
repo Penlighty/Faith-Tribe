@@ -121,15 +121,15 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     return next;
   }, []);
 
-  // Update theme seed color when game changes
+  // Update theme seed color only when inside an active session
   useEffect(() => {
-    if (config.selectedGameId) {
+    if (snapshot && config.selectedGameId) {
       const game = gameRegistry.get(config.selectedGameId);
       if (game?.meta?.accentSeedColor) {
         setPaletteKey(game.meta.accentSeedColor);
       }
     }
-  }, [config.selectedGameId, setPaletteKey]);
+  }, [snapshot, config.selectedGameId, setPaletteKey]);
 
   const isAdvancingPhaseRef = useRef<boolean>(false);
   const pendingBroadcastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);

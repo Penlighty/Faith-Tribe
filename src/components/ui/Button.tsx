@@ -41,46 +41,40 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       if (onClick) onClick(e);
     };
 
-    // Base sizing with tactile vertical rhythm
+    // Base sizing with consistent typography & vertical rhythm
     const sizeClasses = {
-      sm: 'h-10 px-4 text-xs font-black tracking-wider gap-1.5',
-      md: 'h-12 px-6 text-sm font-black tracking-wider gap-2',
-      lg: 'h-14 px-8 text-base font-black tracking-wider gap-2.5',
-      hero: 'h-16 px-10 text-lg font-black tracking-wide gap-3',
-      icon: 'w-11 h-11 p-0 flex items-center justify-center',
+      sm: 'h-9 px-4 text-xs font-bold tracking-tight gap-1.5',
+      md: 'h-11 px-5 text-sm font-bold tracking-tight gap-2',
+      lg: 'h-13 px-7 text-sm sm:text-base font-extrabold tracking-tight gap-2.5',
+      hero: 'h-14 px-8 text-base font-extrabold tracking-tight gap-2.5',
+      icon: 'w-10 h-10 p-0 flex items-center justify-center',
     }[size];
 
-    // Tactile 3D button styling with solid bottom bevel & pressed downward push
     const isFinalOrSuccess = variant === 'success' || variant === 'final';
     const isAmberOrWarning = variant === 'amber' || variant === 'warning';
 
     let variantClasses = '';
     if (isFinalOrSuccess) {
-      // Final steps / gameplay final step: Vibrant Emerald Green with darker green 3D lip
       variantClasses =
-        'bg-[#58CC02] hover:bg-[#4EBA02] text-white shadow-[0_4px_0_#58A700] active:shadow-none active:translate-y-[4px] border-t border-white/20';
+        'bg-[var(--ft-success)] hover:brightness-105 text-white dark:text-[#0A2E14] shadow-sm active:scale-[0.98]';
     } else if (variant === 'primary') {
-      // Standard / preliminary steps: Vibrant Brand Sky Blue / Cyan (Image 3)
       variantClasses =
-        'bg-[#1CB0F6] hover:bg-[#1899D6] text-white shadow-[0_4px_0_#1899D6] active:shadow-none active:translate-y-[4px] border-t border-white/25';
+        'bg-[var(--primary-action)] hover:bg-[var(--primary-action-hover)] text-[var(--primary-action-text)] shadow-sm active:scale-[0.98]';
     } else if (isAmberOrWarning) {
-      // Rewards, coins, milestones: Warm Gold / Amber
       variantClasses =
-        'bg-[#FF9600] hover:bg-[#E08500] text-white shadow-[0_4px_0_#CE7C00] active:shadow-none active:translate-y-[4px] border-t border-white/25';
+        'bg-[#C88A1E] hover:bg-[#B27816] dark:bg-[#E4B45A] dark:hover:bg-[#EDC474] text-white dark:text-[#1B2A21] shadow-sm active:scale-[0.98]';
     } else if (variant === 'danger') {
-      // Destructive / danger actions: Vibrant Crimson
       variantClasses =
-        'bg-[#FF4B4B] hover:bg-[#E53939] text-white shadow-[0_4px_0_#EA2B2B] active:shadow-none active:translate-y-[4px] border-t border-white/20';
+        'bg-[var(--ft-error)] hover:brightness-105 text-[var(--ft-on-error)] shadow-sm active:scale-[0.98]';
     } else if (variant === 'tonal') {
-      // Preliminary steps "Back" / "Previous" / Secondary: Tonal with subtle 3D bevel
       variantClasses =
-        'bg-[var(--surface-container-high)] text-[var(--on-container)] hover:bg-[var(--surface-container)] shadow-[0_4px_0_var(--border-tint)] active:shadow-none active:translate-y-[4px] border border-[var(--border-tint)]/60';
+        'bg-[var(--surface-container-high)] text-[var(--on-container)] hover:bg-[var(--surface-container-highest)] border border-[var(--border-tint)] shadow-xs active:scale-[0.98]';
     } else if (variant === 'outlined') {
       variantClasses =
-        'border-2 border-[var(--border-tint)] text-[var(--on-container)] bg-transparent hover:bg-[var(--surface-container)]/50 active:translate-y-[2px]';
+        'border-[1.5px] border-[var(--border-tint)] text-[var(--on-container)] bg-transparent hover:bg-[var(--surface-container)] active:scale-[0.98]';
     } else if (variant === 'ghost') {
       variantClasses =
-        'text-[var(--on-container)] bg-transparent hover:bg-[var(--surface-container)]/60 active:translate-y-[1px]';
+        'text-[var(--on-container-variant)] hover:text-[var(--on-container)] bg-transparent hover:bg-[var(--surface-container)] active:scale-[0.98]';
     }
 
     const borderRadius = pill ? '9999px' : '16px';
@@ -91,21 +85,20 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         disabled={disabled}
         onClick={handleClick}
         style={{ borderRadius }}
-        whileHover={reducedMotion || disabled ? undefined : { filter: 'brightness(1.04)' }}
         whileTap={
           reducedMotion || disabled
             ? undefined
             : {
-                y: 4,
-                transition: { duration: 0.05, ease: 'easeOut' },
+                scale: 0.98,
+                transition: { duration: 0.08, ease: 'easeOut' },
               }
         }
-        className={`inline-flex items-center justify-center uppercase select-none cursor-pointer transition-all outline-none disabled:opacity-40 disabled:cursor-not-allowed disabled:shadow-none disabled:translate-y-0 ${sizeClasses} ${variantClasses} ${className}`}
+        className={`inline-flex items-center justify-center select-none cursor-pointer transition-all outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary-action)]/40 disabled:opacity-45 disabled:cursor-not-allowed disabled:shadow-none ${sizeClasses} ${variantClasses} ${className}`}
         {...motionProps}
       >
-        {leftIcon && <span className="inline-flex shrink-0 items-center mr-1">{leftIcon}</span>}
+        {leftIcon && <span className="inline-flex shrink-0 items-center">{leftIcon}</span>}
         {children && <span className="inline-flex items-center justify-center gap-1.5">{children}</span>}
-        {rightIcon && <span className="inline-flex shrink-0 items-center ml-1">{rightIcon}</span>}
+        {rightIcon && <span className="inline-flex shrink-0 items-center">{rightIcon}</span>}
       </motion.button>
     );
   }
