@@ -33,13 +33,12 @@ export const Chip: React.FC<ChipProps> = ({
   };
 
   const sizeClasses = {
-    sm: 'h-8 px-3 text-xs gap-1.5',
-    md: 'h-10 px-4 text-sm gap-2',
+    sm: 'h-9 px-2.5 sm:px-3.5 text-xs gap-1 sm:gap-1.5 whitespace-nowrap',
+    md: 'h-11 px-4 text-sm gap-2 whitespace-nowrap',
   }[size];
 
-  // M3 Expressive segmented filter pill: selected is a clean brand pill; unselected is a clean minimal card-surface pill
   const styleClasses = selected
-    ? 'bg-[var(--primary-action)] text-white font-bold shadow-xs'
+    ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] font-bold shadow-xs'
     : 'bg-[var(--surface-card)] text-[var(--on-container-variant)] hover:text-[var(--on-container)] hover:bg-[var(--surface-container)] border border-[var(--border-tint)] font-semibold';
 
   return (

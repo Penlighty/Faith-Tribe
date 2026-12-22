@@ -134,7 +134,7 @@ export const CreateTribeModal: React.FC<CreateTribeModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-4 max-h-[92vh] overflow-y-auto relative animate-scaleUp select-none"
+        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-4 max-h-[92vh] overflow-y-auto relative animate-scaleUp select-none"
       >
         {/* Top Header with Stepper Progress */}
         <div className="flex items-start justify-between gap-4 border-b border-[var(--border-tint)]/60 pb-3">

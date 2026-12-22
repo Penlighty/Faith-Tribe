@@ -37,7 +37,7 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col items-center text-center gap-4 relative overflow-hidden animate-scaleUp"
+        className="w-full max-w-md bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col items-center text-center gap-4 relative overflow-hidden animate-scaleUp"
       >
         {/* Close icon button */}
         <button
@@ -63,15 +63,15 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
         {/* Heading */}
         <div className="flex flex-col gap-1.5 px-2">
           <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--on-container-variant)]">
-            {isMultiplayer ? 'Active Multiplayer Session' : 'Solo Practice In Progress'}
+            {isMultiplayer ? 'Active Multiplayer Session' : 'Game In Progress'}
           </span>
           <h2 className="text-2xl font-black text-[var(--on-container)]">
-            {isMultiplayer ? 'Leave Multiplayer Game?' : 'End Practice Game?'}
+            {isMultiplayer ? 'Leave Multiplayer Game?' : 'Leave Game?'}
           </h2>
           <p className="text-sm font-medium text-[var(--on-container-variant)] leading-relaxed mt-1">
             {isMultiplayer
               ? 'Leaving now will remove you from this game. Other players in the room will continue playing without you.'
-              : 'Leaving now will end your practice session and discard your current score and streak.'}
+              : 'Leaving now will end your current game and discard your score and streak.'}
           </p>
         </div>
 
@@ -80,7 +80,8 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
           <Button
             variant="tonal"
             size="lg"
-            className="w-full order-2 sm:order-1 font-bold"
+            pill
+            className="w-full order-2 sm:order-1"
             onClick={() => {
               triggerHaptic('light');
               onCancel();
@@ -89,15 +90,18 @@ export const LeaveConfirmationModal: React.FC<LeaveConfirmationModalProps> = ({
             {isMultiplayer ? 'Stay in Game' : 'Continue Playing'}
           </Button>
 
-          <button
+          <Button
+            variant="danger"
+            size="lg"
+            pill
+            className="w-full order-1 sm:order-2"
             onClick={() => {
               triggerHaptic('heavy');
               onConfirm();
             }}
-            className="w-full order-1 sm:order-2 py-3 px-5 rounded-full font-black text-sm bg-rose-600 hover:bg-rose-700 text-white shadow-md active:scale-98 transition-all cursor-pointer flex items-center justify-center gap-1.5"
           >
             {isMultiplayer ? 'Leave Game' : 'End Game'}
-          </button>
+          </Button>
         </div>
       </Card>
     </div>

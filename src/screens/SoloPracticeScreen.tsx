@@ -328,47 +328,47 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
       <div className="flex items-center justify-between">
         <button
           onClick={() => setShowSummary(true)}
-          className="flex items-center gap-1.5 text-sm font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-colors cursor-pointer"
+          className="flex items-center gap-1.5 text-sm font-semibold text-[var(--on-container-variant)] hover:text-[var(--on-container)] transition-colors cursor-pointer"
         >
           <span>←</span>
-          <span>Practice Hub</span>
+          <span>Back to Games</span>
         </button>
 
         <div className="flex items-center gap-3">
           {/* Strikes / Lifeline Hearts */}
-          <div className="px-3 py-1.5 rounded-full bg-rose-50/80 dark:bg-rose-950/40 border border-rose-200/60 dark:border-rose-900/40 shadow-xs flex items-center">
+          <div className="px-3 py-1.5 rounded-full bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-xs flex items-center">
             <LifelineHearts strikes={strikes} size={18} />
           </div>
 
           {/* Current Score */}
-          <span className="font-mono text-xs font-bold px-3 py-1 rounded-full bg-cyan-100 dark:bg-cyan-950 text-cyan-800 dark:text-cyan-200 shadow-sm">
+          <span className="font-mono text-xs font-bold px-3 py-1 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] shadow-xs">
             {score} pts
           </span>
         </div>
       </div>
 
       {/* Level & Progress Banner */}
-      <Card className="p-4 bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-sm">
+      <Card variant="surface" padding="sm" className="shadow-xs">
         <div className="flex items-center justify-between mb-2">
           <div className="flex items-center gap-2">
             <span className={`px-2.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${LEVEL_CONFIGS[currentLevel].badgeColor}`}>
               {LEVEL_CONFIGS[currentLevel].name}
             </span>
             {streak > 1 && (
-              <span className="text-xs font-bold text-amber-500 animate-pulse">
+              <span className="text-xs font-bold text-[var(--accent-secondary)]">
                 🔥 {streak} Streak
               </span>
             )}
           </div>
-          <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+          <span className="text-xs font-semibold text-[var(--on-container-variant)]">
             {levelProgress} / {currentTarget} to Graduate
           </span>
         </div>
 
         {/* Level Progress Bar */}
-        <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+        <div className="w-full h-2 rounded-full bg-[var(--surface-container-high)] overflow-hidden">
           <div
-            className="h-full bg-gradient-to-r from-cyan-500 to-emerald-500 transition-all duration-300 rounded-full"
+            className="h-full bg-[var(--primary-action)] transition-all duration-300 rounded-full"
             style={{ width: `${Math.min(100, (levelProgress / currentTarget) * 100)}%` }}
           />
         </div>
@@ -377,9 +377,9 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
       {/* Main Flashcard Deck */}
       <div className="w-full flex flex-col items-center">
         {/* Timer Bar */}
-        <div className="w-full max-w-md flex items-center justify-between text-xs text-slate-400 font-semibold mb-2 px-2">
+        <div className="w-full max-w-md flex items-center justify-between text-xs text-[var(--on-container-variant)] font-semibold mb-2 px-2">
           <span>Time Remaining</span>
-          <span className={`font-mono text-sm font-bold ${timer <= 4 ? 'text-rose-500 animate-bounce' : 'text-slate-600 dark:text-slate-300'}`}>
+          <span className={`font-mono text-sm font-bold ${timer <= 4 ? 'text-[var(--ft-error)] animate-bounce' : 'text-[var(--on-container)]'}`}>
             {timer}s
           </span>
         </div>
@@ -400,7 +400,9 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
           <div className="w-full max-w-md mt-4 animate-fadeIn">
             <Button
               variant="primary"
-              className="w-full py-3.5 text-base font-bold shadow-lg"
+              size="lg"
+              pill
+              className="w-full shadow-sm"
               onClick={advanceToNextCard}
             >
               Next Flashcard →
@@ -428,16 +430,16 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
       {/* Level Graduation Modal */}
       {showGraduationModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fadeIn">
-          <Card className="max-w-md w-full p-6 text-center shadow-2xl border-cyan-400 bg-white dark:bg-slate-900">
-            <div className="text-5xl mb-3 animate-bounce">🎓</div>
-            <h3 className="text-2xl font-black text-slate-900 dark:text-slate-100 mb-1">
+          <Card variant="elevated" padding="lg" className="max-w-md w-full text-center shadow-2xl border border-[var(--border-tint)] bg-[var(--surface-card)]">
+            <div className="text-5xl mb-3">🎓</div>
+            <h3 className="text-2xl font-black text-[var(--on-container)] mb-1">
               Level {currentLevel} Completed!
             </h3>
-            <p className="text-sm text-cyan-600 dark:text-cyan-400 font-bold mb-4">
+            <p className="text-sm text-[var(--primary-action)] font-bold mb-4">
               You've proven your mastery of Scripture truth!
             </p>
 
-            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
+            <p className="text-xs text-[var(--on-container-variant)] leading-relaxed mb-6">
               {currentLevel < 4
                 ? `You have unlocked ${LEVEL_CONFIGS[(currentLevel + 1) as 1 | 2 | 3 | 4].name}. The quotes and misattributions will become even more challenging!`
                 : 'Congratulations! You have completed all 4 levels and mastered the entire Bible or Not collection!'}
@@ -445,12 +447,12 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
 
             <div className="flex flex-col gap-2.5">
               {currentLevel < 4 ? (
-                <Button variant="primary" className="w-full py-3.5 font-bold" onClick={handleGraduateNextLevel}>
-                  Advance to Level {currentLevel + 1} ⚡
+                <Button variant="primary" size="lg" pill className="w-full" onClick={handleGraduateNextLevel}>
+                  Advance to Level {currentLevel + 1}
                 </Button>
               ) : (
-                <Button variant="primary" className="w-full py-3.5 font-bold" onClick={() => setShowSummary(true)}>
-                  Return to Home as Master 👑
+                <Button variant="primary" size="lg" pill className="w-full" onClick={() => setShowSummary(true)}>
+                  Return to Home as Master
                 </Button>
               )}
             </div>
@@ -461,7 +463,7 @@ const BibleOrNotSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () =>
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title={currentLevel === 4 && levelProgress >= currentTarget ? "Mastery Achieved! 👑" : "Practice Complete"}
+        title={currentLevel === 4 && levelProgress >= currentTarget ? "Mastery Achieved! 👑" : "Game Complete"}
         subtitle="You tested your discernment on God's Word!"
         icon="📜"
         score={score}
@@ -713,7 +715,7 @@ const WhoSaidSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => vo
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You recognized the voices of prophets, apostles, and kings!"
         icon="🗣️"
         score={score}
@@ -974,17 +976,18 @@ const TestamentSortSoloPractice: React.FC<{ onBack: () => void; onDirectExit: ()
               iconName = 'both';
             }
 
-            let stateClass = 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 border-slate-200/90 dark:border-slate-700 border-b-slate-300 dark:border-b-slate-600 hover:border-slate-300';
+            let stateClass =
+              'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)] hover:border-[var(--primary-action)]/45 hover:bg-[var(--surface-container)]/50';
             if (selectedChoice) {
               if (isCorrect) {
-                stateClass = '!bg-emerald-500 !text-white !border-emerald-600 !border-b-emerald-700 shadow-md';
+                stateClass = '!bg-[var(--ft-success)] !text-white dark:!text-[#0A2E14] !border-[var(--ft-success)] shadow-md';
               } else if (isSelected) {
-                stateClass = '!bg-rose-500 !text-white !border-rose-600 !border-b-rose-700 shadow-sm';
+                stateClass = '!bg-[var(--ft-error)] !text-[var(--ft-on-error)] !border-[var(--ft-error)] shadow-sm';
               } else {
-                stateClass = 'opacity-40 bg-slate-100/60 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 border-b-slate-300';
+                stateClass = 'opacity-45 bg-[var(--surface-container)] text-[var(--on-container-variant)] border-[var(--border-tint)]';
               }
             } else if (isSelected) {
-              stateClass = 'bg-cyan-50 dark:bg-cyan-950/40 border-cyan-400 border-b-cyan-600 ring-2 ring-cyan-400/30';
+              stateClass = 'bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)] border-[var(--primary-action)] ring-2 ring-[var(--primary-action)]/25';
             }
 
             return (
@@ -993,15 +996,15 @@ const TestamentSortSoloPractice: React.FC<{ onBack: () => void; onDirectExit: ()
                 type="button"
                 disabled={!!selectedChoice}
                 onClick={() => handleSelect(choice)}
-                className={`p-3 sm:p-5 rounded-2xl border border-b-4 transition-all duration-150 flex flex-col items-center justify-center text-center shadow-xs select-none uppercase tracking-wider ${stateClass} ${
-                  selectedChoice ? 'cursor-not-allowed' : 'cursor-pointer hover:-translate-y-0.5 active:translate-y-1 active:border-b-2'
+                className={`p-3 sm:p-5 rounded-2xl border-[1.5px] transition-all duration-150 flex flex-col items-center justify-center text-center shadow-xs select-none tracking-tight ${stateClass} ${
+                  selectedChoice ? 'cursor-not-allowed' : 'cursor-pointer hover:-translate-y-0.5 active:scale-[0.98]'
                 }`}
               >
                 <Icon name={iconName} size={28} className="mb-1" />
                 <span className="text-lg sm:text-2xl font-black mt-0.5">{label}</span>
                 <span className="text-[11px] sm:text-xs font-semibold opacity-80">{sub}</span>
-                {selectedChoice && isCorrect && <Icon name="check" size={22} className="mt-1 text-white" />}
-                {selectedChoice && isSelected && !isCorrect && <Icon name="close" size={22} className="mt-1 text-white" />}
+                {selectedChoice && isCorrect && <Icon name="check" size={22} className="mt-1" />}
+                {selectedChoice && isSelected && !isCorrect && <Icon name="close" size={22} className="mt-1" />}
               </button>
             );
           })}
@@ -1017,7 +1020,7 @@ const TestamentSortSoloPractice: React.FC<{ onBack: () => void; onDirectExit: ()
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You sorted the sacred treasures of the Old and New Testaments!"
         icon="⚖️"
         score={score}
@@ -1261,7 +1264,7 @@ const FakeAProverbSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You discerned true biblical wisdom from worldly wit!"
         icon="🕊️"
         score={score}
@@ -1498,7 +1501,7 @@ const TaresSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => void
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You guarded the wheat and rooted out the deceptive tares!"
         icon="🌾"
         score={score}
@@ -1737,7 +1740,7 @@ const HotCoalSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => vo
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You stood firm under the altar fire of the Sanctuary!"
         icon="🔥"
         score={score}
@@ -1883,7 +1886,7 @@ const SearchTheScripturesSoloPractice: React.FC<{
 
       <PracticeSummaryModal
         isOpen={showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You searched the scriptures and uncovered sacred truth!"
         icon="🔍"
         score={score}
@@ -2135,7 +2138,7 @@ const FourSignsSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () => 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You decoded the prophetic signs across holy scripture!"
         icon="🧩"
         score={score}
@@ -2386,7 +2389,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
               key={idx}
               onClick={() => slot && handleRemoveSlot(idx)}
               disabled={isSolved || !slot}
-              className={`w-11 h-14 sm:w-13 sm:h-16 rounded-xl flex items-center justify-center font-black text-xl sm:text-2xl transition-all cursor-pointer ${
+              className={`w-11 h-14 sm:w-[52px] sm:h-16 rounded-xl flex items-center justify-center font-black text-xl sm:text-2xl transition-all cursor-pointer ${
                 slot
                   ? 'bg-gradient-to-b from-amber-200 to-amber-400 dark:from-amber-600 dark:to-amber-800 text-amber-950 dark:text-white shadow-md border-b-3 border-amber-600 dark:border-amber-950 active:scale-95'
                   : 'bg-[var(--surface-container)] border-2 border-dashed border-[var(--border-tint)]/80 text-[var(--on-container-variant)] opacity-50'
@@ -2431,7 +2434,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
               <button
                 key={tile.id}
                 onClick={() => handlePlaceTile(tile.id)}
-                className="w-11 h-13 sm:w-12 sm:h-14 rounded-xl bg-gradient-to-b from-amber-100 to-amber-200 dark:from-amber-700 dark:to-amber-900 text-amber-950 dark:text-amber-100 font-black text-xl sm:text-2xl shadow-md border-b-3 border-amber-400 dark:border-amber-950 active:scale-95 hover:brightness-105 transition-all cursor-pointer flex items-center justify-center"
+                className="w-11 h-[52px] sm:w-12 sm:h-14 rounded-xl bg-gradient-to-b from-amber-100 to-amber-200 dark:from-amber-700 dark:to-amber-900 text-amber-950 dark:text-amber-100 font-black text-xl sm:text-2xl shadow-md border-b-3 border-amber-400 dark:border-amber-950 active:scale-95 hover:brightness-105 transition-all cursor-pointer flex items-center justify-center"
               >
                 {tile.letter}
               </button>
@@ -2468,7 +2471,7 @@ const ScribesTilesSoloPractice: React.FC<{ onBack: () => void; onDirectExit: () 
       {/* Practice Summary Modal (Across Game Over & Intentional End) */}
       <PracticeSummaryModal
         isOpen={isGameOver || showSummary}
-        title="Practice Complete"
+        title="Game Complete"
         subtitle="You transcribed the sacred words of the biblical manuscripts!"
         icon="✍️"
         score={score}

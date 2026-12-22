@@ -39,7 +39,7 @@ export const Switch: React.FC<SwitchProps> = ({
       aria-label={ariaLabel || label}
       disabled={disabled}
       onClick={handleToggle}
-      className={`relative inline-flex h-8 w-13 shrink-0 cursor-pointer items-center rounded-full p-1 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary-action)] focus-visible:ring-offset-2 ${
+      className={`relative inline-flex h-8 w-[52px] shrink-0 cursor-pointer items-center rounded-full p-1 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary-action)] focus-visible:ring-offset-2 ${
         checked
           ? 'bg-[var(--primary-action)]'
           : 'bg-[var(--surface-container-high)] border-2 border-[var(--on-container)]/25'

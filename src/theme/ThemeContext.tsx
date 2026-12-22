@@ -85,13 +85,17 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   const isDark = mode === 'dark' || (mode === 'system' && systemIsDark);
 
-  // Apply dark class to documentElement
+  // Apply dark class and data-theme attribute to documentElement
   useEffect(() => {
     localStorage.setItem('faith_tribe_theme_mode', mode);
     if (isDark) {
       document.documentElement.classList.add('dark');
+      document.documentElement.classList.remove('light');
+      document.documentElement.setAttribute('data-theme', 'dark');
     } else {
       document.documentElement.classList.remove('dark');
+      document.documentElement.classList.add('light');
+      document.documentElement.setAttribute('data-theme', 'light');
     }
   }, [isDark, mode]);
 
@@ -117,6 +121,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     root.style.setProperty('--bg-tint', palette.bgTint);
     root.style.setProperty('--surface-container', palette.surfaceContainer);
     root.style.setProperty('--surface-container-high', palette.surfaceContainerHigh);
+    root.style.setProperty('--surface-container-highest', palette.surfaceContainerHighest || palette.surfaceContainerHigh);
     root.style.setProperty('--surface-card', palette.surfaceCard);
     root.style.setProperty('--primary-action', palette.primaryAction);
     root.style.setProperty('--primary-action-hover', palette.primaryActionHover);

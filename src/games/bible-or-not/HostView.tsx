@@ -190,7 +190,7 @@ export const BibleOrNotHostView: React.FC<GameViewProps<BibleOrNotState>> = ({
             Round {currentRound} of {totalRounds} • Card {cardIndexInRound + 1}/{cardsPerRound}
           </span>
           <span className="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-            {currentCard.category}
+            {isReveal ? currentCard.category : 'Bible or Not'}
           </span>
         </div>
 
@@ -243,7 +243,7 @@ export const BibleOrNotHostView: React.FC<GameViewProps<BibleOrNotState>> = ({
               }`}
             >
               <div className="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
-                <span>{currentCard.category}</span>
+                <span>{isReveal ? currentCard.category : 'Bible or Not'}</span>
                 <span>Tier {currentCard.tier}</span>
               </div>
 

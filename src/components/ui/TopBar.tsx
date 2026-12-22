@@ -26,7 +26,7 @@ export interface TopBarProps {
 const NAV_ITEMS: { id: NavTabId; label: string; icon: IconName }[] = [
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'path', label: 'Journey', icon: 'star' },
-  { id: 'play', label: 'Join', icon: 'play' },
+  { id: 'play', label: 'Play', icon: 'play' },
   { id: 'games', label: 'Games', icon: 'games' },
   { id: 'tribe', label: 'Fellowship', icon: 'team' },
 ];
@@ -114,24 +114,24 @@ export const TopBar: React.FC<TopBarProps> = ({
           <div className="hidden sm:flex items-center gap-1.5">
             <button
               onClick={handleToggleSound}
-              className="w-8 h-8 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] flex items-center justify-center text-[var(--on-container)] transition-colors cursor-pointer border border-[var(--border-tint)]/60"
+              className="w-9 h-9 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] flex items-center justify-center text-[var(--on-container)] transition-colors cursor-pointer border border-[var(--border-tint)]/60"
               title={soundEnabled ? 'Mute Sound' : 'Enable Sound'}
               aria-label={soundEnabled ? 'Mute Sound' : 'Enable Sound'}
             >
               <Icon
                 name={soundEnabled ? 'sound-on' : 'sound-off'}
                 variant={soundEnabled ? 'tonal' : 'line'}
-                size={16}
+                size={17}
               />
             </button>
 
             <button
               onClick={handleToggleTheme}
-              className="w-8 h-8 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] flex items-center justify-center text-[var(--on-container)] transition-colors cursor-pointer border border-[var(--border-tint)]/60"
+              className="w-9 h-9 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] flex items-center justify-center text-[var(--on-container)] transition-colors cursor-pointer border border-[var(--border-tint)]/60"
               title={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
               aria-label={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
             >
-              {isDark ? <Sun size={15} className="text-amber-400" /> : <Moon size={15} />}
+              {isDark ? <Sun size={16} className="text-amber-400" /> : <Moon size={16} />}
             </button>
           </div>
 
@@ -143,8 +143,8 @@ export const TopBar: React.FC<TopBarProps> = ({
                 triggerHaptic('light');
                 onTabChange('settings');
               }}
-              className={`w-8 h-8 rounded-full flex items-center justify-center transition-colors cursor-pointer border border-[var(--border-tint)]/60 ${activeTab === 'settings'
-                  ? 'bg-[var(--primary-action)] text-white shadow-xs'
+              className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors cursor-pointer border border-[var(--border-tint)]/60 ${activeTab === 'settings'
+                  ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] shadow-xs'
                   : 'bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)]'
                 }`}
               title="Settings"
@@ -153,7 +153,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               <Icon
                 name="settings"
                 variant={activeTab === 'settings' ? 'tonal' : 'line'}
-                size={16}
+                size={17}
               />
             </button>
           )}
@@ -168,7 +168,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                 triggerHaptic('light');
                 setShowUserMenu(!showUserMenu);
               }}
-              className="flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-full bg-[var(--surface-container)]/80 hover:bg-[var(--surface-container-high)] border border-[var(--border-tint)]/80 text-xs font-semibold cursor-pointer transition-colors shadow-xs"
+              className="h-9 flex items-center gap-2 pl-1.5 pr-3 rounded-full bg-[var(--surface-container)]/80 hover:bg-[var(--surface-container-high)] border border-[var(--border-tint)]/80 text-xs font-semibold cursor-pointer transition-colors shadow-xs whitespace-nowrap"
             >
               <TribeAvatar tribeId={user.biblicalTribeId || 'judah'} size="xs" />
               <span className="hidden sm:inline truncate max-w-[110px] text-[var(--on-container)] font-bold text-xs">
@@ -188,7 +188,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                     <div className="text-[10px] text-[var(--primary-action)] font-black uppercase truncate">
                       Tribe of {TRIBES_BY_ID[user.biblicalTribeId || 'judah']?.name || 'Judah'}
                     </div>
-                    <div className="text-[10px] text-emerald-700 dark:text-emerald-300 font-bold">
+                    <div className="text-[10px] text-[var(--primary-action)] font-bold">
                       {user.stats?.totalScore || 0} pts • {user.stats?.victories || 0} wins
                     </div>
                   </div>
@@ -224,7 +224,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                     setShowUserMenu(false);
                     signOut();
                   }}
-                  className="w-full text-left px-3 py-2 rounded-xl text-xs font-bold text-red-600 hover:bg-red-50 dark:hover:bg-red-950/40 flex items-center gap-2 cursor-pointer"
+                  className="w-full text-left px-3 py-2 rounded-xl text-xs font-bold text-[var(--ft-error)] hover:bg-[var(--surface-container)] flex items-center gap-2 cursor-pointer"
                 >
                   <Icon name="close" size={14} />
                   <span>Sign Out</span>
@@ -239,7 +239,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               triggerHaptic('medium');
               setShowAuthModal(true);
             }}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--primary-action)] text-white hover:opacity-90 transition-opacity text-xs font-bold cursor-pointer shadow-sm"
+            className="h-9 flex items-center gap-1.5 px-4 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:bg-[var(--primary-action-hover)] transition-colors text-xs font-bold cursor-pointer shadow-xs whitespace-nowrap"
           >
             <Icon name="person" size={14} />
             <span>Sign In</span>

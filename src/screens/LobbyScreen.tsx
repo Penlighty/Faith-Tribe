@@ -175,7 +175,7 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({ onLeave }) => {
             </span>
 
             {/* Room Code in huge bold tabular style */}
-            <div className="text-5xl sm:text-6xl font-black font-mono tracking-widest text-[var(--primary-action)] bg-[var(--surface-card)] px-7 py-3.5 rounded-3xl shadow-sm border border-[var(--border-tint)]">
+            <div className="text-5xl sm:text-6xl font-black font-mono tracking-widest text-[var(--primary-action)] bg-[var(--surface-card)] px-7 py-3.5 rounded-2xl shadow-sm border border-[var(--border-tint)]">
               {roomCode}
             </div>
 

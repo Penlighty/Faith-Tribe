@@ -162,14 +162,11 @@ export const MaterialSlider: React.FC<MaterialSliderProps> = ({
       >
         {/* Inactive Track (Full Width Background with Rounded Ends) */}
         <div
-          className="absolute inset-0 rounded-full bg-[#E5E2F0] dark:bg-[#3B3846] transition-colors overflow-hidden"
-          style={{
-            backgroundColor: color ? undefined : undefined,
-          }}
+          className="absolute inset-0 rounded-full bg-[var(--surface-container-highest)] transition-colors overflow-hidden"
         >
           {/* Subtle Inactive Stop Dot (M3 Spec characteristic) */}
           <div
-            className="absolute right-2 top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-[#655F73]/40 dark:bg-[#A69FB7]/30 pointer-events-none"
+            className="absolute right-2 top-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-[var(--on-container-variant)]/40 pointer-events-none"
             aria-hidden="true"
           />
         </div>
@@ -191,7 +188,7 @@ export const MaterialSlider: React.FC<MaterialSliderProps> = ({
           {/* Thumb Pill Bar (Vertical capsule taller than the 16px track) */}
           <div
             className={`w-1.5 h-7 rounded-full transition-all duration-150 shadow-sm ${
-              isDragging || isFocused ? 'scale-y-110 w-2 ring-4 ring-purple-500/20' : isHovered ? 'scale-y-105' : ''
+              isDragging || isFocused ? 'scale-y-110 w-2 ring-4 ring-[var(--primary-action)]/25' : isHovered ? 'scale-y-105' : ''
             }`}
             style={{ backgroundColor: activeColor }}
           />
@@ -199,7 +196,7 @@ export const MaterialSlider: React.FC<MaterialSliderProps> = ({
           {/* Optional Value Badge Floating Above Thumb */}
           {showValueBadge && (isDragging || isHovered || isFocused) && (
             <div
-              className="absolute -top-8 px-2 py-0.5 rounded-md text-[11px] font-mono font-black text-white bg-slate-900/90 shadow-md pointer-events-none animate-fadeIn whitespace-nowrap"
+              className="absolute -top-8 px-2 py-0.5 rounded-md text-[11px] font-mono font-bold text-[var(--primary-action-text)] bg-[var(--primary-action)] shadow-sm pointer-events-none animate-fadeIn whitespace-nowrap"
             >
               {clampedValue}
             </div>

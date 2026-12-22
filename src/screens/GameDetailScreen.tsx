@@ -87,35 +87,33 @@ export const GameDetailScreen: React.FC<GameDetailScreenProps> = ({
             </div>
           </Card>
 
-          {/* Action Cluster */}
+          {/* Action Cluster: Play Now is primary, multiplayer is a subtle secondary option */}
           <div className="flex flex-col gap-3">
             <Button
               variant="primary"
               size="hero"
               pill
               leftIcon={<Icon name="play" variant="tonal" size={20} />}
-              className="w-full shadow-lg"
-              onClick={() => setShowHostModal(true)}
+              className="w-full shadow-md"
+              onClick={() => onSoloPractice(meta.id)}
             >
-              Host Game Session
+              Play Now
             </Button>
 
-            {meta.supportsSoloPractice && (
-              <Button
-                variant="tonal"
-                size="lg"
-                pill
-                leftIcon={<Icon name="star" variant="tonal" size={18} />}
-                className="w-full"
-                onClick={() => onSoloPractice(meta.id)}
-              >
-                Solo Practice Mode
-              </Button>
-            )}
+            <Button
+              variant="tonal"
+              size="lg"
+              pill
+              leftIcon={<Icon name="team" size={18} />}
+              className="w-full"
+              onClick={() => setShowHostModal(true)}
+            >
+              Play with a Group
+            </Button>
           </div>
         </div>
 
-        {/* Right Column: Rules, Mode Selection, and Game Notes */}
+        {/* Right Column: Rules, and subtle Group Play options */}
         <div className="md:col-span-7 flex flex-col gap-5">
           {/* Rules in 3 Steps */}
           <Card variant="tonal" padding="lg" className="flex flex-col gap-4">
@@ -138,11 +136,17 @@ export const GameDetailScreen: React.FC<GameDetailScreenProps> = ({
             </div>
           </Card>
 
-          {/* Mode Picker (Individuals, Pairs, Teams) */}
+          {/* Subtle Group Play Options */}
           <Card variant="surface" padding="md" className="flex flex-col gap-3">
-            <label className="text-xs font-bold uppercase tracking-wider text-[var(--on-container-variant)] px-1">
-              Choose Play Mode
-            </label>
+            <div className="flex items-center justify-between gap-2">
+              <label className="text-xs font-bold uppercase tracking-wider text-[var(--on-container-variant)] px-1 flex items-center gap-1.5">
+                <Icon name="team" size={14} />
+                <span>Group Mode (Optional)</span>
+              </label>
+              <span className="text-[11px] font-semibold text-[var(--on-container-variant)]">
+                For hosting with others
+              </span>
+            </div>
             <div className="grid grid-cols-3 gap-2">
               {(['individuals', 'pairs', 'teams'] as PlayMode[]).map((mode) => {
                 const isSupported = meta.supportedPlayModes.includes(mode);
@@ -159,19 +163,9 @@ export const GameDetailScreen: React.FC<GameDetailScreenProps> = ({
               })}
             </div>
             <p className="text-[11px] text-[var(--on-container-variant)] px-1">
-              {selectedMode === 'individuals' && 'Each disciple plays on their own device with individual leaderboard ranking.'}
-              {selectedMode === 'pairs' && 'Form pairs of two to collaborate on answers and share wisdom.'}
+              {selectedMode === 'individuals' && 'Each person plays on their own device with live standings.'}
+              {selectedMode === 'pairs' && 'Pair up to collaborate on answers and share wisdom.'}
               {selectedMode === 'teams' && 'Compete as Team Grace vs Team Faith with auto-balanced rosters.'}
-            </p>
-          </Card>
-
-          {/* Game Night Host Tips */}
-          <Card variant="tonal" padding="md" className="flex flex-col gap-2 border border-[var(--border-tint)]">
-            <span className="text-xs font-bold uppercase tracking-wider text-[var(--on-container-variant)]">
-              Host Recommendation
-            </span>
-            <p className="text-xs leading-relaxed text-[var(--on-container-variant)]">
-              This game is great for youth groups, family nights, or fellowship gatherings. On bigger screens, open the Lobby screen on a laptop/TV and invite participants to scan the QR code with their mobile devices.
             </p>
           </Card>
         </div>

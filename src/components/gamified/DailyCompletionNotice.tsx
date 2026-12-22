@@ -46,7 +46,7 @@ export const DailyCompletionNotice: React.FC<DailyCompletionNoticeProps> = ({
   return (
     <div className={`w-full max-w-md flex flex-col gap-3 select-none animate-fadeIn ${className}`}>
       {/* 1. Main Celebration Card */}
-      <div className="w-full bg-gradient-to-br from-emerald-500 via-teal-600 to-emerald-700 text-white rounded-3xl p-5 shadow-[0_6px_0_#065F46] border-2 border-emerald-300/40 relative overflow-hidden">
+      <div className="w-full bg-gradient-to-br from-emerald-500 via-teal-600 to-emerald-700 text-white rounded-2xl p-5 shadow-[0_6px_0_#065F46] border-2 border-emerald-300/40 relative overflow-hidden">
         {/* Subtle decorative glow */}
         <div className="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-white/10 blur-xl pointer-events-none" />
 

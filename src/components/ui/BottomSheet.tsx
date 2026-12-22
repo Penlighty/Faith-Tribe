@@ -68,7 +68,7 @@ export const BottomSheet: React.FC<BottomSheetProps> = ({
             animate={{ y: 0, opacity: 1 }}
             exit={reducedMotion ? { opacity: 0 } : { y: '100%' }}
             transition={{ type: 'spring', damping: 28, stiffness: 320 }}
-            className={`relative z-10 w-full max-w-lg bg-[var(--surface-card)] text-[var(--on-container)] rounded-t-[32px] sm:rounded-[32px] shadow-expressive-lg overflow-hidden flex flex-col ${maxHeight}`}
+            className={`relative z-10 w-full max-w-lg bg-[var(--surface-card)] text-[var(--on-container)] rounded-t-[24px] sm:rounded-[24px] shadow-expressive-lg overflow-hidden flex flex-col ${maxHeight}`}
           >
             {/* Grab handle indicator */}
             <div className="pt-3 pb-1 flex justify-center cursor-grab active:cursor-grabbing">

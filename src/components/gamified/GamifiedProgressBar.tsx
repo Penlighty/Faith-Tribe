@@ -22,9 +22,9 @@ export const GamifiedProgressBar: React.FC<GamifiedProgressBarProps> = ({
   const percent = `${Math.round(clamped * 100)}%`;
 
   const fillColors = {
-    orange: 'bg-[var(--c-orange)]',
-    blue: 'bg-[var(--c-blue)]',
-    green: 'bg-[var(--c-green)]',
+    orange: 'bg-[var(--accent-secondary)]',
+    blue: 'bg-[var(--primary-action)]',
+    green: 'bg-[var(--primary-action)]',
   }[color];
 
   return (
@@ -36,17 +36,17 @@ export const GamifiedProgressBar: React.FC<GamifiedProgressBarProps> = ({
             triggerHaptic('light');
             onClose();
           }}
-          className="w-8 h-8 rounded-full flex items-center justify-center text-[var(--c-text-off)] hover:text-[var(--c-text)] hover:bg-[var(--c-border)]/40 transition-colors cursor-pointer"
+          className="w-8 h-8 rounded-full flex items-center justify-center text-[var(--on-container-variant)] hover:text-[var(--on-container)] hover:bg-[var(--surface-container)] transition-colors cursor-pointer"
           aria-label="Close"
         >
-          <X size={22} strokeWidth={3} />
+          <X size={20} strokeWidth={2.5} />
         </button>
       )}
 
       <div className="flex-1 flex flex-col gap-1 relative">
         {isPerfect && (
-          <span className="text-[10px] font-black uppercase tracking-wider text-[var(--c-orange)] ml-2 self-start animate-bounce">
-            PERFECT
+          <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--primary-action)] ml-2 self-start">
+            Perfect Streak
           </span>
         )}
         <div className="progress-gamified w-full">

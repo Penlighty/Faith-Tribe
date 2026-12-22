@@ -24,11 +24,11 @@ export const GamifiedQuestCard: React.FC<{
 
   return (
     <div
-      className={`p-3 rounded-2xl bg-white dark:bg-zinc-900 border-2 border-[var(--c-border)] shadow-xs flex flex-col gap-1.5 select-none ${className}`}
+      className={`p-3.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-xs flex flex-col gap-2 select-none ${className}`}
     >
-      <div className="flex items-center justify-between text-xs font-bold text-[var(--c-text)]">
+      <div className="flex items-center justify-between text-xs font-bold text-[var(--on-container)]">
         <span className="truncate">{quest.title}</span>
-        <span className="font-mono text-[11px] font-black text-[var(--c-orange)] shrink-0 ml-2">
+        <span className="font-mono text-[11px] font-extrabold text-[var(--accent-secondary)] shrink-0 ml-2">
           {quest.current}/{quest.total}
         </span>
       </div>
@@ -37,7 +37,7 @@ export const GamifiedQuestCard: React.FC<{
         {/* Progress Bar with Chest cap */}
         <div className="progress-gamified flex-1 !h-2.5">
           <div
-            className="progress-gamified-fill bg-[var(--c-orange)]"
+            className="progress-gamified-fill bg-[var(--primary-action)]"
             style={{ width: `${percent}%` }}
           />
         </div>
@@ -104,14 +104,14 @@ export const GamifiedChestModal: React.FC<GamifiedChestModalProps> = ({
   const xpWon = rarity === 'epic' ? 100 : rarity === 'rare' ? 50 : 25;
 
   const rarityTextColor =
-    rarity === 'epic' ? 'text-[var(--c-purple)]' : rarity === 'rare' ? 'text-[var(--c-yellow)]' : 'text-[var(--c-orange-deep)]';
+    rarity === 'epic' ? 'text-[var(--accent-secondary)]' : rarity === 'rare' ? 'text-[var(--primary-action)]' : 'text-[var(--on-container)]';
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm select-none animate-fadeIn">
-      <div className="w-full max-w-sm rounded-3xl p-6 bg-white dark:bg-zinc-900 border-4 border-[var(--c-border)] shadow-2xl flex flex-col items-center gap-4 text-center">
+      <div className="w-full max-w-sm rounded-2xl p-6 bg-[var(--surface-card)] border border-[var(--border-tint)] shadow-2xl flex flex-col items-center gap-4 text-center">
         {/* Rarity Label */}
-        <span className={`text-2xl font-black uppercase tracking-wider ${rarityTextColor}`}>
-          {rarity} CHEST
+        <span className={`text-2xl font-black uppercase tracking-tight ${rarityTextColor}`}>
+          {rarity} Chest
         </span>
 
         {/* Chest Illustration */}
@@ -121,12 +121,12 @@ export const GamifiedChestModal: React.FC<GamifiedChestModalProps> = ({
 
         {!isOpened ? (
           <>
-            <p className="text-sm font-bold text-[var(--c-text)]">
+            <p className="text-sm font-semibold text-[var(--on-container-variant)]">
               Tap for a chance to upgrade!
             </p>
 
             {upgradeMessage && (
-              <span className="text-xs font-black text-[var(--c-green-lip)] animate-bounce">
+              <span className="text-xs font-extrabold text-[var(--primary-action)]">
                 {upgradeMessage}
               </span>
             )}
@@ -141,44 +141,44 @@ export const GamifiedChestModal: React.FC<GamifiedChestModalProps> = ({
                     type="button"
                     onClick={handleUpgradeTap}
                     disabled={!isUsable}
-                    className={`w-11 h-11 rounded-full flex items-center justify-center font-bold text-white transition-all cursor-pointer ${
+                    className={`w-11 h-11 rounded-full flex items-center justify-center font-bold transition-all cursor-pointer ${
                       isUsable
-                        ? 'bg-[var(--c-purple)] hover:brightness-110 shadow-md active:scale-95'
-                        : 'bg-[var(--c-border)] opacity-40 cursor-not-allowed'
+                        ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] hover:bg-[var(--primary-action-hover)] shadow-sm active:scale-95'
+                        : 'bg-[var(--surface-container-high)] text-[var(--on-container-variant)] opacity-45 cursor-not-allowed'
                     }`}
                   >
-                    <ArrowUp size={22} strokeWidth={3} />
+                    <ArrowUp size={20} strokeWidth={2.8} />
                   </button>
                 );
               })}
             </div>
 
-            <GamifiedButton variant="blue" onClick={handleOpenChest} className="mt-2">
-              OPEN CHEST
+            <GamifiedButton variant="green" onClick={handleOpenChest} className="mt-2">
+              Open Chest
             </GamifiedButton>
           </>
         ) : (
-          <div className="flex flex-col items-center gap-3 animate-fadeIn">
-            <h4 className="text-xl font-black text-[var(--c-blue)]">
-              REWARDS UNLOCKED!
+          <div className="flex flex-col items-center gap-3 animate-fadeIn w-full">
+            <h4 className="text-xl font-black text-[var(--primary-action)]">
+              Rewards Unlocked!
             </h4>
-            <div className="flex items-center gap-4 p-3 rounded-2xl bg-[var(--c-blue-tint)] border border-[var(--c-blue)]/30">
+            <div className="flex items-center justify-center gap-5 p-3.5 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] w-full">
               <div className="flex items-center gap-1.5">
-                <GamifiedGem size={26} />
-                <span className="font-black text-lg text-[var(--c-blue)]">+{gemsWon}</span>
+                <GamifiedGem size={24} />
+                <span className="font-black text-lg text-[var(--primary-action)]">+{gemsWon}</span>
               </div>
               <div className="flex items-center gap-1.5">
-                <GamifiedXpBolt size={26} />
-                <span className="font-black text-lg text-[var(--c-yellow)]">+{xpWon} XP</span>
+                <GamifiedXpBolt size={24} />
+                <span className="font-black text-lg text-[var(--accent-secondary)]">+{xpWon} XP</span>
               </div>
             </div>
 
             <GamifiedButton
               variant="green"
               onClick={() => onClose({ gems: gemsWon, xp: xpWon })}
-              className="mt-3"
+              className="mt-2"
             >
-              CLAIM REWARDS
+              Claim Rewards
             </GamifiedButton>
           </div>
         )}

@@ -243,10 +243,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <Card
           variant="elevated"
           padding="md"
-          className="border-2 border-emerald-500 bg-emerald-500/10 flex items-center justify-between gap-3 shadow-md"
+          className="border-[1.5px] border-[var(--primary-action)] bg-[var(--ft-primary-container)]/40 flex items-center justify-between gap-3 shadow-sm"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="w-9 h-9 rounded-xl bg-emerald-500 text-white flex items-center justify-center shrink-0">
+            <span className="w-9 h-9 rounded-xl bg-[var(--primary-action)] text-[var(--primary-action-text)] flex items-center justify-center shrink-0">
               <Icon name="games" size={18} />
             </span>
             <div className="flex flex-col min-w-0">
@@ -273,65 +273,34 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 onQuickJoin();
               }
             }}
-            className="font-black text-xs bg-emerald-600 hover:bg-emerald-500 text-white shrink-0"
+            className="shrink-0"
           >
             Join
           </Button>
         </Card>
       )}
 
-      {/* Hero Action Row: Host & Join */}
-      <div className="grid grid-cols-2 gap-3 sm:gap-4">
-        <button
-          type="button"
-          onClick={() => {
-            triggerHaptic('medium');
-            if (!isAuthenticated) {
-              setShowAuthModal(true);
-            } else {
-              setShowGamePicker(true);
-            }
-          }}
-          className="p-4 sm:p-5 rounded-2xl bg-[var(--primary-action)] text-white hover:brightness-105 active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-sm font-black text-sm sm:text-base cursor-pointer"
-        >
-          <Icon name="host" size={20} />
-          <span>Host Game</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => {
-            triggerHaptic('light');
-            onQuickJoin();
-          }}
-          className="p-4 sm:p-5 rounded-2xl bg-[var(--surface-container-high)] text-[var(--on-container)] hover:bg-[var(--surface-container-highest)] border border-[var(--border-tint)] active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-xs font-black text-sm sm:text-base cursor-pointer"
-        >
-          <Icon name="join" size={20} />
-          <span>Join with Code</span>
-        </button>
-      </div>
-
-      {/* Sleek Daily Journey Banner */}
+      {/* Sleek Daily Journey Banner (Solo-first entry point) */}
       {onOpenJourneyPath && (
         <div
           onClick={onOpenJourneyPath}
-          className="group w-full p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] hover:border-[var(--primary-action)]/50 hover:shadow-xs transition-all cursor-pointer flex items-center justify-between gap-3 select-none"
+          className="group w-full p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-card)] border border-[var(--border-tint)] hover:border-[var(--primary-action)]/45 hover:shadow-xs transition-all cursor-pointer flex items-center justify-between gap-3 select-none"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
+            <span className="w-10 h-10 rounded-xl bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary)] flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
               <Icon name="star" variant="tonal" size={18} />
             </span>
             <div className="flex flex-col min-w-0">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--on-container-variant)]">
-                Daily Scripture Journey
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--on-container-variant)] whitespace-nowrap">
+                Daily Scripture
               </span>
-              <span className="text-xs sm:text-sm font-extrabold text-[var(--on-container)] truncate">
-                Continue Today's Faith Milestone
+              <span className="text-xs sm:text-sm font-extrabold text-[var(--on-container)] whitespace-nowrap truncate">
+                Today&apos;s Faith Milestone
               </span>
             </div>
           </div>
 
-          <span className="shrink-0 px-3.5 py-1.5 rounded-full bg-[var(--primary-action)] text-white text-xs font-bold flex items-center gap-1.5 shadow-xs group-hover:brightness-105 transition-all">
+          <span className="shrink-0 h-9 px-4 rounded-full bg-[var(--primary-action)] text-[var(--primary-action-text)] text-xs font-bold flex items-center gap-1.5 shadow-xs group-hover:bg-[var(--primary-action-hover)] transition-colors whitespace-nowrap">
             <span>Continue</span>
             <Icon name="arrow-right" size={13} className="group-hover:translate-x-0.5 transition-transform" />
           </span>
@@ -341,7 +310,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {/* Game Catalog Controls */}
       <div className="flex flex-col gap-3 pt-1">
         {/* Category Filters */}
-        <div className="flex items-center justify-between gap-2 overflow-x-auto pb-1 scrollbar-none">
+        <div className="flex items-center justify-between gap-1.5 sm:gap-2 overflow-x-auto pb-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           <div className="flex items-center gap-1.5">
             {(['All', 'Devotional', 'Fellowship'] as const).map((tab) => (
               <Chip
@@ -470,6 +439,26 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         )}
       </div>
 
+      {/* Subtle Multiplayer Hint */}
+      <button
+        type="button"
+        onClick={() => {
+          triggerHaptic('light');
+          onQuickJoin();
+        }}
+        className="w-full px-4 py-3 rounded-2xl bg-[var(--surface-container)]/70 hover:bg-[var(--surface-container)] border border-[var(--border-tint)] flex items-center justify-between gap-3 transition-colors cursor-pointer group"
+      >
+        <div className="flex items-center gap-2.5 min-w-0">
+          <span className="w-8 h-8 rounded-full bg-[var(--surface-card)] text-[var(--primary-action)] flex items-center justify-center shrink-0 border border-[var(--border-tint)]">
+            <Icon name="team" size={16} />
+          </span>
+          <span className="text-xs sm:text-sm font-semibold text-[var(--on-container-variant)] truncate">
+            Playing with a group? <strong className="text-[var(--on-container)]">Host or join a game</strong>
+          </span>
+        </div>
+        <Icon name="arrow-right" size={15} className="text-[var(--on-container-variant)] group-hover:text-[var(--primary-action)] group-hover:translate-x-0.5 transition-all shrink-0" />
+      </button>
+
       {/* Game Selector Modal for Hosting */}
       <SelectGameModal
         isOpen={showGamePicker}
@@ -521,7 +510,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
 const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onClick }) => {
   const visual = GAME_VISUALS[toVisualGameId(game.id)];
+  const { isDark } = useTheme();
   const isSoloAndGroup = game.minPlayers === 1;
+
+  const cardBg = isDark
+    ? `color-mix(in srgb, ${visual.ink} 36%, #18211C 64%)`
+    : visual.container;
+  const cardInk = isDark ? visual.container : visual.ink;
 
   return (
     <Card
@@ -530,35 +525,35 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
       interactive
       onClick={onClick}
       style={{
-        backgroundColor: visual.container,
-        color: visual.ink,
+        backgroundColor: cardBg,
+        color: cardInk,
       }}
-      className="group flex flex-col justify-between rounded-[24px] border border-black/5 dark:border-white/10 hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-pointer overflow-hidden relative"
+      className="group flex flex-col justify-between rounded-2xl border border-black/5 dark:border-white/10 hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-pointer overflow-hidden relative"
     >
       {/* Visual illustration / badge area */}
-      <div className="p-4 pb-1 flex flex-col gap-2 relative z-10">
-        <div className="flex items-center justify-between">
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/15">
+      <div className="p-3 sm:p-4 pb-1 flex flex-col gap-2 relative z-10">
+        <div className="flex items-center justify-between gap-1">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/12 whitespace-nowrap">
             {isSoloAndGroup ? 'Devotional' : 'Fellowship'}
           </span>
-          <span className="text-xs font-mono font-bold flex items-center gap-1 opacity-75">
-            <Icon name="timer" size={13} /> {game.estimatedMinutes}m
+          <span className="text-[11px] sm:text-xs font-mono font-bold flex items-center gap-1 opacity-80 whitespace-nowrap shrink-0">
+            <Icon name="timer" size={12} /> {game.estimatedMinutes}m
           </span>
         </div>
 
-        <div className="h-18 flex items-center justify-center py-1">
-          <GameBadge game={game.id} size={58} variant="tonal" />
+        <div className="h-[72px] flex items-center justify-center py-1">
+          <GameBadge game={game.id} size={56} variant="tonal" />
         </div>
       </div>
 
       {/* Card Details Area */}
-      <div className="p-4 pt-1 flex flex-col gap-1.5 relative z-10">
-        <h3 className="font-extrabold text-base leading-tight tracking-tight">
+      <div className="p-3 sm:p-4 pt-1 flex flex-col gap-1.5 relative z-10">
+        <h3 className="font-extrabold text-[11.5px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
           {game.name}
         </h3>
 
-        <div className="flex items-center justify-end text-[11px] font-bold opacity-75">
-          <Icon name="arrow-right" size={15} className="opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
+        <div className="flex items-center justify-end text-[11px] font-bold opacity-80">
+          <Icon name="arrow-right" size={15} className="opacity-65 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
         </div>
       </div>
     </Card>
@@ -567,8 +562,13 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
 
 const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
   const visual = GAME_VISUALS[toVisualGameId(game.id)] || GAME_VISUALS[game.id];
-  const { triggerHaptic } = useTheme();
+  const { triggerHaptic, isDark } = useTheme();
   const canPlaySolo = game.minPlayers === 1;
+
+  const cardBg = isDark
+    ? `color-mix(in srgb, ${visual.ink} 36%, #18211C 64%)`
+    : visual.container;
+  const cardInk = isDark ? visual.container : visual.ink;
 
   return (
     <Card
@@ -576,34 +576,34 @@ const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
       padding="none"
       onClick={() => triggerHaptic('light')}
       style={{
-        backgroundColor: visual.container,
-        color: visual.ink,
+        backgroundColor: cardBg,
+        color: cardInk,
       }}
-      className="flex flex-col justify-between rounded-[24px] border border-black/5 dark:border-white/10 opacity-75 transition-all duration-200 overflow-hidden relative cursor-default"
+      className="flex flex-col justify-between rounded-2xl border border-black/5 dark:border-white/10 opacity-75 transition-all duration-200 overflow-hidden relative cursor-default"
     >
       {/* Visual illustration / badge area */}
-      <div className="p-4 pb-1 flex flex-col gap-2 relative z-10">
-        <div className="flex items-center justify-between">
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/15">
+      <div className="p-3 sm:p-4 pb-1 flex flex-col gap-2 relative z-10">
+        <div className="flex items-center justify-between gap-1">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/8 dark:bg-white/12 whitespace-nowrap">
             {game.categoryTag}
           </span>
-          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-black/10 dark:bg-white/15 text-current">
-            Coming soon
+          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-black/10 dark:bg-white/12 text-current whitespace-nowrap shrink-0">
+            Soon
           </span>
         </div>
 
-        <div className="h-18 flex items-center justify-center py-1">
-          <GameBadge game={game.id} size={58} variant="tonal" />
+        <div className="h-[72px] flex items-center justify-center py-1">
+          <GameBadge game={game.id} size={56} variant="tonal" />
         </div>
       </div>
 
       {/* Card Details Area */}
-      <div className="p-4 pt-1 flex flex-col gap-1.5 relative z-10">
-        <h3 className="font-extrabold text-base leading-tight tracking-tight">
+      <div className="p-3 sm:p-4 pt-1 flex flex-col gap-1.5 relative z-10">
+        <h3 className="font-extrabold text-[11.5px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
           {game.name}
         </h3>
 
-        <div className="flex items-center justify-between text-[11px] font-bold opacity-75">
+        <div className="flex items-center justify-between text-[11px] font-bold opacity-80">
           <span
             title={canPlaySolo ? "1+ players (Solo or Group)" : "Multiplayer only (2+ players)"}
             aria-label={canPlaySolo ? "1 or more players" : "Multiplayer only"}

@@ -9,9 +9,9 @@
   --ft-on-primary: #FFFFFF;
   --ft-primary-container: #CFEFD2;
   --ft-on-primary-container: #0F2C18;
-  --ft-surface: #F8F9FA;
-  --ft-surface-1: #F1F3F5;
-  --ft-surface-2: #E9ECEF;
+  --ft-surface: #F6F5F0;
+  --ft-surface-1: #ECEBE4;
+  --ft-surface-2: #E2E0D7;
   --ft-on-surface: #1B2A21;
   --ft-on-surface-variant: #4A5A4F;
   --ft-outline: #7A8479;
@@ -66,17 +66,17 @@
 /* System Dark Preference when no explicit theme is set */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ft-primary: #9ED4A8;
-    --ft-on-primary: #0F2C18;
+    --ft-primary: #86D696;
+    --ft-on-primary: #0A2E14;
     --ft-primary-container: #2F5D3A;
     --ft-on-primary-container: #CFEFD2;
-    --ft-surface: #121A15;
-    --ft-surface-1: #19231C;
-    --ft-surface-2: #202B23;
-    --ft-on-surface: #E6EBE3;
-    --ft-on-surface-variant: #B7C2B8;
+    --ft-surface: #111714;
+    --ft-surface-1: #18211C;
+    --ft-surface-2: #212D26;
+    --ft-on-surface: #E6ECE7;
+    --ft-on-surface-variant: #A8B7AC;
     --ft-outline: #8A9488;
-    --ft-outline-variant: #3A463D;
+    --ft-outline-variant: #324037;
     --ft-error: #F2B8B5;
     --ft-on-error: #601410;
     --ft-success: #7FD39A;
@@ -89,17 +89,17 @@
 /* Explicit Dark Theme */
 [data-theme="dark"],
 .dark {
-  --ft-primary: #9ED4A8;
-  --ft-on-primary: #0F2C18;
+  --ft-primary: #86D696;
+  --ft-on-primary: #0A2E14;
   --ft-primary-container: #2F5D3A;
   --ft-on-primary-container: #CFEFD2;
-  --ft-surface: #121A15;
-  --ft-surface-1: #19231C;
-  --ft-surface-2: #202B23;
-  --ft-on-surface: #E6EBE3;
-  --ft-on-surface-variant: #B7C2B8;
+  --ft-surface: #111714;
+  --ft-surface-1: #18211C;
+  --ft-surface-2: #212D26;
+  --ft-on-surface: #E6ECE7;
+  --ft-on-surface-variant: #A8B7AC;
   --ft-outline: #8A9488;
-  --ft-outline-variant: #3A463D;
+  --ft-outline-variant: #324037;
   --ft-error: #F2B8B5;
   --ft-on-error: #601410;
   --ft-success: #7FD39A;
@@ -114,9 +114,9 @@
   --ft-on-primary: #FFFFFF;
   --ft-primary-container: #CFEFD2;
   --ft-on-primary-container: #0F2C18;
-  --ft-surface: #F8F9FA;
-  --ft-surface-1: #F1F3F5;
-  --ft-surface-2: #E9ECEF;
+  --ft-surface: #F6F5F0;
+  --ft-surface-1: #ECEBE4;
+  --ft-surface-2: #E2E0D7;
   --ft-on-surface: #1B2A21;
   --ft-on-surface-variant: #4A5A4F;
   --ft-outline: #7A8479;

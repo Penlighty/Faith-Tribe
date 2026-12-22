@@ -7,7 +7,7 @@ import { GamifiedStatCards, GamifiedWeekStreak } from './GamifiedStatCards';
 import { soundManager } from '../../engine/services/audio';
 import { useTheme } from '../../theme/ThemeContext';
 import { fireConfettiBurst } from '../ui/StreakCelebration';
-import { BookOpen, Ban, Shuffle, RotateCcw, Delete } from 'lucide-react';
+import { BookOpen, Ban, Shuffle, RotateCcw, Delete, Lightbulb } from 'lucide-react';
 
 // Content imports from our rich pools
 import proverbsData from '../../games/fake-a-proverb/content.json';
@@ -184,6 +184,8 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [feedbackState, setFeedbackState] = useState<'idle' | 'correct' | 'incorrect'>('idle');
   const [correctCount, setCorrectCount] = useState(0);
+  const [scoreWeightSum, setScoreWeightSum] = useState(0);
+  const [hintUsedIndices, setHintUsedIndices] = useState<Set<number>>(() => new Set());
   const [isCompleted, setIsCompleted] = useState(false);
   const startTimeRef = useRef(Date.now());
 
@@ -193,6 +195,21 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
 
   const currentQ = questions[currentIdx];
   const progressRatio = currentIdx / questions.length;
+  const isSubjectSpeech =
+    currentQ?.questionType === 'bible-or-not' ||
+    currentQ?.questionType === 'who-said' ||
+    currentQ?.questionType === 'scribes-tiles' ||
+    currentQ?.questionType === 'testament' ||
+    currentQ?.questionType === 'proverb';
+  const isHintRevealed = hintUsedIndices.has(currentIdx);
+  const handleRevealHint = () => {
+    triggerHaptic('light');
+    setHintUsedIndices((prev) => {
+      const next = new Set(prev);
+      next.add(currentIdx);
+      return next;
+    });
+  };
 
   // Initialize or reset Scribe's Tiles state when question changes
   useEffect(() => {
@@ -283,6 +300,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
       triggerHaptic('medium');
       setFeedbackState('correct');
       setCorrectCount((prev) => prev + 1);
+      setScoreWeightSum((prev) => prev + (hintUsedIndices.has(currentIdx) && !isSubjectSpeech ? 0.5 : 1));
     } else {
       soundManager.playWrong();
       triggerHaptic('heavy');
@@ -307,26 +325,31 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   if (isCompleted) {
     const timeTakenSec = Math.max(8, Math.round((Date.now() - startTimeRef.current) / 1000));
     const accuracy = Math.round((correctCount / questions.length) * 100);
+    const baseXp = node?.xpReward || chronicleDay?.xpReward || 30;
+    const earnedXp =
+      correctCount === 0
+        ? 0
+        : Math.max(1, Math.round((scoreWeightSum / questions.length) * baseXp));
 
     return (
-      <div className="fixed inset-0 z-50 bg-white dark:bg-zinc-950 flex flex-col justify-between p-6 select-none animate-fadeIn overflow-y-auto">
+      <div className="fixed inset-0 z-50 bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col justify-between p-6 select-none animate-fadeIn overflow-y-auto">
         <div className="flex-1 flex flex-col items-center justify-center max-w-sm mx-auto w-full gap-5 text-center my-auto">
           {/* Celebrating Biblical Character */}
-          <GamifiedMascot character={currentQ?.characterId || 'david'} pose="cheer" size={170} />
+          <GamifiedMascot character={currentQ?.characterId || 'david'} pose="cheer" size={160} />
 
-          {/* Yellow Headline */}
+          {/* Headline */}
           <div className="flex flex-col gap-1">
-            <h2 className="text-3xl font-black text-[var(--c-yellow)] tracking-tight">
+            <h2 className="text-3xl font-black text-[var(--primary-action)] tracking-tight">
               Lesson complete!
             </h2>
-            <p className="text-xs font-bold text-[var(--c-text-2)] uppercase tracking-wider">
+            <p className="text-xs font-bold text-[var(--on-container-variant)] uppercase tracking-wider">
               {BIBLICAL_CHARACTERS[currentQ?.characterId || 'david'].name} celebrates your progress!
             </p>
           </div>
 
           {/* 3 Stat Summary Cards */}
           <GamifiedStatCards
-            xpEarned={node?.xpReward || chronicleDay?.xpReward || 30}
+            xpEarned={earnedXp}
             accuracyPercent={accuracy}
             timeTakenSec={timeTakenSec}
           />
@@ -340,10 +363,10 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
         {/* Pinned Bottom CTA */}
         <div className="w-full max-w-sm mx-auto pb-4">
           <GamifiedButton
-            variant="blue"
-            onClick={() => onFinish(node?.xpReward || chronicleDay?.xpReward || 30, accuracy, dayNumber)}
+            variant="green"
+            onClick={() => onFinish(earnedXp, accuracy, dayNumber)}
           >
-            CONTINUE
+            Continue
           </GamifiedButton>
         </div>
       </div>
@@ -351,14 +374,14 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   }
 
   return (
-    <div className="fixed inset-0 z-50 bg-white dark:bg-zinc-950 flex flex-col select-none animate-fadeIn">
+    <div className="fixed inset-0 z-50 bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col select-none animate-fadeIn">
       {/* Top Bar – fixed height, never scrolls */}
       <div className="w-full max-w-xl mx-auto px-4 pt-3 pb-1 shrink-0">
         <GamifiedProgressBar
           progress={progressRatio}
           onClose={onClose}
           isPerfect={correctCount === currentIdx}
-          color="orange"
+          color="green"
         />
       </div>
 
@@ -369,17 +392,17 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
           {/* Top Section: Header, Prompt, Clues, Mascot Quote with breathing space */}
           <div className="flex flex-col gap-3.5 sm:gap-4">
             {/* Minimal meta line: scripture ref + question number */}
-            <div className="flex items-center justify-between text-zinc-400 text-xs font-bold pt-1">
-              <span className="font-mono text-zinc-500">
+            <div className="flex items-center justify-between text-[var(--on-container-variant)] text-xs font-bold pt-1">
+              <span className="font-mono">
                 {chronicleDay ? chronicleDay.scriptureRef : currentQ.category}
               </span>
-              <span className="font-mono font-black text-[var(--c-orange)] text-[11px] bg-orange-100 dark:bg-orange-950/60 px-2 py-0.5 rounded-full border border-orange-200 dark:border-orange-900/50">
+              <span className="font-mono font-extrabold text-[var(--accent-secondary-ink)] text-[11px] bg-[var(--accent-secondary-soft)] px-2.5 py-0.5 rounded-full border border-[var(--accent-secondary)]/25">
                 {currentIdx + 1} / {questions.length}
               </span>
             </div>
 
             {/* The Question Prompt - Main Focus: Bigger, Bolder & Highly Readable */}
-            <h2 className="text-2xl sm:text-3xl font-black text-[var(--c-text)] tracking-tight leading-tight sm:leading-snug py-1">
+            <h2 className="text-2xl sm:text-3xl font-black text-[var(--on-container)] tracking-tight leading-tight sm:leading-snug py-1">
               {currentQ.prompt}
             </h2>
 
@@ -395,7 +418,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
             {/* Scribe's Tiles Answer Slots Tray (Interactive) */}
             {currentQ.questionType === 'scribes-tiles' && (
               <div className="flex flex-col items-center gap-2 pt-2">
-                <div className="flex flex-wrap items-center justify-center gap-2 p-3 sm:p-4 rounded-2xl bg-amber-500/10 dark:bg-amber-950/30 border-2 border-amber-500/30 w-full shadow-inner">
+                <div className="flex flex-wrap items-center justify-center gap-2 p-3 sm:p-4 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] w-full">
                   {scribesPlaced.map((slot, idx) => (
                     <button
                       key={idx}
@@ -405,15 +428,15 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
                       aria-label={slot ? `Remove letter ${slot.letter}` : `Empty slot ${idx + 1}`}
                       className={`w-10 h-14 sm:w-12 sm:h-16 min-w-[40px] min-h-[56px] rounded-xl flex items-center justify-center font-black text-xl sm:text-2xl transition-all cursor-pointer select-none ${
                         slot
-                          ? 'bg-gradient-to-b from-amber-200 to-amber-400 dark:from-amber-600 dark:to-amber-800 text-amber-950 dark:text-white shadow-md border-b-[3px] border-amber-600 dark:border-amber-950 active:scale-95'
-                          : 'bg-white dark:bg-zinc-900 border-2 border-dashed border-amber-300 dark:border-amber-700 text-zinc-400 opacity-60'
+                          ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] shadow-sm active:scale-95'
+                          : 'bg-[var(--surface-card)] border-2 border-dashed border-[var(--border-tint)] text-[var(--on-container-variant)] opacity-60'
                       }`}
                     >
                       {slot ? slot.letter : <span className="opacity-0 select-none">_</span>}
                     </button>
                   ))}
                 </div>
-                <span className="text-[11px] font-semibold text-zinc-500 dark:text-zinc-400">
+                <span className="text-[11px] font-semibold text-[var(--on-container-variant)]">
                   {feedbackState !== 'idle'
                     ? 'Word evaluated'
                     : 'Tap a placed letter to return it to your rack'}
@@ -421,25 +444,56 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
               </div>
             )}
 
-            {/* Clue/Quote Bubble with Mascot – clean, breathing space */}
+            {/* Clue/Quote Bubble with Mascot – hides hint callouts behind a minimal Reveal Hint button */}
             {currentQ.speechText && (
               <div className="flex items-center gap-3 pt-1">
                 <div className="shrink-0">
                   <GamifiedMascot
                     character={currentQ.characterId}
-                    pose={feedbackState === 'correct' ? 'cheer' : feedbackState === 'incorrect' ? 'sad' : selectedOption ? 'thinking' : 'idle'}
+                    pose={
+                      feedbackState === 'correct'
+                        ? 'cheer'
+                        : feedbackState === 'incorrect'
+                          ? 'sad'
+                          : isSubjectSpeech
+                            ? selectedOption
+                              ? 'thinking'
+                              : 'idle'
+                            : isHintRevealed
+                              ? 'idle'
+                              : 'thinking'
+                    }
                     size={56}
                   />
                 </div>
 
-                <div className="relative bg-white dark:bg-zinc-900 border-2 border-[var(--c-border)] px-3.5 py-2.5 rounded-2xl shadow-xs flex-1 min-w-0">
-                  <div className="absolute top-1/2 -left-2 -translate-y-1/2 w-0 h-0 border-t-[6px] border-t-transparent border-b-[6px] border-b-transparent border-r-[8px] border-r-white dark:border-r-zinc-900" />
-                  <span className="text-[10px] font-black uppercase tracking-wider text-[var(--c-primary)] block mb-0.5">
-                    {BIBLICAL_CHARACTERS[currentQ.characterId].name}
-                  </span>
-                  <p className="font-serif italic font-bold text-sm sm:text-base text-[var(--c-text)] leading-snug">
-                    {currentQ.speechText}
-                  </p>
+                <div className="relative bg-[var(--surface-card)] border border-[var(--border-tint)] px-4 py-3 rounded-2xl shadow-xs flex-1 min-w-0">
+                  <div className="absolute top-1/2 -left-2 -translate-y-1/2 w-0 h-0 border-t-[6px] border-t-transparent border-b-[6px] border-b-transparent border-r-[8px] border-r-[var(--surface-card)]" />
+                  <div className="flex items-center justify-between gap-2 mb-0.5">
+                    <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--primary-action)]">
+                      {BIBLICAL_CHARACTERS[currentQ.characterId].name}
+                    </span>
+                    {!isSubjectSpeech && isHintRevealed && (
+                      <span className="text-[10px] font-bold text-[var(--accent-secondary-ink)] bg-[var(--accent-secondary-soft)] px-2 py-0.5 rounded-full whitespace-nowrap">
+                        Hint used · ½ pts
+                      </span>
+                    )}
+                  </div>
+                  {isSubjectSpeech || isHintRevealed ? (
+                    <p className="font-serif italic font-semibold text-sm sm:text-base text-[var(--on-container)] leading-snug">
+                      {currentQ.speechText}
+                    </p>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={handleRevealHint}
+                      disabled={feedbackState !== 'idle'}
+                      className="mt-0.5 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] border border-[var(--border-tint)] text-xs font-bold text-[var(--on-container)] transition-all cursor-pointer active:scale-95 disabled:opacity-50"
+                    >
+                      <Lightbulb size={14} className="text-[var(--accent-secondary)] shrink-0" />
+                      <span>Reveal Hint</span>
+                    </button>
+                  )}
                 </div>
               </div>
             )}
@@ -455,7 +509,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
                     type="button"
                     onClick={handleScribesShuffle}
                     disabled={feedbackState !== 'idle'}
-                    className="px-3.5 py-1.5 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 text-xs font-bold flex items-center gap-1.5 border border-zinc-200 dark:border-zinc-700 shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
+                    className="px-3.5 py-1.5 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] text-xs font-bold flex items-center gap-1.5 border border-[var(--border-tint)] shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
                   >
                     <Shuffle size={13} />
                     <span>Shuffle</span>
@@ -464,7 +518,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
                     type="button"
                     onClick={handleScribesClear}
                     disabled={feedbackState !== 'idle' || !scribesPlaced.some((s) => s !== null)}
-                    className="px-3.5 py-1.5 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 text-xs font-bold flex items-center gap-1.5 border border-zinc-200 dark:border-zinc-700 shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
+                    className="px-3.5 py-1.5 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] text-xs font-bold flex items-center gap-1.5 border border-[var(--border-tint)] shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
                   >
                     <RotateCcw size={13} />
                     <span>Clear</span>
@@ -473,7 +527,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
                     type="button"
                     onClick={handleScribesBackspace}
                     disabled={feedbackState !== 'idle' || !scribesPlaced.some((s) => s !== null)}
-                    className="px-3.5 py-1.5 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 text-xs font-bold flex items-center gap-1.5 border border-zinc-200 dark:border-zinc-700 shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
+                    className="px-3.5 py-1.5 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] text-xs font-bold flex items-center gap-1.5 border border-[var(--border-tint)] shadow-xs active:scale-95 cursor-pointer disabled:opacity-40"
                   >
                     <Delete size={13} />
                     <span>Backspace</span>
@@ -482,17 +536,17 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
 
                 {/* Letter Tile Rack */}
                 <div className="flex flex-col gap-1.5">
-                  <span className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400 text-center">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--on-container-variant)] text-center">
                     Your Tile Rack
                   </span>
-                  <div className="flex flex-wrap items-center justify-center gap-2 p-3 sm:p-4 rounded-2xl bg-gradient-to-b from-amber-50/50 to-amber-100/50 dark:from-zinc-900 dark:to-zinc-900 border border-amber-200/80 dark:border-amber-900/40 shadow-xs min-h-[64px]">
+                  <div className="flex flex-wrap items-center justify-center gap-2 p-3 sm:p-4 rounded-2xl bg-[var(--surface-container)] border border-[var(--border-tint)] shadow-xs min-h-[64px]">
                     {scribesRack.map((tile) => (
                       <button
                         key={tile.id}
                         type="button"
                         onClick={() => handlePlaceScribesTile(tile)}
                         disabled={feedbackState !== 'idle' || !scribesPlaced.some((s) => s === null)}
-                        className="w-10 h-14 sm:w-12 sm:h-16 min-w-[40px] min-h-[56px] rounded-xl bg-gradient-to-b from-amber-100 to-amber-200 dark:from-amber-700 dark:to-amber-900 text-amber-950 dark:text-amber-100 font-black text-xl sm:text-2xl shadow-md border-b-[3px] border-amber-400 dark:border-amber-950 active:scale-95 hover:brightness-105 transition-all cursor-pointer flex items-center justify-center disabled:opacity-40 select-none"
+                        className="w-10 h-14 sm:w-12 sm:h-16 min-w-[40px] min-h-[56px] rounded-xl bg-[var(--surface-card)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] font-black text-xl sm:text-2xl shadow-xs border-[1.5px] border-[var(--border-tint)] active:scale-95 transition-all cursor-pointer flex items-center justify-center disabled:opacity-40 select-none"
                       >
                         {tile.letter}
                       </button>
@@ -505,13 +559,13 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
                 {currentQ.options.map((opt) => {
                   const isSelected = selectedOption === opt;
                   const isBible = opt.toLowerCase().includes('in the bible') && !opt.toLowerCase().includes('not');
-                  let tileClass = 'p-4 rounded-2xl font-black text-base transition-all border-2 cursor-pointer flex items-center justify-center gap-2 shadow-sm ';
+                  let tileClass = 'p-4 rounded-2xl font-extrabold text-base transition-all border-[1.5px] cursor-pointer flex items-center justify-center gap-2 shadow-xs ';
                   if (isSelected) {
                     tileClass += isBible
-                      ? 'bg-emerald-500 text-white border-emerald-600 shadow-[0_4px_0_#047857] -translate-y-0.5'
-                      : 'bg-rose-500 text-white border-rose-600 shadow-[0_4px_0_#BE123C] -translate-y-0.5';
+                      ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] border-[var(--primary-action)] shadow-sm'
+                      : 'bg-[var(--ft-error)] text-[var(--ft-on-error)] border-[var(--ft-error)] shadow-sm';
                   } else {
-                    tileClass += 'bg-white dark:bg-zinc-900 border-[var(--c-border)] text-[var(--c-text)] shadow-[0_4px_0_var(--c-border)] hover:bg-[var(--c-surface-muted)] active:translate-y-[2px] active:shadow-none';
+                    tileClass += 'bg-[var(--surface-card)] border-[var(--border-tint)] text-[var(--on-container)] hover:bg-[var(--surface-container)] active:scale-[0.99]';
                   }
                   return (
                     <button key={opt} type="button" onClick={() => handleSelectOption(opt)} disabled={feedbackState !== 'idle'} className={tileClass}>
@@ -525,11 +579,11 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {currentQ.options.map((opt) => {
                   const isSelected = selectedOption === opt;
-                  let tileClass = 'p-3.5 rounded-2xl font-bold text-[15px] sm:text-base leading-snug transition-all border-2 cursor-pointer text-left ';
+                  let tileClass = 'p-4 rounded-2xl font-bold text-[15px] sm:text-base leading-snug transition-all border-[1.5px] cursor-pointer text-left shadow-xs ';
                   if (isSelected) {
-                    tileClass += 'bg-[var(--c-blue-tint)] border-[var(--c-blue)] text-[var(--c-blue)] shadow-[0_4px_0_var(--c-blue-lip)] -translate-y-0.5';
+                    tileClass += 'bg-[var(--ft-primary-container)] border-[var(--primary-action)] text-[var(--ft-on-primary-container)] ring-2 ring-[var(--primary-action)]/20';
                   } else {
-                    tileClass += 'bg-white dark:bg-zinc-900 border-[var(--c-border)] text-[var(--c-text)] shadow-[0_4px_0_var(--c-border)] hover:bg-[var(--c-surface-muted)] active:translate-y-[2px] active:shadow-none';
+                    tileClass += 'bg-[var(--surface-card)] border-[var(--border-tint)] text-[var(--on-container)] hover:bg-[var(--surface-container)] active:scale-[0.99]';
                   }
                   return (
                     <button key={opt} type="button" onClick={() => handleSelectOption(opt)} disabled={feedbackState !== 'idle'} className={tileClass}>
@@ -551,7 +605,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
           disabled={!selectedOption || feedbackState !== 'idle'}
           onClick={handleCheckAnswer}
         >
-          CHECK
+          Check Answer
         </GamifiedButton>
       </div>
 

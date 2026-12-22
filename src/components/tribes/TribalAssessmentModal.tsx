@@ -143,7 +143,7 @@ export const TribalAssessmentModal: React.FC<TribalAssessmentModalProps> = ({
       <Card
         variant="elevated"
         padding="none"
-        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl overflow-hidden flex flex-col max-h-[92vh]"
+        className="w-full max-w-lg bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl overflow-hidden flex flex-col max-h-[92vh]"
       >
         {/* Header Bar */}
         <div className="p-4 sm:p-5 border-b border-[var(--border-tint)] flex items-center justify-between bg-[var(--surface-container)] shrink-0">
@@ -201,7 +201,7 @@ export const TribalAssessmentModal: React.FC<TribalAssessmentModalProps> = ({
                 exit="exit"
                 className="flex flex-col gap-5 text-center items-center py-2"
               >
-                <div className="w-20 h-20 rounded-3xl bg-[var(--primary-action)]/10 text-[var(--primary-action)] flex items-center justify-center border-2 border-[var(--primary-action)]/30 shadow-md">
+                <div className="w-20 h-20 rounded-2xl bg-[var(--primary-action)]/10 text-[var(--primary-action)] flex items-center justify-center border-2 border-[var(--primary-action)]/30 shadow-md">
                   <Icon name="tribe" size={44} />
                 </div>
 

@@ -8,35 +8,47 @@
 @tailwind utilities;
 
 :root {
-  /* Dynamic M3 Expressive context tint defaults (Plain Neutral) */
-  --seed-color: #E9E5F4;
-  --bg-tint: #F8F9FA;
-  --surface-container: #F1F3F5;
-  --surface-container-high: #E9ECEF;
+  /* Canonical Faith Tribe Unified Palette (Warm Ivory & Sacred Forest) */
+  --seed-color: #2F5D3A;
+  --bg-tint: #F6F5F0;
+  --surface-container: #ECEBE4;
+  --surface-container-high: #E2E0D7;
+  --surface-container-highest: #D7D5CA;
   --surface-card: #FFFFFF;
   --primary-action: #2F5D3A;
+  --primary-action-hover: #24482D;
   --primary-action-text: #FFFFFF;
-  --on-container: #1C1A24;
-  --on-container-variant: #49454F;
-  --accent-secondary: #586B5D;
+  --on-container: #1B2A21;
+  --on-container-variant: #4A5A4F;
+  --accent-secondary: #B87D18;
+  --accent-secondary-soft: #F7EED6;
+  --accent-secondary-ink: #7A510A;
+  --border-tint: rgba(27, 42, 33, 0.1);
 }
 
 .dark {
-  --seed-color: #2F2A38;
-  --bg-tint: #131217;
-  --surface-container: #1D1B22;
-  --surface-container-high: #27252E;
-  --surface-card: #201E26;
-  --primary-action: #88D397;
-  --primary-action-text: #053916;
-  --on-container: #E7E2EE;
-  --on-container-variant: #CAC4D0;
-  --accent-secondary: #A0CFA8;
+  --seed-color: #86D696;
+  --bg-tint: #111714;
+  --surface-container: #18211C;
+  --surface-container-high: #212D26;
+  --surface-container-highest: #2A3830;
+  --surface-card: #1A241E;
+  --primary-action: #86D696;
+  --primary-action-hover: #9BE0A9;
+  --primary-action-text: #0A2E14;
+  --on-container: #E6ECE7;
+  --on-container-variant: #A8B7AC;
+  --accent-secondary: #E4B45A;
+  --accent-secondary-soft: rgba(228, 180, 90, 0.14);
+  --accent-secondary-ink: #F2CD7E;
+  --border-tint: rgba(230, 236, 231, 0.12);
 }
 
 /* Mobile app shell container */
 body {
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-tint);
+  color: var(--on-container);
   user-select: none;
   -webkit-tap-highlight-color: transparent;
   padding-top: env(safe-area-inset-top, 0px);

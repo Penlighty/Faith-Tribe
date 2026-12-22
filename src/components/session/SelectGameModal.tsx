@@ -38,7 +38,7 @@ export const SelectGameModal: React.FC<SelectGameModalProps> = ({
       <Card
         variant="elevated"
         padding="lg"
-        className="w-full max-w-2xl bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-3xl flex flex-col gap-3.5 relative overflow-hidden animate-scaleUp max-h-[90vh]"
+        className="w-full max-w-2xl bg-[var(--surface-card)] border-2 border-[var(--border-tint)] shadow-2xl rounded-2xl flex flex-col gap-3.5 relative overflow-hidden animate-scaleUp max-h-[90vh]"
       >
         {/* Close Button */}
         <button
@@ -117,7 +117,7 @@ export const SelectGameModal: React.FC<SelectGameModalProps> = ({
                   }}
                   className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold transition-all shrink-0 cursor-pointer border flex items-center gap-1 ${
                     isSelected
-                      ? 'bg-[var(--primary-action)] text-white border-[var(--primary-action)]'
+                      ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] border-[var(--primary-action)]'
                       : 'bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] text-[var(--on-container)] border-[var(--border-tint)]'
                   }`}
                 >
@@ -162,7 +162,7 @@ export const SelectGameModal: React.FC<SelectGameModalProps> = ({
                           {g.minPlayers === 1 ? 'Devotional' : 'Fellowship'}
                         </span>
                         {isSelected && (
-                          <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                          <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-[var(--ft-primary-container)] text-[var(--ft-on-primary-container)]">
                             Active Selection
                           </span>
                         )}
@@ -183,7 +183,7 @@ export const SelectGameModal: React.FC<SelectGameModalProps> = ({
                   <div className="shrink-0">
                     <span className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1 ${
                       isSelected
-                        ? 'bg-[var(--primary-action)] text-white shadow-xs'
+                        ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] shadow-xs'
                         : 'bg-[var(--surface-card)] text-[var(--on-container)] border border-[var(--border-tint)] group-hover:border-[var(--primary-action)]'
                     }`}>
                       {isSelected ? 'Selected' : 'Choose'}
