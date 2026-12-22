@@ -548,7 +548,7 @@ const GameCard: React.FC<{ game: GameMeta; onClick: () => void }> = ({ game, onC
 
       {/* Card Details Area */}
       <div className="p-3 sm:p-4 pt-1 flex flex-col gap-1.5 relative z-10">
-        <h3 className="font-extrabold text-[13px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
+        <h3 className="font-extrabold text-[11.5px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
           {game.name}
         </h3>
 
@@ -599,7 +599,7 @@ const PlannedGameCard: React.FC<{ game: PlannedGameMeta }> = ({ game }) => {
 
       {/* Card Details Area */}
       <div className="p-3 sm:p-4 pt-1 flex flex-col gap-1.5 relative z-10">
-        <h3 className="font-extrabold text-[13px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
+        <h3 className="font-extrabold text-[11.5px] sm:text-base leading-tight tracking-tight whitespace-nowrap truncate" title={game.name}>
           {game.name}
         </h3>
 
