@@ -7,7 +7,7 @@ import { GamifiedStatCards, GamifiedWeekStreak } from './GamifiedStatCards';
 import { soundManager } from '../../engine/services/audio';
 import { useTheme } from '../../theme/ThemeContext';
 import { fireConfettiBurst } from '../ui/StreakCelebration';
-import { BookOpen, Ban, Shuffle, RotateCcw, Delete } from 'lucide-react';
+import { BookOpen, Ban, Shuffle, RotateCcw, Delete, Lightbulb } from 'lucide-react';
 
 // Content imports from our rich pools
 import proverbsData from '../../games/fake-a-proverb/content.json';
@@ -184,6 +184,8 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [feedbackState, setFeedbackState] = useState<'idle' | 'correct' | 'incorrect'>('idle');
   const [correctCount, setCorrectCount] = useState(0);
+  const [scoreWeightSum, setScoreWeightSum] = useState(0);
+  const [hintUsedIndices, setHintUsedIndices] = useState<Set<number>>(() => new Set());
   const [isCompleted, setIsCompleted] = useState(false);
   const startTimeRef = useRef(Date.now());
 
@@ -193,6 +195,21 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
 
   const currentQ = questions[currentIdx];
   const progressRatio = currentIdx / questions.length;
+  const isSubjectSpeech =
+    currentQ?.questionType === 'bible-or-not' ||
+    currentQ?.questionType === 'who-said' ||
+    currentQ?.questionType === 'scribes-tiles' ||
+    currentQ?.questionType === 'testament' ||
+    currentQ?.questionType === 'proverb';
+  const isHintRevealed = hintUsedIndices.has(currentIdx);
+  const handleRevealHint = () => {
+    triggerHaptic('light');
+    setHintUsedIndices((prev) => {
+      const next = new Set(prev);
+      next.add(currentIdx);
+      return next;
+    });
+  };
 
   // Initialize or reset Scribe's Tiles state when question changes
   useEffect(() => {
@@ -283,6 +300,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
       triggerHaptic('medium');
       setFeedbackState('correct');
       setCorrectCount((prev) => prev + 1);
+      setScoreWeightSum((prev) => prev + (hintUsedIndices.has(currentIdx) && !isSubjectSpeech ? 0.5 : 1));
     } else {
       soundManager.playWrong();
       triggerHaptic('heavy');
@@ -307,6 +325,11 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   if (isCompleted) {
     const timeTakenSec = Math.max(8, Math.round((Date.now() - startTimeRef.current) / 1000));
     const accuracy = Math.round((correctCount / questions.length) * 100);
+    const baseXp = node?.xpReward || chronicleDay?.xpReward || 30;
+    const earnedXp =
+      correctCount === 0
+        ? 0
+        : Math.max(1, Math.round((scoreWeightSum / questions.length) * baseXp));
 
     return (
       <div className="fixed inset-0 z-50 bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col justify-between p-6 select-none animate-fadeIn overflow-y-auto">
@@ -326,7 +349,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
 
           {/* 3 Stat Summary Cards */}
           <GamifiedStatCards
-            xpEarned={node?.xpReward || chronicleDay?.xpReward || 30}
+            xpEarned={earnedXp}
             accuracyPercent={accuracy}
             timeTakenSec={timeTakenSec}
           />
@@ -341,7 +364,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
         <div className="w-full max-w-sm mx-auto pb-4">
           <GamifiedButton
             variant="green"
-            onClick={() => onFinish(node?.xpReward || chronicleDay?.xpReward || 30, accuracy, dayNumber)}
+            onClick={() => onFinish(earnedXp, accuracy, dayNumber)}
           >
             Continue
           </GamifiedButton>
@@ -421,25 +444,56 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
               </div>
             )}
 
-            {/* Clue/Quote Bubble with Mascot – clean, breathing space */}
+            {/* Clue/Quote Bubble with Mascot – hides hint callouts behind a minimal Reveal Hint button */}
             {currentQ.speechText && (
               <div className="flex items-center gap-3 pt-1">
                 <div className="shrink-0">
                   <GamifiedMascot
                     character={currentQ.characterId}
-                    pose={feedbackState === 'correct' ? 'cheer' : feedbackState === 'incorrect' ? 'sad' : selectedOption ? 'thinking' : 'idle'}
+                    pose={
+                      feedbackState === 'correct'
+                        ? 'cheer'
+                        : feedbackState === 'incorrect'
+                          ? 'sad'
+                          : isSubjectSpeech
+                            ? selectedOption
+                              ? 'thinking'
+                              : 'idle'
+                            : isHintRevealed
+                              ? 'idle'
+                              : 'thinking'
+                    }
                     size={56}
                   />
                 </div>
 
                 <div className="relative bg-[var(--surface-card)] border border-[var(--border-tint)] px-4 py-3 rounded-2xl shadow-xs flex-1 min-w-0">
                   <div className="absolute top-1/2 -left-2 -translate-y-1/2 w-0 h-0 border-t-[6px] border-t-transparent border-b-[6px] border-b-transparent border-r-[8px] border-r-[var(--surface-card)]" />
-                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--primary-action)] block mb-0.5">
-                    {BIBLICAL_CHARACTERS[currentQ.characterId].name}
-                  </span>
-                  <p className="font-serif italic font-semibold text-sm sm:text-base text-[var(--on-container)] leading-snug">
-                    {currentQ.speechText}
-                  </p>
+                  <div className="flex items-center justify-between gap-2 mb-0.5">
+                    <span className="text-[10px] font-extrabold uppercase tracking-wider text-[var(--primary-action)]">
+                      {BIBLICAL_CHARACTERS[currentQ.characterId].name}
+                    </span>
+                    {!isSubjectSpeech && isHintRevealed && (
+                      <span className="text-[10px] font-bold text-[var(--accent-secondary-ink)] bg-[var(--accent-secondary-soft)] px-2 py-0.5 rounded-full whitespace-nowrap">
+                        Hint used · ½ pts
+                      </span>
+                    )}
+                  </div>
+                  {isSubjectSpeech || isHintRevealed ? (
+                    <p className="font-serif italic font-semibold text-sm sm:text-base text-[var(--on-container)] leading-snug">
+                      {currentQ.speechText}
+                    </p>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={handleRevealHint}
+                      disabled={feedbackState !== 'idle'}
+                      className="mt-0.5 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-[var(--surface-container)] hover:bg-[var(--surface-container-high)] border border-[var(--border-tint)] text-xs font-bold text-[var(--on-container)] transition-all cursor-pointer active:scale-95 disabled:opacity-50"
+                    >
+                      <Lightbulb size={14} className="text-[var(--accent-secondary)] shrink-0" />
+                      <span>Reveal Hint</span>
+                    </button>
+                  )}
                 </div>
               </div>
             )}

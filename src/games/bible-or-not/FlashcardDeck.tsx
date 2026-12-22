@@ -119,7 +119,7 @@ export const FlashcardDeck: React.FC<FlashcardDeckProps> = ({
           >
             <div className="flex items-center justify-between mb-4">
               <span className="text-[11px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700/60 text-slate-500 dark:text-slate-400">
-                {nextCard.category}
+                Bible or Not
               </span>
               <span className="text-xs font-semibold text-slate-400">Tier {nextCard.tier}</span>
             </div>
@@ -171,7 +171,7 @@ export const FlashcardDeck: React.FC<FlashcardDeckProps> = ({
           {/* Card Top Meta Header */}
           <div className="flex items-center justify-between relative z-10">
             <span className="text-[11px] font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-cyan-100 dark:bg-cyan-950/80 text-cyan-800 dark:text-cyan-200 border border-cyan-200/50 dark:border-cyan-800/50">
-              {card.category}
+              {showReveal ? card.category : 'Bible or Not'}
             </span>
             <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
               Tier {card.tier}

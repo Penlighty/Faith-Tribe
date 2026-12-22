@@ -8,14 +8,14 @@ import { FakeAProverbPlayerView } from './PlayerView';
 export const fakeAProverbPlugin: GamePlugin<FakeAProverbState, FakeAProverbContent> = {
   meta: {
     id: 'fake-a-proverb',
-    name: 'Fake-a-Proverb',
-    tagline: 'Write deceptive endings to ancient Proverbs. Spot the real verse!',
+    name: 'Finish the Proverb',
+    tagline: 'Read the opening of a biblical proverb and complete it with the real ending.',
     description:
-      'The host displays the first half of a real biblical proverb. Disciples secretly write believable fake endings. Everyone votes on which ending is genuine Scripture. Fool your friends for bonus points!',
+      'You are given the first half of a genuine biblical proverb—choose the true Scripture ending before time runs out. When playing with a group, everyone can also submit their own decoy endings and vote on which line is real!',
     rulesSteps: [
-      'Read the first half of a genuine biblical proverb on screen.',
-      'Secretly write a convincing fake ending on your device within 45 seconds.',
-      'Vote for the genuine scripture among all shuffled endings (no voting for your own!).',
+      'Read the opening half of a genuine biblical proverb.',
+      'In solo play, pick the true Scripture ending before the timer runs out.',
+      'In group play, write a convincing decoy ending and vote on the real verse.',
     ],
     minPlayers: 4,
     maxPlayers: 20,

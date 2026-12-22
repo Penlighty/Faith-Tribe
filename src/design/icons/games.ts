@@ -87,7 +87,7 @@ export const GAME_VISUALS: Record<GameId, GameVisual> = {
  },
  "fake-a-proverb": {
   "id": "fake-a-proverb",
-  "name": "Fake-a-Proverb",
+  "name": "Finish the Proverb",
   "shape": "arch",
   "shapePath": "M10 80V50a38 38 0 0 1 76 0v30a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z",
   "container": "#F9D6DB",

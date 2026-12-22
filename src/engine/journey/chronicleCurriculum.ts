@@ -1955,27 +1955,29 @@ function buildTenChronicleQuestions(
   // 2. Bible or Not? #1 & #2 (Draw from 640 unique items)
   if (allBibleOrNotItems && allBibleOrNotItems.length > 0) {
     const b1 = allBibleOrNotItems[((dayNumber - 1) * 2) % allBibleOrNotItems.length];
+    const b1InBible = b1.answer === 'IN_BIBLE';
     addUnique({
       prompt: 'Bible or Not? Is this quote actually found in the Holy Bible?',
       speechText: `"${b1.text}"`,
       category: 'Bible or Not',
       questionType: 'bible-or-not',
       options: ['In the Bible', 'Not in the Bible'],
-      answer: b1.answer ? 'In the Bible' : 'Not in the Bible',
-      ref: b1.answer ? 'Scripture' : 'Cultural / Non-biblical',
-      why: b1.explanation || (b1.answer ? 'Found in Holy Scripture.' : 'This is a cultural saying, not found in Scripture.'),
+      answer: b1InBible ? 'In the Bible' : 'Not in the Bible',
+      ref: b1InBible ? 'Scripture' : 'Cultural / Non-biblical',
+      why: b1.explanation || (b1InBible ? 'Found in Holy Scripture.' : 'This is a cultural saying, not found in Scripture.'),
     });
 
     const b2 = allBibleOrNotItems[((dayNumber - 1) * 2 + 1) % allBibleOrNotItems.length];
+    const b2InBible = b2.answer === 'IN_BIBLE';
     addUnique({
       prompt: 'Bible or Not? Is this phrase written in the Word of God?',
       speechText: `"${b2.text}"`,
       category: 'Bible or Not',
       questionType: 'bible-or-not',
       options: ['In the Bible', 'Not in the Bible'],
-      answer: b2.answer ? 'In the Bible' : 'Not in the Bible',
-      ref: b2.answer ? 'Scripture' : 'Cultural / Non-biblical',
-      why: b2.explanation || (b2.answer ? 'Found in Holy Scripture.' : 'This is a cultural saying, not found in Scripture.'),
+      answer: b2InBible ? 'In the Bible' : 'Not in the Bible',
+      ref: b2InBible ? 'Scripture' : 'Cultural / Non-biblical',
+      why: b2.explanation || (b2InBible ? 'Found in Holy Scripture.' : 'This is a cultural saying, not found in Scripture.'),
     });
   }
 
