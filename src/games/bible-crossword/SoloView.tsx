@@ -1,25 +1,37 @@
 import React, { useState } from 'react';
+import { Shuffle } from 'lucide-react';
 import { Button } from '../../components/ui/Button';
 import { Icon } from '@design/icons';
 import { CrosswordBoard } from './CrosswordBoard';
 import { CrosswordPuzzle } from './types';
+import { generateDynamicCrossword, getCrosswordPoolSize } from './generator';
 import contentData from './content.json';
 import { recordSoloPracticeScore } from '../../theme/gamifiedTokens';
+import { useTheme } from '../../theme/ThemeContext';
 
 export interface BibleCrosswordSoloViewProps {
   onBack: () => void;
 }
 
-const PUZZLES = (contentData as { puzzles: CrosswordPuzzle[] }).puzzles;
+const THEMES = (contentData as { puzzles: CrosswordPuzzle[] }).puzzles;
 
 export const BibleCrosswordSoloView: React.FC<BibleCrosswordSoloViewProps> = ({ onBack }) => {
-  const [puzzleIdx, setPuzzleIdx] = useState(0);
+  const { triggerHaptic } = useTheme();
+  const [selectedThemeId, setSelectedThemeId] = useState<string>('mixed');
+  const [puzzle, setPuzzle] = useState<CrosswordPuzzle>(() => generateDynamicCrossword('mixed', 9));
   const [solvedInfo, setSolvedInfo] = useState<{ score: number; hintsUsed: number } | null>(null);
+  const poolSize = getCrosswordPoolSize();
 
-  const puzzle = PUZZLES[puzzleIdx] || PUZZLES[0];
+  const handleSelectTheme = (themeId: string) => {
+    triggerHaptic('light');
+    setSelectedThemeId(themeId);
+    setPuzzle(generateDynamicCrossword(themeId, 9));
+    setSolvedInfo(null);
+  };
 
-  const handleSelectPuzzle = (idx: number) => {
-    setPuzzleIdx(idx);
+  const handleNewGrid = () => {
+    triggerHaptic('medium');
+    setPuzzle(generateDynamicCrossword(selectedThemeId, 9));
     setSolvedInfo(null);
   };
 
@@ -35,9 +47,20 @@ export const BibleCrosswordSoloView: React.FC<BibleCrosswordSoloViewProps> = ({ 
           <Icon name="arrow-left" size={16} />
           <span>Back to Games</span>
         </button>
-        <span className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary-ink)] whitespace-nowrap">
-          {puzzle.difficulty}
-        </span>
+
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleNewGrid}
+            className="h-9 px-3 rounded-full bg-[var(--surface-card)] hover:bg-[var(--surface-container)] text-[var(--on-container)] text-xs font-bold flex items-center gap-1.5 cursor-pointer border border-[var(--border-tint)] whitespace-nowrap active:scale-95 transition-all"
+          >
+            <Shuffle size={13} className="text-[var(--primary-action)]" />
+            <span>New Grid</span>
+          </button>
+          <span className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[var(--accent-secondary-soft)] text-[var(--accent-secondary-ink)] whitespace-nowrap">
+            {puzzle.difficulty}
+          </span>
+        </div>
       </div>
 
       {/* Puzzle Title & Selector Pills */}
@@ -46,17 +69,31 @@ export const BibleCrosswordSoloView: React.FC<BibleCrosswordSoloViewProps> = ({ 
           <h1 className="text-xl sm:text-2xl font-black text-[var(--on-container)] tracking-tight">
             {puzzle.title}
           </h1>
-          <p className="text-xs text-[var(--on-container-variant)]">{puzzle.subtitle}</p>
+          <p className="text-xs text-[var(--on-container-variant)]">
+            {puzzle.subtitle} <span className="opacity-75">• {poolSize}+ words</span>
+          </p>
         </div>
 
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
-          {PUZZLES.map((p, idx) => (
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <button
+            type="button"
+            onClick={() => handleSelectTheme('mixed')}
+            className={`h-8 px-3 rounded-full text-[11px] font-bold border transition-all cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 ${
+              selectedThemeId === 'mixed'
+                ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] border-[var(--primary-action)] shadow-xs'
+                : 'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)] hover:bg-[var(--surface-container)]'
+            }`}
+          >
+            <Shuffle size={11} />
+            <span>Mixed Scripture</span>
+          </button>
+          {THEMES.map((p) => (
             <button
               key={p.id}
               type="button"
-              onClick={() => handleSelectPuzzle(idx)}
+              onClick={() => handleSelectTheme(p.id)}
               className={`h-8 px-3 rounded-full text-[11px] font-bold border transition-all cursor-pointer whitespace-nowrap shrink-0 ${
-                idx === puzzleIdx
+                selectedThemeId === p.id
                   ? 'bg-[var(--primary-action)] text-[var(--primary-action-text)] border-[var(--primary-action)] shadow-xs'
                   : 'bg-[var(--surface-card)] text-[var(--on-container)] border-[var(--border-tint)] hover:bg-[var(--surface-container)]'
               }`}
@@ -92,9 +129,9 @@ export const BibleCrosswordSoloView: React.FC<BibleCrosswordSoloViewProps> = ({ 
               size="md"
               pill
               className="flex-1"
-              onClick={() => handleSelectPuzzle((puzzleIdx + 1) % PUZZLES.length)}
+              onClick={handleNewGrid}
             >
-              Next Puzzle →
+              New Random Puzzle →
             </Button>
             <Button variant="tonal" size="md" pill onClick={onBack}>
               Done

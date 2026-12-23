@@ -44,7 +44,14 @@
   --border-tint: rgba(230, 236, 231, 0.12);
 }
 
-/* Mobile app shell container */
+/* Standard mobile-first document scrolling (no horizontal drift, sticky-safe) */
+html,
+body {
+  overflow-x: clip;
+  width: 100%;
+  scroll-behavior: auto;
+}
+
 body {
   font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif;
   background-color: var(--bg-tint);

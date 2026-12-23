@@ -204,9 +204,9 @@ const AppContent: React.FC = () => {
   }, [currentView]);
 
   return (
-    <div className="min-h-screen bg-[var(--bg-tint)] text-[var(--on-container)] tint-transition flex flex-col items-center">
+    <div className="min-h-[100dvh] w-full overflow-x-clip bg-[var(--bg-tint)] text-[var(--on-container)] tint-transition flex flex-col items-center">
       {/* Responsive Shell: compact mobile view on mobile, generous max-w-6xl on desktop */}
-      <div className="w-full max-w-6xl min-h-screen flex flex-col relative bg-[var(--bg-tint)] transition-all duration-300">
+      <div className="w-full max-w-6xl min-h-[100dvh] flex flex-col relative bg-[var(--bg-tint)] transition-all duration-300">
         {/* TopBar on non-gameplay screens */}
         {!isInActiveGame && currentView !== 'game_detail' && currentView !== 'solo_practice' && (
           <TopBar

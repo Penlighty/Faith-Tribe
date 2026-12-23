@@ -119,17 +119,20 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const todayNodeRef = useRef<HTMLDivElement>(null);
 
-  // Automatically scroll to the current day by default
+  const scrollPathToToday = () => {
+    const container = scrollContainerRef.current;
+    const target = todayNodeRef.current;
+    if (!container || !target) return;
+    const containerRect = container.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    const nextLeft =
+      container.scrollLeft + (targetRect.left - containerRect.left) - containerRect.width / 2 + targetRect.width / 2;
+    container.scrollTo({ left: Math.max(0, nextLeft), behavior: 'smooth' });
+  };
+
+  // Automatically center the current day horizontally inside the strip (never scrolls outer page)
   useEffect(() => {
-    const timer = setTimeout(() => {
-      if (todayNodeRef.current) {
-        todayNodeRef.current.scrollIntoView({
-          behavior: 'smooth',
-          inline: 'center',
-          block: 'nearest',
-        });
-      }
-    }, 120);
+    const timer = setTimeout(scrollPathToToday, 120);
     return () => clearTimeout(timer);
   }, [selectedActIndex]);
 
@@ -137,17 +140,11 @@ export const GamifiedPathScreen: React.FC<GamifiedPathScreenProps> = () => {
     if (selectedActIndex !== todayChronicle.actIndex) {
       setSelectedActIndex(todayChronicle.actIndex);
     }
-    setTimeout(() => {
-      todayNodeRef.current?.scrollIntoView({
-        behavior: 'smooth',
-        inline: 'center',
-        block: 'nearest',
-      });
-    }, 100);
+    setTimeout(scrollPathToToday, 100);
   };
 
   return (
-    <div className="flex-1 min-h-[calc(100vh-4rem)] w-full max-w-full overflow-x-hidden bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col justify-between select-none animate-fadeIn relative">
+    <div className="flex-1 min-h-[calc(100dvh-4rem)] w-full max-w-full overflow-x-clip bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col justify-between select-none animate-fadeIn relative">
       {/* Main Content Area */}
       <div className="w-full max-w-xl px-4 mx-auto flex flex-col items-center flex-1">
         {/* Sleek Chronicle Header */}

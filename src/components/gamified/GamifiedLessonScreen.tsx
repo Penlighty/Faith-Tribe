@@ -370,9 +370,9 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   }
 
   return (
-    <div className="fixed inset-0 z-50 bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col select-none animate-fadeIn">
-      {/* Top Bar – fixed height, never scrolls */}
-      <div className="w-full max-w-xl mx-auto px-4 pt-3 pb-1 shrink-0">
+    <div className="fixed inset-0 z-50 h-[100dvh] w-full overflow-x-clip bg-[var(--bg-tint)] text-[var(--on-container)] flex flex-col select-none animate-fadeIn">
+      {/* Top Bar – fixed height, safe-area padded */}
+      <div className="w-full max-w-xl mx-auto px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-2 shrink-0 bg-[var(--bg-tint)]">
         <GamifiedProgressBar
           progress={progressRatio}
           onClose={onClose}
@@ -381,9 +381,9 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
         />
       </div>
 
-      {/* ── Scrollable body with options pushed down above the Check button ── */}
-      <div className="flex-1 overflow-y-auto overscroll-contain flex flex-col">
-        <div className="max-w-xl mx-auto px-4 py-3 flex-1 flex flex-col justify-between w-full">
+      {/* ── Scrollable body with standard vertical flow ── */}
+      <div className="flex-1 min-h-0 overflow-y-auto overflow-x-clip overscroll-y-contain flex flex-col">
+        <div className="max-w-xl mx-auto px-4 pt-3 pb-6 flex-1 flex flex-col justify-between w-full">
 
           {/* Top Section: Header, Prompt, Clues, Mascot Quote with breathing space */}
           <div className="flex flex-col gap-3.5 sm:gap-4">

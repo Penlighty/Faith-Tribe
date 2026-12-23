@@ -29,18 +29,23 @@ export function generateWordSearchGrid(words: string[], size: number = 10): Gene
     .map((w) => w.toUpperCase().replace(/[^A-Z]/g, ''))
     .filter((w) => w.length > 0 && w.length <= size);
 
-  // Attempt up to 20 times to place 100% of the words cleanly
-  for (let attempt = 0; attempt < 20; attempt++) {
+  // Attempt up to 30 times to place 100% of the words cleanly across ALL 8 directions
+  for (let attempt = 0; attempt < 30; attempt++) {
     const grid: string[][] = Array.from({ length: size }, () => Array(size).fill(''));
     const placedWords: PlacedWord[] = [];
+    const directionUsage: number[] = new Array(WORD_SEARCH_DIRECTIONS.length).fill(0);
     let allPlaced = true;
 
-    // Place longest words first
-    const sortedWords = [...cleanWords].sort((a, b) => b.length - a.length);
+    // Place longest words first (with tie-breaking randomness)
+    const sortedWords = shuffleArray(cleanWords).sort((a, b) => b.length - a.length);
 
     for (const word of sortedWords) {
       let placed = false;
-      const directions = shuffleArray(WORD_SEARCH_DIRECTIONS);
+
+      // Dynamically prioritize unused / least-used directions (with random tie-breaking)
+      const dirIndices = shuffleArray(WORD_SEARCH_DIRECTIONS.map((_, i) => i)).sort(
+        (a, b) => directionUsage[a] - directionUsage[b]
+      );
 
       // Collect all possible (r, c) positions in random order
       const positions: CellCoord[] = [];
@@ -51,7 +56,8 @@ export function generateWordSearchGrid(words: string[], size: number = 10): Gene
       }
       const shuffledPositions = shuffleArray(positions);
 
-      directionLoop: for (const dir of directions) {
+      directionLoop: for (const dirIdx of dirIndices) {
+        const dir = WORD_SEARCH_DIRECTIONS[dirIdx];
         const [dr, dc] = dir;
 
         for (const [startR, startC] of shuffledPositions) {
@@ -94,6 +100,7 @@ export function generateWordSearchGrid(words: string[], size: number = 10): Gene
               cells,
               direction: dir,
             });
+            directionUsage[dirIdx] += 1;
             placed = true;
             break directionLoop;
           }
