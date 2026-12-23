@@ -5,27 +5,122 @@
       "title": "Books of the Old Testament",
       "difficulty": "easy",
       "items": [
-        { "name": "Genesis", "aliases": ["Gen"] },
-        { "name": "Exodus", "aliases": ["Exod", "Ex"] },
-        { "name": "Leviticus", "aliases": ["Lev"] },
-        { "name": "Numbers", "aliases": ["Num"] },
-        { "name": "Deuteronomy", "aliases": ["Deut"] },
-        { "name": "Joshua", "aliases": ["Josh"] },
-        { "name": "Judges", "aliases": ["Judg"] },
-        { "name": "Ruth", "aliases": [] },
-        { "name": "1 Samuel", "aliases": ["First Samuel"] },
-        { "name": "2 Samuel", "aliases": ["Second Samuel"] },
-        { "name": "1 Kings", "aliases": ["First Kings"] },
-        { "name": "2 Kings", "aliases": ["Second Kings"] },
-        { "name": "Psalms", "aliases": ["Psalm"] },
-        { "name": "Proverbs", "aliases": ["Prov"] },
-        { "name": "Isaiah", "aliases": ["Isa"] },
-        { "name": "Jeremiah", "aliases": ["Jer"] },
-        { "name": "Daniel", "aliases": ["Dan"] },
-        { "name": "Jonah", "aliases": [] },
-        { "name": "Malachi", "aliases": ["Mal"] }
+        {
+          "name": "Genesis",
+          "aliases": [
+            "Gen"
+          ]
+        },
+        {
+          "name": "Exodus",
+          "aliases": [
+            "Exod",
+            "Ex"
+          ]
+        },
+        {
+          "name": "Leviticus",
+          "aliases": [
+            "Lev"
+          ]
+        },
+        {
+          "name": "Numbers",
+          "aliases": [
+            "Num"
+          ]
+        },
+        {
+          "name": "Deuteronomy",
+          "aliases": [
+            "Deut"
+          ]
+        },
+        {
+          "name": "Joshua",
+          "aliases": [
+            "Josh"
+          ]
+        },
+        {
+          "name": "Judges",
+          "aliases": [
+            "Judg"
+          ]
+        },
+        {
+          "name": "Ruth",
+          "aliases": []
+        },
+        {
+          "name": "1 Samuel",
+          "aliases": [
+            "First Samuel"
+          ]
+        },
+        {
+          "name": "2 Samuel",
+          "aliases": [
+            "Second Samuel"
+          ]
+        },
+        {
+          "name": "1 Kings",
+          "aliases": [
+            "First Kings"
+          ]
+        },
+        {
+          "name": "2 Kings",
+          "aliases": [
+            "Second Kings"
+          ]
+        },
+        {
+          "name": "Psalms",
+          "aliases": [
+            "Psalm"
+          ]
+        },
+        {
+          "name": "Proverbs",
+          "aliases": [
+            "Prov"
+          ]
+        },
+        {
+          "name": "Isaiah",
+          "aliases": [
+            "Isa"
+          ]
+        },
+        {
+          "name": "Jeremiah",
+          "aliases": [
+            "Jer"
+          ]
+        },
+        {
+          "name": "Daniel",
+          "aliases": [
+            "Dan"
+          ]
+        },
+        {
+          "name": "Jonah",
+          "aliases": []
+        },
+        {
+          "name": "Malachi",
+          "aliases": [
+            "Mal"
+          ]
+        }
       ],
-      "references": ["Luke 24:44", "2 Timothy 3:16"],
+      "references": [
+        "Luke 24:44",
+        "2 Timothy 3:16"
+      ],
       "needsReview": true
     },
     {
@@ -33,21 +128,79 @@
       "title": "The Twelve Apostles of Jesus",
       "difficulty": "easy",
       "items": [
-        { "name": "Peter", "aliases": ["Simon Peter", "Cephas"] },
-        { "name": "Andrew", "aliases": [] },
-        { "name": "James son of Zebedee", "aliases": ["James"] },
-        { "name": "John", "aliases": [] },
-        { "name": "Philip", "aliases": [] },
-        { "name": "Bartholomew", "aliases": ["Nathanael"] },
-        { "name": "Thomas", "aliases": ["Didymus"] },
-        { "name": "Matthew", "aliases": ["Levi"] },
-        { "name": "James son of Alphaeus", "aliases": [] },
-        { "name": "Thaddaeus", "aliases": ["Judas son of James", "Lebbaeus"] },
-        { "name": "Simon the Zealot", "aliases": ["Simon the Canaanite"] },
-        { "name": "Judas Iscariot", "aliases": [] },
-        { "name": "Matthias", "aliases": [] }
+        {
+          "name": "Peter",
+          "aliases": [
+            "Simon Peter",
+            "Cephas"
+          ]
+        },
+        {
+          "name": "Andrew",
+          "aliases": []
+        },
+        {
+          "name": "James son of Zebedee",
+          "aliases": [
+            "James"
+          ]
+        },
+        {
+          "name": "John",
+          "aliases": []
+        },
+        {
+          "name": "Philip",
+          "aliases": []
+        },
+        {
+          "name": "Bartholomew",
+          "aliases": [
+            "Nathanael"
+          ]
+        },
+        {
+          "name": "Thomas",
+          "aliases": [
+            "Didymus"
+          ]
+        },
+        {
+          "name": "Matthew",
+          "aliases": [
+            "Levi"
+          ]
+        },
+        {
+          "name": "James son of Alphaeus",
+          "aliases": []
+        },
+        {
+          "name": "Thaddaeus",
+          "aliases": [
+            "Judas son of James",
+            "Lebbaeus"
+          ]
+        },
+        {
+          "name": "Simon the Zealot",
+          "aliases": [
+            "Simon the Canaanite"
+          ]
+        },
+        {
+          "name": "Judas Iscariot",
+          "aliases": []
+        },
+        {
+          "name": "Matthias",
+          "aliases": []
+        }
       ],
-      "references": ["Matthew 10:2-4", "Acts 1:13-26"],
+      "references": [
+        "Matthew 10:2-4",
+        "Acts 1:13-26"
+      ],
       "needsReview": true
     },
     {
@@ -55,24 +208,89 @@
       "title": "Animals Mentioned in Scripture",
       "difficulty": "easy",
       "items": [
-        { "name": "Lion", "aliases": [] },
-        { "name": "Lamb", "aliases": ["Sheep"] },
-        { "name": "Dove", "aliases": ["Pigeon"] },
-        { "name": "Donkey", "aliases": ["Ass"] },
-        { "name": "Camel", "aliases": [] },
-        { "name": "Serpent", "aliases": ["Snake"] },
-        { "name": "Fish", "aliases": ["Whale"] },
-        { "name": "Eagle", "aliases": [] },
-        { "name": "Raven", "aliases": [] },
-        { "name": "Goat", "aliases": [] },
-        { "name": "Ox", "aliases": ["Bull", "Calf"] },
-        { "name": "Horse", "aliases": [] },
-        { "name": "Locust", "aliases": [] },
-        { "name": "Wolf", "aliases": [] },
-        { "name": "Bear", "aliases": [] },
-        { "name": "Leopard", "aliases": [] }
+        {
+          "name": "Lion",
+          "aliases": []
+        },
+        {
+          "name": "Lamb",
+          "aliases": [
+            "Sheep"
+          ]
+        },
+        {
+          "name": "Dove",
+          "aliases": [
+            "Pigeon"
+          ]
+        },
+        {
+          "name": "Donkey",
+          "aliases": [
+            "Ass"
+          ]
+        },
+        {
+          "name": "Camel",
+          "aliases": []
+        },
+        {
+          "name": "Serpent",
+          "aliases": [
+            "Snake"
+          ]
+        },
+        {
+          "name": "Fish",
+          "aliases": [
+            "Whale"
+          ]
+        },
+        {
+          "name": "Eagle",
+          "aliases": []
+        },
+        {
+          "name": "Raven",
+          "aliases": []
+        },
+        {
+          "name": "Goat",
+          "aliases": []
+        },
+        {
+          "name": "Ox",
+          "aliases": [
+            "Bull",
+            "Calf"
+          ]
+        },
+        {
+          "name": "Horse",
+          "aliases": []
+        },
+        {
+          "name": "Locust",
+          "aliases": []
+        },
+        {
+          "name": "Wolf",
+          "aliases": []
+        },
+        {
+          "name": "Bear",
+          "aliases": []
+        },
+        {
+          "name": "Leopard",
+          "aliases": []
+        }
       ],
-      "references": ["Genesis 1:24-25", "Isaiah 11:6-9", "Leviticus 11"],
+      "references": [
+        "Genesis 1:24-25",
+        "Isaiah 11:6-9",
+        "Leviticus 11"
+      ],
       "needsReview": true
     },
     {
@@ -80,26 +298,95 @@
       "title": "Women of the Bible",
       "difficulty": "easy",
       "items": [
-        { "name": "Eve", "aliases": [] },
-        { "name": "Sarah", "aliases": ["Sarai"] },
-        { "name": "Rebekah", "aliases": ["Rebecca"] },
-        { "name": "Rachel", "aliases": [] },
-        { "name": "Leah", "aliases": [] },
-        { "name": "Miriam", "aliases": [] },
-        { "name": "Rahab", "aliases": [] },
-        { "name": "Deborah", "aliases": [] },
-        { "name": "Ruth", "aliases": [] },
-        { "name": "Hannah", "aliases": [] },
-        { "name": "Abigail", "aliases": [] },
-        { "name": "Esther", "aliases": ["Hadassah"] },
-        { "name": "Mary mother of Jesus", "aliases": ["Mary"] },
-        { "name": "Mary Magdalene", "aliases": [] },
-        { "name": "Martha", "aliases": [] },
-        { "name": "Elizabeth", "aliases": [] },
-        { "name": "Priscilla", "aliases": ["Prisca"] },
-        { "name": "Lydia", "aliases": [] }
+        {
+          "name": "Eve",
+          "aliases": []
+        },
+        {
+          "name": "Sarah",
+          "aliases": [
+            "Sarai"
+          ]
+        },
+        {
+          "name": "Rebekah",
+          "aliases": [
+            "Rebecca"
+          ]
+        },
+        {
+          "name": "Rachel",
+          "aliases": []
+        },
+        {
+          "name": "Leah",
+          "aliases": []
+        },
+        {
+          "name": "Miriam",
+          "aliases": []
+        },
+        {
+          "name": "Rahab",
+          "aliases": []
+        },
+        {
+          "name": "Deborah",
+          "aliases": []
+        },
+        {
+          "name": "Ruth",
+          "aliases": []
+        },
+        {
+          "name": "Hannah",
+          "aliases": []
+        },
+        {
+          "name": "Abigail",
+          "aliases": []
+        },
+        {
+          "name": "Esther",
+          "aliases": [
+            "Hadassah"
+          ]
+        },
+        {
+          "name": "Mary mother of Jesus",
+          "aliases": [
+            "Mary"
+          ]
+        },
+        {
+          "name": "Mary Magdalene",
+          "aliases": []
+        },
+        {
+          "name": "Martha",
+          "aliases": []
+        },
+        {
+          "name": "Elizabeth",
+          "aliases": []
+        },
+        {
+          "name": "Priscilla",
+          "aliases": [
+            "Prisca"
+          ]
+        },
+        {
+          "name": "Lydia",
+          "aliases": []
+        }
       ],
-      "references": ["Genesis 3:20", "Hebrews 11:11", "Luke 1:26-38", "Romans 16:3"],
+      "references": [
+        "Genesis 3:20",
+        "Hebrews 11:11",
+        "Luke 1:26-38",
+        "Romans 16:3"
+      ],
       "needsReview": true
     },
     {
@@ -107,18 +394,62 @@
       "title": "Plagues of Egypt",
       "difficulty": "medium",
       "items": [
-        { "name": "Water to Blood", "aliases": ["Blood"] },
-        { "name": "Frogs", "aliases": [] },
-        { "name": "Lice", "aliases": ["Gnats"] },
-        { "name": "Flies", "aliases": [] },
-        { "name": "Livestock Pestilence", "aliases": ["Diseased Livestock", "Murrain"] },
-        { "name": "Boils", "aliases": [] },
-        { "name": "Hail with Fire", "aliases": ["Hail"] },
-        { "name": "Locusts", "aliases": [] },
-        { "name": "Darkness", "aliases": [] },
-        { "name": "Death of the Firstborn", "aliases": ["Firstborn"] }
+        {
+          "name": "Water to Blood",
+          "aliases": [
+            "Blood"
+          ]
+        },
+        {
+          "name": "Frogs",
+          "aliases": []
+        },
+        {
+          "name": "Lice",
+          "aliases": [
+            "Gnats"
+          ]
+        },
+        {
+          "name": "Flies",
+          "aliases": []
+        },
+        {
+          "name": "Livestock Pestilence",
+          "aliases": [
+            "Diseased Livestock",
+            "Murrain"
+          ]
+        },
+        {
+          "name": "Boils",
+          "aliases": []
+        },
+        {
+          "name": "Hail with Fire",
+          "aliases": [
+            "Hail"
+          ]
+        },
+        {
+          "name": "Locusts",
+          "aliases": []
+        },
+        {
+          "name": "Darkness",
+          "aliases": []
+        },
+        {
+          "name": "Death of the Firstborn",
+          "aliases": [
+            "Firstborn"
+          ]
+        }
       ],
-      "references": ["Exodus 7:14-12:30", "Psalm 78:43-51"],
+      "references": [
+        "Exodus 7:14-12:30",
+        "Psalm 78:43-51"
+      ],
       "needsReview": true
     },
     {
@@ -126,17 +457,58 @@
       "title": "Fruit of the Spirit",
       "difficulty": "easy",
       "items": [
-        { "name": "Love", "aliases": ["Charity"] },
-        { "name": "Joy", "aliases": [] },
-        { "name": "Peace", "aliases": [] },
-        { "name": "Longsuffering", "aliases": ["Patience"] },
-        { "name": "Gentleness", "aliases": ["Kindness"] },
-        { "name": "Goodness", "aliases": [] },
-        { "name": "Faith", "aliases": ["Faithfulness"] },
-        { "name": "Meekness", "aliases": ["Gentleness"] },
-        { "name": "Temperance", "aliases": ["Self-control"] }
+        {
+          "name": "Love",
+          "aliases": [
+            "Charity"
+          ]
+        },
+        {
+          "name": "Joy",
+          "aliases": []
+        },
+        {
+          "name": "Peace",
+          "aliases": []
+        },
+        {
+          "name": "Longsuffering",
+          "aliases": [
+            "Patience"
+          ]
+        },
+        {
+          "name": "Gentleness",
+          "aliases": [
+            "Kindness"
+          ]
+        },
+        {
+          "name": "Goodness",
+          "aliases": []
+        },
+        {
+          "name": "Faith",
+          "aliases": [
+            "Faithfulness"
+          ]
+        },
+        {
+          "name": "Meekness",
+          "aliases": [
+            "Gentleness"
+          ]
+        },
+        {
+          "name": "Temperance",
+          "aliases": [
+            "Self-control"
+          ]
+        }
       ],
-      "references": ["Galatians 5:22-23"],
+      "references": [
+        "Galatians 5:22-23"
+      ],
       "needsReview": true
     },
     {
@@ -144,21 +516,64 @@
       "title": "Cities Mentioned in the New Testament",
       "difficulty": "medium",
       "items": [
-        { "name": "Jerusalem", "aliases": [] },
-        { "name": "Bethlehem", "aliases": [] },
-        { "name": "Nazareth", "aliases": [] },
-        { "name": "Capernaum", "aliases": [] },
-        { "name": "Jericho", "aliases": [] },
-        { "name": "Antioch", "aliases": [] },
-        { "name": "Damascus", "aliases": [] },
-        { "name": "Athens", "aliases": [] },
-        { "name": "Corinth", "aliases": [] },
-        { "name": "Ephesus", "aliases": [] },
-        { "name": "Philippi", "aliases": [] },
-        { "name": "Rome", "aliases": [] },
-        { "name": "Thessalonica", "aliases": [] }
+        {
+          "name": "Jerusalem",
+          "aliases": []
+        },
+        {
+          "name": "Bethlehem",
+          "aliases": []
+        },
+        {
+          "name": "Nazareth",
+          "aliases": []
+        },
+        {
+          "name": "Capernaum",
+          "aliases": []
+        },
+        {
+          "name": "Jericho",
+          "aliases": []
+        },
+        {
+          "name": "Antioch",
+          "aliases": []
+        },
+        {
+          "name": "Damascus",
+          "aliases": []
+        },
+        {
+          "name": "Athens",
+          "aliases": []
+        },
+        {
+          "name": "Corinth",
+          "aliases": []
+        },
+        {
+          "name": "Ephesus",
+          "aliases": []
+        },
+        {
+          "name": "Philippi",
+          "aliases": []
+        },
+        {
+          "name": "Rome",
+          "aliases": []
+        },
+        {
+          "name": "Thessalonica",
+          "aliases": []
+        }
       ],
-      "references": ["Acts 1:8", "Acts 17:16", "Luke 2:4"],
+      "references": [
+        "Acts 1:8",
+        "Acts 17:16",
+        "Luke 2:4"
+      ],
       "needsReview": true
     },
     {
@@ -166,19 +581,57 @@
       "title": "Kings of Israel and Judah",
       "difficulty": "medium",
       "items": [
-        { "name": "Saul", "aliases": [] },
-        { "name": "David", "aliases": [] },
-        { "name": "Solomon", "aliases": [] },
-        { "name": "Rehoboam", "aliases": [] },
-        { "name": "Jeroboam", "aliases": [] },
-        { "name": "Ahab", "aliases": [] },
-        { "name": "Jehoshaphat", "aliases": [] },
-        { "name": "Hezekiah", "aliases": [] },
-        { "name": "Josiah", "aliases": [] },
-        { "name": "Uzziah", "aliases": [] },
-        { "name": "Manasseh", "aliases": [] }
+        {
+          "name": "Saul",
+          "aliases": []
+        },
+        {
+          "name": "David",
+          "aliases": []
+        },
+        {
+          "name": "Solomon",
+          "aliases": []
+        },
+        {
+          "name": "Rehoboam",
+          "aliases": []
+        },
+        {
+          "name": "Jeroboam",
+          "aliases": []
+        },
+        {
+          "name": "Ahab",
+          "aliases": []
+        },
+        {
+          "name": "Jehoshaphat",
+          "aliases": []
+        },
+        {
+          "name": "Hezekiah",
+          "aliases": []
+        },
+        {
+          "name": "Josiah",
+          "aliases": []
+        },
+        {
+          "name": "Uzziah",
+          "aliases": []
+        },
+        {
+          "name": "Manasseh",
+          "aliases": []
+        }
       ],
-      "references": ["1 Samuel 10:1", "2 Samuel 5:4", "1 Kings 11:42", "2 Kings 18-20"],
+      "references": [
+        "1 Samuel 10:1",
+        "2 Samuel 5:4",
+        "1 Kings 11:42",
+        "2 Kings 18-20"
+      ],
       "needsReview": true
     },
     {
@@ -186,23 +639,72 @@
       "title": "Prophets of God",
       "difficulty": "easy",
       "items": [
-        { "name": "Moses", "aliases": [] },
-        { "name": "Samuel", "aliases": [] },
-        { "name": "Elijah", "aliases": [] },
-        { "name": "Elisha", "aliases": [] },
-        { "name": "Isaiah", "aliases": [] },
-        { "name": "Jeremiah", "aliases": [] },
-        { "name": "Ezekiel", "aliases": [] },
-        { "name": "Daniel", "aliases": [] },
-        { "name": "Hosea", "aliases": [] },
-        { "name": "Joel", "aliases": [] },
-        { "name": "Amos", "aliases": [] },
-        { "name": "Jonah", "aliases": [] },
-        { "name": "Micah", "aliases": [] },
-        { "name": "Habakkuk", "aliases": [] },
-        { "name": "John the Baptist", "aliases": [] }
+        {
+          "name": "Moses",
+          "aliases": []
+        },
+        {
+          "name": "Samuel",
+          "aliases": []
+        },
+        {
+          "name": "Elijah",
+          "aliases": []
+        },
+        {
+          "name": "Elisha",
+          "aliases": []
+        },
+        {
+          "name": "Isaiah",
+          "aliases": []
+        },
+        {
+          "name": "Jeremiah",
+          "aliases": []
+        },
+        {
+          "name": "Ezekiel",
+          "aliases": []
+        },
+        {
+          "name": "Daniel",
+          "aliases": []
+        },
+        {
+          "name": "Hosea",
+          "aliases": []
+        },
+        {
+          "name": "Joel",
+          "aliases": []
+        },
+        {
+          "name": "Amos",
+          "aliases": []
+        },
+        {
+          "name": "Jonah",
+          "aliases": []
+        },
+        {
+          "name": "Micah",
+          "aliases": []
+        },
+        {
+          "name": "Habakkuk",
+          "aliases": []
+        },
+        {
+          "name": "John the Baptist",
+          "aliases": []
+        }
       ],
-      "references": ["Deuteronomy 18:18", "Hebrews 1:1", "Matthew 11:11"],
+      "references": [
+        "Deuteronomy 18:18",
+        "Hebrews 1:1",
+        "Matthew 11:11"
+      ],
       "needsReview": true
     },
     {
@@ -210,17 +712,63 @@
       "title": "Mountains in the Bible",
       "difficulty": "medium",
       "items": [
-        { "name": "Mount Sinai", "aliases": ["Horeb"] },
-        { "name": "Mount Ararat", "aliases": ["Ararat"] },
-        { "name": "Mount Moriah", "aliases": ["Moriah"] },
-        { "name": "Mount Carmel", "aliases": ["Carmel"] },
-        { "name": "Mount of Olives", "aliases": ["Olivet"] },
-        { "name": "Mount Zion", "aliases": ["Zion"] },
-        { "name": "Mount Nebo", "aliases": ["Pisgah"] },
-        { "name": "Mount Hermon", "aliases": [] },
-        { "name": "Mount Gerizim", "aliases": [] }
+        {
+          "name": "Mount Sinai",
+          "aliases": [
+            "Horeb"
+          ]
+        },
+        {
+          "name": "Mount Ararat",
+          "aliases": [
+            "Ararat"
+          ]
+        },
+        {
+          "name": "Mount Moriah",
+          "aliases": [
+            "Moriah"
+          ]
+        },
+        {
+          "name": "Mount Carmel",
+          "aliases": [
+            "Carmel"
+          ]
+        },
+        {
+          "name": "Mount of Olives",
+          "aliases": [
+            "Olivet"
+          ]
+        },
+        {
+          "name": "Mount Zion",
+          "aliases": [
+            "Zion"
+          ]
+        },
+        {
+          "name": "Mount Nebo",
+          "aliases": [
+            "Pisgah"
+          ]
+        },
+        {
+          "name": "Mount Hermon",
+          "aliases": []
+        },
+        {
+          "name": "Mount Gerizim",
+          "aliases": []
+        }
       ],
-      "references": ["Genesis 8:4", "Exodus 19:20", "1 Kings 18:19", "Acts 1:12"],
+      "references": [
+        "Genesis 8:4",
+        "Exodus 19:20",
+        "1 Kings 18:19",
+        "Acts 1:12"
+      ],
       "needsReview": true
     },
     {
@@ -228,16 +776,60 @@
       "title": "Bodies of Water in Scripture",
       "difficulty": "medium",
       "items": [
-        { "name": "Jordan River", "aliases": ["River Jordan"] },
-        { "name": "Red Sea", "aliases": [] },
-        { "name": "Sea of Galilee", "aliases": ["Tiberias", "Gennesaret"] },
-        { "name": "Dead Sea", "aliases": ["Salt Sea"] },
-        { "name": "Nile River", "aliases": ["The River of Egypt"] },
-        { "name": "Euphrates River", "aliases": ["Euphrates"] },
-        { "name": "Tigris River", "aliases": ["Hiddekel"] },
-        { "name": "Mediterranean Sea", "aliases": ["Great Sea"] }
+        {
+          "name": "Jordan River",
+          "aliases": [
+            "River Jordan"
+          ]
+        },
+        {
+          "name": "Red Sea",
+          "aliases": []
+        },
+        {
+          "name": "Sea of Galilee",
+          "aliases": [
+            "Tiberias",
+            "Gennesaret"
+          ]
+        },
+        {
+          "name": "Dead Sea",
+          "aliases": [
+            "Salt Sea"
+          ]
+        },
+        {
+          "name": "Nile River",
+          "aliases": [
+            "The River of Egypt"
+          ]
+        },
+        {
+          "name": "Euphrates River",
+          "aliases": [
+            "Euphrates"
+          ]
+        },
+        {
+          "name": "Tigris River",
+          "aliases": [
+            "Hiddekel"
+          ]
+        },
+        {
+          "name": "Mediterranean Sea",
+          "aliases": [
+            "Great Sea"
+          ]
+        }
       ],
-      "references": ["Joshua 3:17", "Exodus 14:21", "Matthew 4:18", "Genesis 2:14"],
+      "references": [
+        "Joshua 3:17",
+        "Exodus 14:21",
+        "Matthew 4:18",
+        "Genesis 2:14"
+      ],
       "needsReview": true
     },
     {
@@ -245,14 +837,49 @@
       "title": "Armor of God",
       "difficulty": "easy",
       "items": [
-        { "name": "Belt of Truth", "aliases": ["Girdle of Truth", "Truth"] },
-        { "name": "Breastplate of Righteousness", "aliases": ["Righteousness"] },
-        { "name": "Shoes of the Gospel of Peace", "aliases": ["Gospel of Peace", "Gospel Shoes"] },
-        { "name": "Shield of Faith", "aliases": ["Faith"] },
-        { "name": "Helmet of Salvation", "aliases": ["Salvation"] },
-        { "name": "Sword of the Spirit", "aliases": ["Word of God", "Spirit"] }
+        {
+          "name": "Belt of Truth",
+          "aliases": [
+            "Girdle of Truth",
+            "Truth"
+          ]
+        },
+        {
+          "name": "Breastplate of Righteousness",
+          "aliases": [
+            "Righteousness"
+          ]
+        },
+        {
+          "name": "Shoes of the Gospel of Peace",
+          "aliases": [
+            "Gospel of Peace",
+            "Gospel Shoes"
+          ]
+        },
+        {
+          "name": "Shield of Faith",
+          "aliases": [
+            "Faith"
+          ]
+        },
+        {
+          "name": "Helmet of Salvation",
+          "aliases": [
+            "Salvation"
+          ]
+        },
+        {
+          "name": "Sword of the Spirit",
+          "aliases": [
+            "Word of God",
+            "Spirit"
+          ]
+        }
       ],
-      "references": ["Ephesians 6:13-17"],
+      "references": [
+        "Ephesians 6:13-17"
+      ],
       "needsReview": true
     },
     {
@@ -260,17 +887,68 @@
       "title": "Miracles Performed by Jesus",
       "difficulty": "easy",
       "items": [
-        { "name": "Water into Wine", "aliases": ["Cana wedding"] },
-        { "name": "Feeding the 5000", "aliases": ["Multiplication of loaves", "5000"] },
-        { "name": "Walking on Water", "aliases": ["Sea walk"] },
-        { "name": "Calming the Storm", "aliases": ["Stilling the tempest"] },
-        { "name": "Raising Lazarus", "aliases": ["Lazarus from the dead"] },
-        { "name": "Healing the Blind Bartimaeus", "aliases": ["Blind man"] },
-        { "name": "Healing the Ten Lepers", "aliases": ["Cleansing lepers"] },
-        { "name": "Raising Jairus's Daughter", "aliases": ["Jairus"] },
-        { "name": "Healing the Paralytic Lowered through Roof", "aliases": ["Paralytic"] }
+        {
+          "name": "Water into Wine",
+          "aliases": [
+            "Cana wedding"
+          ]
+        },
+        {
+          "name": "Feeding the 5000",
+          "aliases": [
+            "Multiplication of loaves",
+            "5000"
+          ]
+        },
+        {
+          "name": "Walking on Water",
+          "aliases": [
+            "Sea walk"
+          ]
+        },
+        {
+          "name": "Calming the Storm",
+          "aliases": [
+            "Stilling the tempest"
+          ]
+        },
+        {
+          "name": "Raising Lazarus",
+          "aliases": [
+            "Lazarus from the dead"
+          ]
+        },
+        {
+          "name": "Healing the Blind Bartimaeus",
+          "aliases": [
+            "Blind man"
+          ]
+        },
+        {
+          "name": "Healing the Ten Lepers",
+          "aliases": [
+            "Cleansing lepers"
+          ]
+        },
+        {
+          "name": "Raising Jairus's Daughter",
+          "aliases": [
+            "Jairus"
+          ]
+        },
+        {
+          "name": "Healing the Paralytic Lowered through Roof",
+          "aliases": [
+            "Paralytic"
+          ]
+        }
       ],
-      "references": ["John 2:1-11", "Matthew 14:13-33", "John 11:38-44", "Mark 2:1-12"],
+      "references": [
+        "John 2:1-11",
+        "Matthew 14:13-33",
+        "John 11:38-44",
+        "Mark 2:1-12"
+      ],
       "needsReview": true
     },
     {
@@ -278,18 +956,73 @@
       "title": "Parables Told by Jesus",
       "difficulty": "easy",
       "items": [
-        { "name": "The Good Samaritan", "aliases": ["Good Samaritan"] },
-        { "name": "The Prodigal Son", "aliases": ["Lost Son"] },
-        { "name": "The Sower", "aliases": ["Parable of the Soils"] },
-        { "name": "The Mustard Seed", "aliases": ["Mustard Seed"] },
-        { "name": "The Lost Sheep", "aliases": ["Lost Sheep"] },
-        { "name": "The Pearl of Great Price", "aliases": ["Hidden Treasure"] },
-        { "name": "The Ten Virgins", "aliases": ["Ten Bridesmaids"] },
-        { "name": "The Talents", "aliases": ["Minas"] },
-        { "name": "The Wheat and Tares", "aliases": ["Weeds"] },
-        { "name": "The Pharisee and the Tax Collector", "aliases": ["Publican"] }
+        {
+          "name": "The Good Samaritan",
+          "aliases": [
+            "Good Samaritan"
+          ]
+        },
+        {
+          "name": "The Prodigal Son",
+          "aliases": [
+            "Lost Son"
+          ]
+        },
+        {
+          "name": "The Sower",
+          "aliases": [
+            "Parable of the Soils"
+          ]
+        },
+        {
+          "name": "The Mustard Seed",
+          "aliases": [
+            "Mustard Seed"
+          ]
+        },
+        {
+          "name": "The Lost Sheep",
+          "aliases": [
+            "Lost Sheep"
+          ]
+        },
+        {
+          "name": "The Pearl of Great Price",
+          "aliases": [
+            "Hidden Treasure"
+          ]
+        },
+        {
+          "name": "The Ten Virgins",
+          "aliases": [
+            "Ten Bridesmaids"
+          ]
+        },
+        {
+          "name": "The Talents",
+          "aliases": [
+            "Minas"
+          ]
+        },
+        {
+          "name": "The Wheat and Tares",
+          "aliases": [
+            "Weeds"
+          ]
+        },
+        {
+          "name": "The Pharisee and the Tax Collector",
+          "aliases": [
+            "Publican"
+          ]
+        }
       ],
-      "references": ["Luke 10:25-37", "Luke 15:11-32", "Matthew 13", "Matthew 25"],
+      "references": [
+        "Luke 10:25-37",
+        "Luke 15:11-32",
+        "Matthew 13",
+        "Matthew 25"
+      ],
       "needsReview": true
     },
     {
@@ -297,15 +1030,53 @@
       "title": "Musical Instruments in the Bible",
       "difficulty": "medium",
       "items": [
-        { "name": "Harp", "aliases": ["Lyre"] },
-        { "name": "Psaltery", "aliases": ["Lute"] },
-        { "name": "Shofar", "aliases": ["Ram's Horn", "Trumpet"] },
-        { "name": "Timbrel", "aliases": ["Tambourine"] },
-        { "name": "Cymbals", "aliases": [] },
-        { "name": "Flute", "aliases": ["Pipe"] },
-        { "name": "Cornet", "aliases": ["Horn"] }
+        {
+          "name": "Harp",
+          "aliases": [
+            "Lyre"
+          ]
+        },
+        {
+          "name": "Psaltery",
+          "aliases": [
+            "Lute"
+          ]
+        },
+        {
+          "name": "Shofar",
+          "aliases": [
+            "Ram's Horn",
+            "Trumpet"
+          ]
+        },
+        {
+          "name": "Timbrel",
+          "aliases": [
+            "Tambourine"
+          ]
+        },
+        {
+          "name": "Cymbals",
+          "aliases": []
+        },
+        {
+          "name": "Flute",
+          "aliases": [
+            "Pipe"
+          ]
+        },
+        {
+          "name": "Cornet",
+          "aliases": [
+            "Horn"
+          ]
+        }
       ],
-      "references": ["Psalm 150:3-5", "1 Samuel 16:23", "Daniel 3:5"],
+      "references": [
+        "Psalm 150:3-5",
+        "1 Samuel 16:23",
+        "Daniel 3:5"
+      ],
       "needsReview": true
     },
     {
@@ -313,19 +1084,69 @@
       "title": "Food and Drink in Scripture",
       "difficulty": "easy",
       "items": [
-        { "name": "Manna", "aliases": [] },
-        { "name": "Bread", "aliases": ["Unleavened bread"] },
-        { "name": "Honey", "aliases": ["Honeycomb"] },
-        { "name": "Figs", "aliases": ["Fig cake"] },
-        { "name": "Olives", "aliases": ["Olive oil"] },
-        { "name": "Grapes", "aliases": ["Raisins"] },
-        { "name": "Wine", "aliases": ["New wine"] },
-        { "name": "Fish", "aliases": [] },
-        { "name": "Pomegranates", "aliases": [] },
-        { "name": "Milk", "aliases": [] },
-        { "name": "Quail", "aliases": [] }
+        {
+          "name": "Manna",
+          "aliases": []
+        },
+        {
+          "name": "Bread",
+          "aliases": [
+            "Unleavened bread"
+          ]
+        },
+        {
+          "name": "Honey",
+          "aliases": [
+            "Honeycomb"
+          ]
+        },
+        {
+          "name": "Figs",
+          "aliases": [
+            "Fig cake"
+          ]
+        },
+        {
+          "name": "Olives",
+          "aliases": [
+            "Olive oil"
+          ]
+        },
+        {
+          "name": "Grapes",
+          "aliases": [
+            "Raisins"
+          ]
+        },
+        {
+          "name": "Wine",
+          "aliases": [
+            "New wine"
+          ]
+        },
+        {
+          "name": "Fish",
+          "aliases": []
+        },
+        {
+          "name": "Pomegranates",
+          "aliases": []
+        },
+        {
+          "name": "Milk",
+          "aliases": []
+        },
+        {
+          "name": "Quail",
+          "aliases": []
+        }
       ],
-      "references": ["Exodus 16:31", "Deuteronomy 8:8", "John 6:9", "Numbers 11:31"],
+      "references": [
+        "Exodus 16:31",
+        "Deuteronomy 8:8",
+        "John 6:9",
+        "Numbers 11:31"
+      ],
       "needsReview": true
     },
     {
@@ -333,20 +1154,62 @@
       "title": "Sons of Jacob (Tribes of Israel)",
       "difficulty": "hard",
       "items": [
-        { "name": "Reuben", "aliases": [] },
-        { "name": "Simeon", "aliases": [] },
-        { "name": "Levi", "aliases": [] },
-        { "name": "Judah", "aliases": [] },
-        { "name": "Dan", "aliases": [] },
-        { "name": "Naphtali", "aliases": [] },
-        { "name": "Gad", "aliases": [] },
-        { "name": "Asher", "aliases": [] },
-        { "name": "Issachar", "aliases": [] },
-        { "name": "Zebulun", "aliases": [] },
-        { "name": "Joseph", "aliases": ["Ephraim", "Manasseh"] },
-        { "name": "Benjamin", "aliases": [] }
+        {
+          "name": "Reuben",
+          "aliases": []
+        },
+        {
+          "name": "Simeon",
+          "aliases": []
+        },
+        {
+          "name": "Levi",
+          "aliases": []
+        },
+        {
+          "name": "Judah",
+          "aliases": []
+        },
+        {
+          "name": "Dan",
+          "aliases": []
+        },
+        {
+          "name": "Naphtali",
+          "aliases": []
+        },
+        {
+          "name": "Gad",
+          "aliases": []
+        },
+        {
+          "name": "Asher",
+          "aliases": []
+        },
+        {
+          "name": "Issachar",
+          "aliases": []
+        },
+        {
+          "name": "Zebulun",
+          "aliases": []
+        },
+        {
+          "name": "Joseph",
+          "aliases": [
+            "Ephraim",
+            "Manasseh"
+          ]
+        },
+        {
+          "name": "Benjamin",
+          "aliases": []
+        }
       ],
-      "references": ["Genesis 35:23-26", "Genesis 49:1-28"],
+      "references": [
+        "Genesis 35:23-26",
+        "Genesis 49:1-28"
+      ],
       "needsReview": true
     },
     {
@@ -354,17 +1217,50 @@
       "title": "Judges of Israel",
       "difficulty": "hard",
       "items": [
-        { "name": "Othniel", "aliases": [] },
-        { "name": "Ehud", "aliases": [] },
-        { "name": "Deborah", "aliases": [] },
-        { "name": "Gideon", "aliases": ["Jerubbaal"] },
-        { "name": "Jephthah", "aliases": [] },
-        { "name": "Samson", "aliases": [] },
-        { "name": "Shamgar", "aliases": [] },
-        { "name": "Eli", "aliases": [] },
-        { "name": "Samuel", "aliases": [] }
+        {
+          "name": "Othniel",
+          "aliases": []
+        },
+        {
+          "name": "Ehud",
+          "aliases": []
+        },
+        {
+          "name": "Deborah",
+          "aliases": []
+        },
+        {
+          "name": "Gideon",
+          "aliases": [
+            "Jerubbaal"
+          ]
+        },
+        {
+          "name": "Jephthah",
+          "aliases": []
+        },
+        {
+          "name": "Samson",
+          "aliases": []
+        },
+        {
+          "name": "Shamgar",
+          "aliases": []
+        },
+        {
+          "name": "Eli",
+          "aliases": []
+        },
+        {
+          "name": "Samuel",
+          "aliases": []
+        }
       ],
-      "references": ["Judges 2:16", "Judges 3-16", "1 Samuel 7:15"],
+      "references": [
+        "Judges 2:16",
+        "Judges 3-16",
+        "1 Samuel 7:15"
+      ],
       "needsReview": true
     },
     {
@@ -372,19 +1268,68 @@
       "title": "Occupations and Trades in the Bible",
       "difficulty": "easy",
       "items": [
-        { "name": "Shepherd", "aliases": [] },
-        { "name": "Carpenter", "aliases": ["Woodworker"] },
-        { "name": "Fisherman", "aliases": ["Fisher"] },
-        { "name": "Tentmaker", "aliases": [] },
-        { "name": "Tax Collector", "aliases": ["Publican"] },
-        { "name": "Physician", "aliases": ["Doctor"] },
-        { "name": "Priest", "aliases": [] },
-        { "name": "Scribe", "aliases": [] },
-        { "name": "Potter", "aliases": [] },
-        { "name": "Blacksmith", "aliases": ["Smith"] },
-        { "name": "Tanner", "aliases": [] }
+        {
+          "name": "Shepherd",
+          "aliases": []
+        },
+        {
+          "name": "Carpenter",
+          "aliases": [
+            "Woodworker"
+          ]
+        },
+        {
+          "name": "Fisherman",
+          "aliases": [
+            "Fisher"
+          ]
+        },
+        {
+          "name": "Tentmaker",
+          "aliases": []
+        },
+        {
+          "name": "Tax Collector",
+          "aliases": [
+            "Publican"
+          ]
+        },
+        {
+          "name": "Physician",
+          "aliases": [
+            "Doctor"
+          ]
+        },
+        {
+          "name": "Priest",
+          "aliases": []
+        },
+        {
+          "name": "Scribe",
+          "aliases": []
+        },
+        {
+          "name": "Potter",
+          "aliases": []
+        },
+        {
+          "name": "Blacksmith",
+          "aliases": [
+            "Smith"
+          ]
+        },
+        {
+          "name": "Tanner",
+          "aliases": []
+        }
       ],
-      "references": ["Mark 6:3", "Matthew 4:18", "Acts 18:3", "Luke 5:27", "Jeremiah 18:2"],
+      "references": [
+        "Mark 6:3",
+        "Matthew 4:18",
+        "Acts 18:3",
+        "Luke 5:27",
+        "Jeremiah 18:2"
+      ],
       "needsReview": true
     },
     {
@@ -392,17 +1337,61 @@
       "title": "Gifts of the Holy Spirit",
       "difficulty": "hard",
       "items": [
-        { "name": "Word of Wisdom", "aliases": ["Wisdom"] },
-        { "name": "Word of Knowledge", "aliases": ["Knowledge"] },
-        { "name": "Faith", "aliases": [] },
-        { "name": "Gifts of Healing", "aliases": ["Healing"] },
-        { "name": "Working of Miracles", "aliases": ["Miracles"] },
-        { "name": "Prophecy", "aliases": [] },
-        { "name": "Discerning of Spirits", "aliases": ["Discernment"] },
-        { "name": "Divers Kinds of Tongues", "aliases": ["Tongues"] },
-        { "name": "Interpretation of Tongues", "aliases": ["Interpretation"] }
+        {
+          "name": "Word of Wisdom",
+          "aliases": [
+            "Wisdom"
+          ]
+        },
+        {
+          "name": "Word of Knowledge",
+          "aliases": [
+            "Knowledge"
+          ]
+        },
+        {
+          "name": "Faith",
+          "aliases": []
+        },
+        {
+          "name": "Gifts of Healing",
+          "aliases": [
+            "Healing"
+          ]
+        },
+        {
+          "name": "Working of Miracles",
+          "aliases": [
+            "Miracles"
+          ]
+        },
+        {
+          "name": "Prophecy",
+          "aliases": []
+        },
+        {
+          "name": "Discerning of Spirits",
+          "aliases": [
+            "Discernment"
+          ]
+        },
+        {
+          "name": "Divers Kinds of Tongues",
+          "aliases": [
+            "Tongues"
+          ]
+        },
+        {
+          "name": "Interpretation of Tongues",
+          "aliases": [
+            "Interpretation"
+          ]
+        }
       ],
-      "references": ["1 Corinthians 12:8-10", "Romans 12:6-8"],
+      "references": [
+        "1 Corinthians 12:8-10",
+        "Romans 12:6-8"
+      ],
       "needsReview": true
     },
     {
@@ -410,19 +1399,1099 @@
       "title": "Trees and Plants of the Bible",
       "difficulty": "hard",
       "items": [
-        { "name": "Olive Tree", "aliases": ["Olive"] },
-        { "name": "Fig Tree", "aliases": ["Fig"] },
-        { "name": "Vine", "aliases": ["Grapevine"] },
-        { "name": "Cedar of Lebanon", "aliases": ["Cedar"] },
-        { "name": "Sycamore Tree", "aliases": ["Sycomore"] },
-        { "name": "Oak Tree", "aliases": ["Oak"] },
-        { "name": "Palm Tree", "aliases": ["Date Palm"] },
-        { "name": "Myrtle", "aliases": [] },
-        { "name": "Hyssop", "aliases": [] },
-        { "name": "Mustard", "aliases": [] }
+        {
+          "name": "Olive Tree",
+          "aliases": [
+            "Olive"
+          ]
+        },
+        {
+          "name": "Fig Tree",
+          "aliases": [
+            "Fig"
+          ]
+        },
+        {
+          "name": "Vine",
+          "aliases": [
+            "Grapevine"
+          ]
+        },
+        {
+          "name": "Cedar of Lebanon",
+          "aliases": [
+            "Cedar"
+          ]
+        },
+        {
+          "name": "Sycamore Tree",
+          "aliases": [
+            "Sycomore"
+          ]
+        },
+        {
+          "name": "Oak Tree",
+          "aliases": [
+            "Oak"
+          ]
+        },
+        {
+          "name": "Palm Tree",
+          "aliases": [
+            "Date Palm"
+          ]
+        },
+        {
+          "name": "Myrtle",
+          "aliases": []
+        },
+        {
+          "name": "Hyssop",
+          "aliases": []
+        },
+        {
+          "name": "Mustard",
+          "aliases": []
+        }
       ],
-      "references": ["Psalm 92:12", "1 Kings 4:33", "Luke 19:4", "John 15:1"],
+      "references": [
+        "Psalm 92:12",
+        "1 Kings 4:33",
+        "Luke 19:4",
+        "John 15:1"
+      ],
       "needsReview": true
+    },
+    {
+      "id": "cat_22",
+      "title": "Fruit of the Spirit",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Love",
+          "aliases": []
+        },
+        {
+          "name": "Joy",
+          "aliases": []
+        },
+        {
+          "name": "Peace",
+          "aliases": []
+        },
+        {
+          "name": "Patience",
+          "aliases": []
+        },
+        {
+          "name": "Kindness",
+          "aliases": []
+        },
+        {
+          "name": "Goodness",
+          "aliases": []
+        },
+        {
+          "name": "Faithfulness",
+          "aliases": []
+        },
+        {
+          "name": "Gentleness",
+          "aliases": []
+        },
+        {
+          "name": "Self-control",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Galatians 5:22-23"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_23",
+      "title": "Armor of God Pieces",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Belt of Truth",
+          "aliases": []
+        },
+        {
+          "name": "Breastplate of Righteousness",
+          "aliases": []
+        },
+        {
+          "name": "Shoes of Peace",
+          "aliases": []
+        },
+        {
+          "name": "Shield of Faith",
+          "aliases": []
+        },
+        {
+          "name": "Helmet of Salvation",
+          "aliases": []
+        },
+        {
+          "name": "Sword of the Spirit",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Ephesians 6:14-17"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_24",
+      "title": "The Ten Commandments Topics",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "No other gods",
+          "aliases": []
+        },
+        {
+          "name": "No idols",
+          "aliases": []
+        },
+        {
+          "name": "Honor God's name",
+          "aliases": []
+        },
+        {
+          "name": "Keep the Sabbath",
+          "aliases": []
+        },
+        {
+          "name": "Honor parents",
+          "aliases": []
+        },
+        {
+          "name": "Do not murder",
+          "aliases": []
+        },
+        {
+          "name": "Do not commit adultery",
+          "aliases": []
+        },
+        {
+          "name": "Do not steal",
+          "aliases": []
+        },
+        {
+          "name": "No false witness",
+          "aliases": []
+        },
+        {
+          "name": "Do not covet",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Exodus 20:3-17"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_25",
+      "title": "Plagues of Egypt",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Water to blood",
+          "aliases": []
+        },
+        {
+          "name": "Frogs",
+          "aliases": []
+        },
+        {
+          "name": "Gnats",
+          "aliases": []
+        },
+        {
+          "name": "Flies",
+          "aliases": []
+        },
+        {
+          "name": "Livestock disease",
+          "aliases": []
+        },
+        {
+          "name": "Boils",
+          "aliases": []
+        },
+        {
+          "name": "Hail",
+          "aliases": []
+        },
+        {
+          "name": "Locusts",
+          "aliases": []
+        },
+        {
+          "name": "Darkness",
+          "aliases": []
+        },
+        {
+          "name": "Death of firstborn",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Exodus 7\u201312"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_26",
+      "title": "Sons of Jacob",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Reuben",
+          "aliases": []
+        },
+        {
+          "name": "Simeon",
+          "aliases": []
+        },
+        {
+          "name": "Levi",
+          "aliases": []
+        },
+        {
+          "name": "Judah",
+          "aliases": []
+        },
+        {
+          "name": "Dan",
+          "aliases": []
+        },
+        {
+          "name": "Naphtali",
+          "aliases": []
+        },
+        {
+          "name": "Gad",
+          "aliases": []
+        },
+        {
+          "name": "Asher",
+          "aliases": []
+        },
+        {
+          "name": "Issachar",
+          "aliases": []
+        },
+        {
+          "name": "Zebulun",
+          "aliases": []
+        },
+        {
+          "name": "Joseph",
+          "aliases": []
+        },
+        {
+          "name": "Benjamin",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Genesis 35:23-26"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_27",
+      "title": "Minor Prophets",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Hosea",
+          "aliases": []
+        },
+        {
+          "name": "Joel",
+          "aliases": []
+        },
+        {
+          "name": "Amos",
+          "aliases": []
+        },
+        {
+          "name": "Obadiah",
+          "aliases": []
+        },
+        {
+          "name": "Jonah",
+          "aliases": []
+        },
+        {
+          "name": "Micah",
+          "aliases": []
+        },
+        {
+          "name": "Nahum",
+          "aliases": []
+        },
+        {
+          "name": "Habakkuk",
+          "aliases": []
+        },
+        {
+          "name": "Zephaniah",
+          "aliases": []
+        },
+        {
+          "name": "Haggai",
+          "aliases": []
+        },
+        {
+          "name": "Zechariah",
+          "aliases": []
+        },
+        {
+          "name": "Malachi",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Hosea \u2013 Malachi"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_28",
+      "title": "Gospels & Acts Authors",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Matthew",
+          "aliases": []
+        },
+        {
+          "name": "Mark",
+          "aliases": []
+        },
+        {
+          "name": "Luke",
+          "aliases": []
+        },
+        {
+          "name": "John",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Matthew \u2013 Acts"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_29",
+      "title": "Kings of Israel or Judah",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Saul",
+          "aliases": []
+        },
+        {
+          "name": "David",
+          "aliases": []
+        },
+        {
+          "name": "Solomon",
+          "aliases": []
+        },
+        {
+          "name": "Rehoboam",
+          "aliases": []
+        },
+        {
+          "name": "Jeroboam",
+          "aliases": []
+        },
+        {
+          "name": "Ahab",
+          "aliases": []
+        },
+        {
+          "name": "Jehoshaphat",
+          "aliases": []
+        },
+        {
+          "name": "Hezekiah",
+          "aliases": []
+        },
+        {
+          "name": "Josiah",
+          "aliases": []
+        },
+        {
+          "name": "Manasseh",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "1\u20132 Kings"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_30",
+      "title": "I AM Statements of Jesus",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Bread of Life",
+          "aliases": []
+        },
+        {
+          "name": "Light of the World",
+          "aliases": []
+        },
+        {
+          "name": "The Door",
+          "aliases": []
+        },
+        {
+          "name": "Good Shepherd",
+          "aliases": []
+        },
+        {
+          "name": "Resurrection and the Life",
+          "aliases": []
+        },
+        {
+          "name": "Way Truth and Life",
+          "aliases": []
+        },
+        {
+          "name": "True Vine",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "John 6\u201315"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_31",
+      "title": "Seven Churches of Revelation",
+      "difficulty": "hard",
+      "items": [
+        {
+          "name": "Ephesus",
+          "aliases": []
+        },
+        {
+          "name": "Smyrna",
+          "aliases": []
+        },
+        {
+          "name": "Pergamum",
+          "aliases": []
+        },
+        {
+          "name": "Thyatira",
+          "aliases": []
+        },
+        {
+          "name": "Sardis",
+          "aliases": []
+        },
+        {
+          "name": "Philadelphia",
+          "aliases": []
+        },
+        {
+          "name": "Laodicea",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Revelation 2\u20133"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_32",
+      "title": "Rivers Mentioned in the Bible",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Jordan",
+          "aliases": []
+        },
+        {
+          "name": "Nile",
+          "aliases": []
+        },
+        {
+          "name": "Euphrates",
+          "aliases": []
+        },
+        {
+          "name": "Tigris",
+          "aliases": []
+        },
+        {
+          "name": "Pishon",
+          "aliases": []
+        },
+        {
+          "name": "Gihon",
+          "aliases": []
+        },
+        {
+          "name": "Kishon",
+          "aliases": []
+        },
+        {
+          "name": "Chebar",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Genesis 2 & 2 Kings 5"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_33",
+      "title": "Mountains in Scripture",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Sinai",
+          "aliases": []
+        },
+        {
+          "name": "Ararat",
+          "aliases": []
+        },
+        {
+          "name": "Carmel",
+          "aliases": []
+        },
+        {
+          "name": "Zion",
+          "aliases": []
+        },
+        {
+          "name": "Olives",
+          "aliases": []
+        },
+        {
+          "name": "Hermon",
+          "aliases": []
+        },
+        {
+          "name": "Nebo",
+          "aliases": []
+        },
+        {
+          "name": "Moriah",
+          "aliases": []
+        },
+        {
+          "name": "Tabor",
+          "aliases": []
+        },
+        {
+          "name": "Horeb",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Exodus \u2013 Matthew"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_34",
+      "title": "Paul's Epistles",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Romans",
+          "aliases": []
+        },
+        {
+          "name": "1 Corinthians",
+          "aliases": []
+        },
+        {
+          "name": "2 Corinthians",
+          "aliases": []
+        },
+        {
+          "name": "Galatians",
+          "aliases": []
+        },
+        {
+          "name": "Ephesians",
+          "aliases": []
+        },
+        {
+          "name": "Philippians",
+          "aliases": []
+        },
+        {
+          "name": "Colossians",
+          "aliases": []
+        },
+        {
+          "name": "1 Thessalonians",
+          "aliases": []
+        },
+        {
+          "name": "2 Thessalonians",
+          "aliases": []
+        },
+        {
+          "name": "1 Timothy",
+          "aliases": []
+        },
+        {
+          "name": "2 Timothy",
+          "aliases": []
+        },
+        {
+          "name": "Titus",
+          "aliases": []
+        },
+        {
+          "name": "Philemon",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Romans \u2013 Philemon"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_35",
+      "title": "General Epistles",
+      "difficulty": "medium",
+      "items": [
+        {
+          "name": "Hebrews",
+          "aliases": []
+        },
+        {
+          "name": "James",
+          "aliases": []
+        },
+        {
+          "name": "1 Peter",
+          "aliases": []
+        },
+        {
+          "name": "2 Peter",
+          "aliases": []
+        },
+        {
+          "name": "1 John",
+          "aliases": []
+        },
+        {
+          "name": "2 John",
+          "aliases": []
+        },
+        {
+          "name": "3 John",
+          "aliases": []
+        },
+        {
+          "name": "Jude",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Hebrews \u2013 Jude"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_36",
+      "title": "Animals in the Bible",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Lion",
+          "aliases": []
+        },
+        {
+          "name": "Lamb",
+          "aliases": []
+        },
+        {
+          "name": "Dove",
+          "aliases": []
+        },
+        {
+          "name": "Serpent",
+          "aliases": []
+        },
+        {
+          "name": "Donkey",
+          "aliases": []
+        },
+        {
+          "name": "Camel",
+          "aliases": []
+        },
+        {
+          "name": "Eagle",
+          "aliases": []
+        },
+        {
+          "name": "Bear",
+          "aliases": []
+        },
+        {
+          "name": "Fox",
+          "aliases": []
+        },
+        {
+          "name": "Raven",
+          "aliases": []
+        },
+        {
+          "name": "Whale",
+          "aliases": []
+        },
+        {
+          "name": "Locust",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Genesis \u2013 Revelation"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_37",
+      "title": "Biblical Musical Instruments",
+      "difficulty": "hard",
+      "items": [
+        {
+          "name": "Harp",
+          "aliases": []
+        },
+        {
+          "name": "Lyre",
+          "aliases": []
+        },
+        {
+          "name": "Timbrel",
+          "aliases": []
+        },
+        {
+          "name": "Trumpet",
+          "aliases": []
+        },
+        {
+          "name": "Shofar",
+          "aliases": []
+        },
+        {
+          "name": "Flute",
+          "aliases": []
+        },
+        {
+          "name": "Cymbals",
+          "aliases": []
+        },
+        {
+          "name": "Pipe",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Psalm 150"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_38",
+      "title": "Cities Paul Visited",
+      "difficulty": "hard",
+      "items": [
+        {
+          "name": "Damascus",
+          "aliases": []
+        },
+        {
+          "name": "Antioch",
+          "aliases": []
+        },
+        {
+          "name": "Iconium",
+          "aliases": []
+        },
+        {
+          "name": "Lystra",
+          "aliases": []
+        },
+        {
+          "name": "Derbe",
+          "aliases": []
+        },
+        {
+          "name": "Philippi",
+          "aliases": []
+        },
+        {
+          "name": "Thessalonica",
+          "aliases": []
+        },
+        {
+          "name": "Berea",
+          "aliases": []
+        },
+        {
+          "name": "Athens",
+          "aliases": []
+        },
+        {
+          "name": "Corinth",
+          "aliases": []
+        },
+        {
+          "name": "Ephesus",
+          "aliases": []
+        },
+        {
+          "name": "Rome",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Acts 9\u201328"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_39",
+      "title": "Parables of Jesus",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Good Samaritan",
+          "aliases": []
+        },
+        {
+          "name": "Prodigal Son",
+          "aliases": []
+        },
+        {
+          "name": "The Sower",
+          "aliases": []
+        },
+        {
+          "name": "Mustard Seed",
+          "aliases": []
+        },
+        {
+          "name": "Lost Sheep",
+          "aliases": []
+        },
+        {
+          "name": "Lost Coin",
+          "aliases": []
+        },
+        {
+          "name": "Talents",
+          "aliases": []
+        },
+        {
+          "name": "Ten Virgins",
+          "aliases": []
+        },
+        {
+          "name": "Pearl of Great Price",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Matthew 13 & Luke 15"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_40",
+      "title": "Biblical Foods & Drinks",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Bread",
+          "aliases": []
+        },
+        {
+          "name": "Fish",
+          "aliases": []
+        },
+        {
+          "name": "Wine",
+          "aliases": []
+        },
+        {
+          "name": "Honey",
+          "aliases": []
+        },
+        {
+          "name": "Figs",
+          "aliases": []
+        },
+        {
+          "name": "Olives",
+          "aliases": []
+        },
+        {
+          "name": "Grapes",
+          "aliases": []
+        },
+        {
+          "name": "Manna",
+          "aliases": []
+        },
+        {
+          "name": "Pomegranate",
+          "aliases": []
+        },
+        {
+          "name": "Barley",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Deuteronomy 8:8"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_41",
+      "title": "Old Testament Judges",
+      "difficulty": "hard",
+      "items": [
+        {
+          "name": "Othniel",
+          "aliases": []
+        },
+        {
+          "name": "Ehud",
+          "aliases": []
+        },
+        {
+          "name": "Shamgar",
+          "aliases": []
+        },
+        {
+          "name": "Deborah",
+          "aliases": []
+        },
+        {
+          "name": "Gideon",
+          "aliases": []
+        },
+        {
+          "name": "Tola",
+          "aliases": []
+        },
+        {
+          "name": "Jair",
+          "aliases": []
+        },
+        {
+          "name": "Jephthah",
+          "aliases": []
+        },
+        {
+          "name": "Samson",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Judges 3\u201316"
+      ],
+      "needsReview": false
+    },
+    {
+      "id": "cat_42",
+      "title": "Women of the Bible",
+      "difficulty": "easy",
+      "items": [
+        {
+          "name": "Eve",
+          "aliases": []
+        },
+        {
+          "name": "Sarah",
+          "aliases": []
+        },
+        {
+          "name": "Rebekah",
+          "aliases": []
+        },
+        {
+          "name": "Rachel",
+          "aliases": []
+        },
+        {
+          "name": "Miriam",
+          "aliases": []
+        },
+        {
+          "name": "Rahab",
+          "aliases": []
+        },
+        {
+          "name": "Deborah",
+          "aliases": []
+        },
+        {
+          "name": "Ruth",
+          "aliases": []
+        },
+        {
+          "name": "Hannah",
+          "aliases": []
+        },
+        {
+          "name": "Esther",
+          "aliases": []
+        },
+        {
+          "name": "Mary",
+          "aliases": []
+        },
+        {
+          "name": "Elizabeth",
+          "aliases": []
+        },
+        {
+          "name": "Martha",
+          "aliases": []
+        },
+        {
+          "name": "Lydia",
+          "aliases": []
+        }
+      ],
+      "references": [
+        "Genesis \u2013 Acts"
+      ],
+      "needsReview": false
     }
   ]
 }

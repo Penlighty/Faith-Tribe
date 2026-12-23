@@ -12,19 +12,19 @@ import {
 } from '../src/engine/services/antiRepeatLedger';
 
 describe('Step 1: Content Schemas & Anti-Repeat Ledger', () => {
-  it('validates all 72 Who Said That items with Zod schema', () => {
+  it('validates all 144 Who Said That items with Zod schema', () => {
     const validated = validateWhoSaidData(rawWhoSaid as unknown[]);
-    expect(validated.length).toBe(72);
+    expect(validated.length).toBe(144);
 
-    // Verify 18 questions per tier
+    // Verify 36 questions per tier
     const t1 = validated.filter((q) => q.tier === 1);
     const t2 = validated.filter((q) => q.tier === 2);
     const t3 = validated.filter((q) => q.tier === 3);
     const t4 = validated.filter((q) => q.tier === 4);
-    expect(t1.length).toBe(18);
-    expect(t2.length).toBe(18);
-    expect(t3.length).toBe(18);
-    expect(t4.length).toBe(18);
+    expect(t1.length).toBe(36);
+    expect(t2.length).toBe(36);
+    expect(t3.length).toBe(36);
+    expect(t4.length).toBe(36);
 
     // Verify every question has 4 unique options including the answer
     for (const q of validated) {
@@ -36,19 +36,19 @@ describe('Step 1: Content Schemas & Anti-Repeat Ledger', () => {
     }
   });
 
-  it('validates all 100 Testament Sort items with Zod schema', () => {
+  it('validates all 200 Testament Sort items with Zod schema', () => {
     const validated = validateTestamentSortData(rawTestamentSort as unknown[]);
-    expect(validated.length).toBe(100);
+    expect(validated.length).toBe(200);
 
-    // Verify 25 entries per tier
+    // Verify 50 entries per tier
     const t1 = validated.filter((q) => q.tier === 1);
     const t2 = validated.filter((q) => q.tier === 2);
     const t3 = validated.filter((q) => q.tier === 3);
     const t4 = validated.filter((q) => q.tier === 4);
-    expect(t1.length).toBe(25);
-    expect(t2.length).toBe(25);
-    expect(t3.length).toBe(25);
-    expect(t4.length).toBe(25);
+    expect(t1.length).toBe(50);
+    expect(t2.length).toBe(50);
+    expect(t3.length).toBe(50);
+    expect(t4.length).toBe(50);
 
     // Verify answers and hints do not spoil OT/NT explicitly
     for (const item of validated) {

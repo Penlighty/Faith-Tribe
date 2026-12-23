@@ -7,6 +7,7 @@ import {
   allBibleOrNotItems,
 } from '../content/loader';
 import proverbsData from '../../games/fake-a-proverb/content.json';
+import { shuffle } from '../services/randomizer';
 
 export type JourneyGameStyle =
   | 'bible-or-not'
@@ -1945,14 +1946,14 @@ function buildTenChronicleQuestions(
       speechText: `"${ws.quote}"`,
       category: 'Who Said That?',
       questionType: 'who-said',
-      options: [...ws.options].sort(() => 0.5 - Math.random()),
+      options: shuffle(ws.options),
       answer: ws.answer,
       ref: ws.ref,
       why: `${ws.answer} spoke these words in ${ws.ref}. ${ws.note || ''}`,
     });
   }
 
-  // 2. Bible or Not? #1 & #2 (Draw from 640 unique items)
+  // 2. Bible or Not? #1 & #2 (Draw from full unique items pool)
   if (allBibleOrNotItems && allBibleOrNotItems.length > 0) {
     const b1 = allBibleOrNotItems[((dayNumber - 1) * 2) % allBibleOrNotItems.length];
     const b1InBible = b1.answer === 'IN_BIBLE';
@@ -1981,7 +1982,7 @@ function buildTenChronicleQuestions(
     });
   }
 
-  // 3. Four Signs Puzzle (Draw from 100 unique puzzles)
+  // 3. Four Signs Puzzle (Draw from full unique puzzles pool)
   if (allFourSignsPuzzles && allFourSignsPuzzles.length > 0) {
     const fsP = allFourSignsPuzzles[(dayNumber - 1) % allFourSignsPuzzles.length];
     addUnique({
@@ -1990,14 +1991,14 @@ function buildTenChronicleQuestions(
       category: 'Four Signs',
       questionType: 'four-signs',
       fourSignsClues: fsP.clues,
-      options: [fsP.answer, ...fsP.distractors].sort(() => 0.5 - Math.random()),
+      options: shuffle([fsP.answer, ...fsP.distractors]),
       answer: fsP.answer,
       ref: fsP.ref,
       why: fsP.why || `The four signs signify ${fsP.answer} (${fsP.ref}).`,
     });
   }
 
-  // 4. Scribe's Tiles Word (Draw from 120 unique words)
+  // 4. Scribe's Tiles Word (Draw from full unique words pool)
   if (allScribesTilesWords && allScribesTilesWords.length > 0) {
     const stW = allScribesTilesWords[(dayNumber - 1) % allScribesTilesWords.length];
     // Pick 3 plausible distractors
@@ -2011,14 +2012,14 @@ function buildTenChronicleQuestions(
       category: "Scribe's Tiles",
       questionType: 'scribes-tiles',
       wordLength: stW.length,
-      options: [stW.answer, ...decoys].sort(() => 0.5 - Math.random()),
+      options: shuffle([stW.answer, ...decoys]),
       answer: stW.answer,
       ref: stW.ref,
       why: `${stW.answer} (${stW.length} letters): ${stW.clue} (${stW.ref}).`,
     });
   }
 
-  // 5. Testament Sort Question (Draw from 100 unique items)
+  // 5. Testament Sort Question (Draw from full unique items pool)
   if (allTestamentSortItems && allTestamentSortItems.length > 0) {
     const ts = allTestamentSortItems[(dayNumber - 1) % allTestamentSortItems.length];
     const answerLabel = ts.answer === 'OT' ? 'Old Testament' : ts.answer === 'NT' ? 'New Testament' : 'Both';
@@ -2034,20 +2035,21 @@ function buildTenChronicleQuestions(
     });
   }
 
-  // 6. Proverb Completion (Draw from 22 unique proverbs)
+  // 6. Proverb Completion (Draw from full unique proverbs pool)
   const proverbsList = (proverbsData && (proverbsData as any).proverbs) || [];
   if (proverbsList.length > 0) {
     const pv = proverbsList[(dayNumber - 1) % proverbsList.length];
-    const altEndings = proverbsList
-      .filter((p: any) => p.id !== pv.id)
-      .map((p: any) => p.realEnding)
-      .slice(0, 3);
+    const altEndings = shuffle(
+      proverbsList
+        .filter((p: any) => p.id !== pv.id)
+        .map((p: any) => p.realEnding)
+    ).slice(0, 3);
     addUnique({
       prompt: `Complete the Proverb: "${pv.firstHalf}"...`,
       speechText: `"${pv.firstHalf}"...`,
       category: 'Proverbs of Wisdom',
       questionType: 'proverb',
-      options: [pv.realEnding, ...altEndings].sort(() => 0.5 - Math.random()),
+      options: shuffle([pv.realEnding, ...altEndings]),
       answer: pv.realEnding,
       ref: pv.reference,
       why: `"${pv.firstHalf} ${pv.realEnding}" (${pv.reference}).`,

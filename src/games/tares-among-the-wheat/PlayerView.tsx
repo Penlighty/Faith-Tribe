@@ -8,6 +8,7 @@ import { Avatar } from '../../components/ui/Avatar';
 import { UserX, Sparkles } from 'lucide-react';
 import { Icon } from '@design/icons';
 import { useTheme } from '../../theme/ThemeContext';
+import { shuffle } from '../../engine/services/randomizer';
 
 export const TaresPlayerView: React.FC<GameViewProps<TaresState>> = ({
   state,
@@ -48,7 +49,7 @@ export const TaresPlayerView: React.FC<GameViewProps<TaresState>> = ({
   // 6 options for the caught tare to pick from
   const stealOptions = React.useMemo(() => {
     const list = [currentPassage.title, ...(currentPassage.wrongGuesses || []).slice(0, 5)];
-    return list.sort(() => 0.5 - Math.random());
+    return shuffle(list);
   }, [currentPassage]);
 
   const handleVote = (accusedPlayerId: string) => {

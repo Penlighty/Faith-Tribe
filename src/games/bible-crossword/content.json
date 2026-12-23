@@ -497,6 +497,504 @@
           "dir": "across"
         }
       ]
+    },
+    {
+      "id": "psalms-praise",
+      "title": "Psalms & Praise",
+      "subtitle": "Songs of worship, refuge, and thanksgiving to the Lord.",
+      "scripture": "Psalms 1\u2013150",
+      "difficulty": "Easy",
+      "rows": 10,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "JOY",
+          "clue": "Weeping may stay for the night, but ___ comes",
+          "ref": "Psalm 30:5",
+          "row": 4,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "MERCY",
+          "clue": "His steadfast ___ endures forever",
+          "ref": "Psalm 136:1",
+          "row": 0,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "AMEN",
+          "clue": "Closing affirmation of praise",
+          "ref": "Psalm 41:13",
+          "row": 0,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "PRAISE",
+          "clue": "Let everything that has breath ___ the Lord",
+          "ref": "Psalm 150:6",
+          "row": 2,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "REFUGE",
+          "clue": "God is our ___ and strength",
+          "ref": "Psalm 46:1",
+          "row": 1,
+          "col": 7,
+          "dir": "down"
+        },
+        {
+          "word": "SHEPHERD",
+          "clue": "The Lord is my ___ (Psalm 23:1)",
+          "ref": "Psalm 23:1",
+          "row": 6,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "SING",
+          "clue": "___ to the Lord a new song",
+          "ref": "Psalm 96:1",
+          "row": 6,
+          "col": 2,
+          "dir": "down"
+        },
+        {
+          "word": "SONG",
+          "clue": "The Lord is my strength and my ___",
+          "ref": "Psalm 118:14",
+          "row": 8,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "ROCK",
+          "clue": "The Lord is my fortress and my ___",
+          "ref": "Psalm 18:2",
+          "row": 6,
+          "col": 8,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "parables-kingdom",
+      "title": "Parables of Jesus",
+      "subtitle": "Earthly stories revealing the treasures of heaven.",
+      "scripture": "Matthew 13 & Luke 15",
+      "difficulty": "Medium",
+      "rows": 10,
+      "cols": 9,
+      "entries": [
+        {
+          "word": "SEED",
+          "clue": "Mustard ___ grows into a great tree",
+          "ref": "Matthew 13:31",
+          "row": 4,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "WHEAT",
+          "clue": "Good grain harvested apart from tares",
+          "ref": "Matthew 13:30",
+          "row": 2,
+          "col": 4,
+          "dir": "down"
+        },
+        {
+          "word": "SOWER",
+          "clue": "Farmer who scattered seed on four soils",
+          "ref": "Matthew 13:3",
+          "row": 2,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "TARES",
+          "clue": "Weeds sown by the enemy in the field",
+          "ref": "Matthew 13:25",
+          "row": 6,
+          "col": 4,
+          "dir": "across"
+        },
+        {
+          "word": "LOST",
+          "clue": "The ___ sheep and ___ coin were found",
+          "ref": "Luke 15:6",
+          "row": 0,
+          "col": 2,
+          "dir": "down"
+        },
+        {
+          "word": "PEARL",
+          "clue": "Merchant sold all for one of great price",
+          "ref": "Matthew 13:46",
+          "row": 5,
+          "col": 7,
+          "dir": "down"
+        },
+        {
+          "word": "NET",
+          "clue": "Dragnet lowered into the sea for fish",
+          "ref": "Matthew 13:47",
+          "row": 3,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "COIN",
+          "clue": "Silver piece swept for with a lamp",
+          "ref": "Luke 15:8",
+          "row": 0,
+          "col": 0,
+          "dir": "down"
+        },
+        {
+          "word": "LAMP",
+          "clue": "Not hidden under a bowl, set on a stand",
+          "ref": "Matthew 5:15",
+          "row": 0,
+          "col": 2,
+          "dir": "across"
+        }
+      ]
+    },
+    {
+      "id": "women-of-faith",
+      "title": "Women of Faith",
+      "subtitle": "Courageous mothers, judges, queens, and disciples.",
+      "scripture": "Genesis \u2013 Acts",
+      "difficulty": "Medium",
+      "rows": 10,
+      "cols": 9,
+      "entries": [
+        {
+          "word": "RUTH",
+          "clue": "Loyal Moabite who stayed with Naomi",
+          "ref": "Ruth 1:16",
+          "row": 4,
+          "col": 4,
+          "dir": "across"
+        },
+        {
+          "word": "HANNAH",
+          "clue": "Mother who prayed earnestly for Samuel",
+          "ref": "1 Samuel 1:10",
+          "row": 4,
+          "col": 7,
+          "dir": "down"
+        },
+        {
+          "word": "DORCAS",
+          "clue": "Disciple known for making robes in Joppa",
+          "ref": "Acts 9:36",
+          "row": 8,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "DEBORAH",
+          "clue": "Prophetess and judge under the palm tree",
+          "ref": "Judges 4:4",
+          "row": 0,
+          "col": 4,
+          "dir": "down"
+        },
+        {
+          "word": "RAHAB",
+          "clue": "Woman of Jericho saved by a scarlet cord",
+          "ref": "Joshua 2:18",
+          "row": 2,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "MARTHA",
+          "clue": "Sister of Mary who served Jesus",
+          "ref": "Luke 10:40",
+          "row": 6,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "SARAH",
+          "clue": "Wife of Abraham and mother of Isaac",
+          "ref": "Genesis 21:2",
+          "row": 0,
+          "col": 0,
+          "dir": "down"
+        },
+        {
+          "word": "LYDIA",
+          "clue": "Seller of purple cloth in Philippi",
+          "ref": "Acts 16:14",
+          "row": 0,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "NAOMI",
+          "clue": "Mother-in-law who returned to Bethlehem",
+          "ref": "Ruth 1:22",
+          "row": 5,
+          "col": 1,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "miracles-power",
+      "title": "Miracles & Wonders",
+      "subtitle": "Signs displaying the compassion and majesty of God.",
+      "scripture": "Exodus \u2013 John",
+      "difficulty": "Medium",
+      "rows": 9,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "HEAL",
+          "clue": "To restore wholeness by God's power",
+          "ref": "Matthew 14:14",
+          "row": 3,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "CANA",
+          "clue": "Village where the wedding miracle occurred",
+          "ref": "John 2:1",
+          "row": 2,
+          "col": 2,
+          "dir": "down"
+        },
+        {
+          "word": "FISH",
+          "clue": "Two small ___ shared with the crowd",
+          "ref": "John 6:9",
+          "row": 0,
+          "col": 0,
+          "dir": "down"
+        },
+        {
+          "word": "WATER",
+          "clue": "Turned to wine at the wedding in Cana",
+          "ref": "John 2:9",
+          "row": 5,
+          "col": 1,
+          "dir": "across"
+        },
+        {
+          "word": "WINE",
+          "clue": "First miraculous sign of Jesus",
+          "ref": "John 2:11",
+          "row": 5,
+          "col": 1,
+          "dir": "down"
+        },
+        {
+          "word": "LAZARUS",
+          "clue": "Friend raised after four days in the tomb",
+          "ref": "John 11:43",
+          "row": 1,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "FIVE",
+          "clue": "Number of barley loaves feeding thousands",
+          "ref": "John 6:9",
+          "row": 0,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "STORM",
+          "clue": "Calmed by Jesus on the Sea of Galilee",
+          "ref": "Mark 4:39",
+          "row": 7,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "BLIND",
+          "clue": "Bartimaeus cried out to receive sight",
+          "ref": "Mark 10:51",
+          "row": 1,
+          "col": 4,
+          "dir": "across"
+        }
+      ]
+    },
+    {
+      "id": "sacred-places",
+      "title": "Sacred Places",
+      "subtitle": "Cities, mountains, rivers, and lands across Scripture.",
+      "scripture": "Genesis \u2013 Revelation",
+      "difficulty": "Hard",
+      "rows": 9,
+      "cols": 11,
+      "entries": [
+        {
+          "word": "TARSUS",
+          "clue": "Home city of the Apostle Paul",
+          "ref": "Acts 21:39",
+          "row": 2,
+          "col": 3,
+          "dir": "across"
+        },
+        {
+          "word": "BETHLEHEM",
+          "clue": "Birthplace of King David and Jesus",
+          "ref": "Micah 5:2",
+          "row": 0,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "JERICHO",
+          "clue": "City whose walls fell after seven marches",
+          "ref": "Joshua 6:20",
+          "row": 0,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "JORDAN",
+          "clue": "River where Jesus was baptized",
+          "ref": "Matthew 3:13",
+          "row": 0,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "OLIVES",
+          "clue": "Mount east of Jerusalem where Jesus prayed",
+          "ref": "Luke 22:39",
+          "row": 6,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "CANAAN",
+          "clue": "The Promised Land flowing with milk and honey",
+          "ref": "Exodus 3:8",
+          "row": 4,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "NILE",
+          "clue": "Great river of Egypt where Moses was found",
+          "ref": "Exodus 2:3",
+          "row": 1,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "CARMEL",
+          "clue": "Mount where Elijah faced Baal's prophets",
+          "ref": "1 Kings 18:19",
+          "row": 8,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "ZION",
+          "clue": "Poetic name for Jerusalem, city of God",
+          "ref": "Psalm 48:2",
+          "row": 0,
+          "col": 1,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "new-jerusalem",
+      "title": "Glory & Eternity",
+      "subtitle": "The triumph of the Lamb and the promise of things to come.",
+      "scripture": "Revelation 1\u201322",
+      "difficulty": "Hard",
+      "rows": 10,
+      "cols": 10,
+      "entries": [
+        {
+          "word": "RIVER",
+          "clue": "Stream of the water of life, clear as crystal",
+          "ref": "Revelation 22:1",
+          "row": 2,
+          "col": 2,
+          "dir": "across"
+        },
+        {
+          "word": "LIGHT",
+          "clue": "The Lamb is the city's everlasting ___",
+          "ref": "Revelation 21:23",
+          "row": 1,
+          "col": 3,
+          "dir": "down"
+        },
+        {
+          "word": "OMEGA",
+          "clue": "The final Greek letter symbolizing completion",
+          "ref": "Revelation 22:13",
+          "row": 0,
+          "col": 5,
+          "dir": "down"
+        },
+        {
+          "word": "WHITE",
+          "clue": "Color of the robes of the redeemed",
+          "ref": "Revelation 7:9",
+          "row": 5,
+          "col": 0,
+          "dir": "across"
+        },
+        {
+          "word": "ALPHA",
+          "clue": "The First and the Last, ___ and Omega",
+          "ref": "Revelation 1:8",
+          "row": 4,
+          "col": 5,
+          "dir": "across"
+        },
+        {
+          "word": "GOLD",
+          "clue": "Pure metal of the heavenly city's streets",
+          "ref": "Revelation 21:21",
+          "row": 0,
+          "col": 4,
+          "dir": "across"
+        },
+        {
+          "word": "SEAL",
+          "clue": "Seven ___ broken on the scroll",
+          "ref": "Revelation 5:5",
+          "row": 2,
+          "col": 9,
+          "dir": "down"
+        },
+        {
+          "word": "PEARL",
+          "clue": "Each of the twelve gates was a single ___",
+          "ref": "Revelation 21:21",
+          "row": 4,
+          "col": 7,
+          "dir": "down"
+        },
+        {
+          "word": "THRONE",
+          "clue": "Seat of majesty seen in heavenly vision",
+          "ref": "Revelation 4:2",
+          "row": 4,
+          "col": 1,
+          "dir": "down"
+        }
+      ]
     }
   ]
 }

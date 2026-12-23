@@ -12,6 +12,7 @@ import { BookOpen, Ban, Shuffle, RotateCcw, Delete, Lightbulb } from 'lucide-rea
 // Content imports from our rich pools
 import proverbsData from '../../games/fake-a-proverb/content.json';
 import { allWhoSaidItems, allTestamentSortItems, allFourSignsPuzzles, allScribesTilesWords } from '../../engine/content/loader';
+import { shuffle } from '../../engine/services/randomizer';
 import { FourSignClueCard } from '../../games/four-signs/icons';
 import { PathNodeData } from './GamifiedPathNode';
 import { getChronicleDay, ChronicleDay, ChronicleQuestionType } from '../../engine/journey/chronicleCurriculum';
@@ -60,8 +61,8 @@ function generateScribesTilesRack(answer: string, seed: number): ScribeTileItem[
     letter,
   }));
 
-  // Shuffle letters
-  return all.sort(() => 0.5 - Math.random());
+  // Shuffle letters with unbiased Fisher-Yates
+  return shuffle(all);
 }
 
 export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
@@ -82,13 +83,13 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   // Build questions tailored to this day or node, randomized across game types
   const questions: QuestionItem[] = useMemo(() => {
     if (chronicleDay) {
-      // Fisher-Yates shuffle the 10 questions so each session has a randomized order of game types!
-      const shuffled = [...chronicleDay.questions].sort(() => 0.5 - Math.random());
+      // Unbiased Fisher-Yates shuffle so each session has a randomized order of game types
+      const shuffled = shuffle(chronicleDay.questions);
       return shuffled.map((q) => {
         const isBibleOrNot = q.questionType === 'bible-or-not' || q.options.includes('In the Bible');
         const opts = isBibleOrNot
           ? ['In the Bible', 'Not in the Bible']
-          : [...q.options].sort(() => 0.5 - Math.random());
+          : shuffle(q.options);
 
         return {
           ...q,
@@ -103,41 +104,43 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
     }
 
     if (node.gameId === 'four-signs') {
-      const puzzles = allFourSignsPuzzles.slice(0, 3);
+      const puzzles = shuffle(allFourSignsPuzzles).slice(0, 3);
       const cast: BiblicalCharacterId[] = ['david', 'miryam', 'ruth'];
       return puzzles.map((p, idx) => ({
         prompt: 'What do these four signs represent?',
         speechText: `Decipher the symbols!`,
         category: p.category,
         characterId: cast[idx % cast.length],
-        options: [p.answer, ...p.distractors].sort(() => 0.5 - Math.random()),
+        options: shuffle([p.answer, ...p.distractors]),
         answer: p.answer,
         ref: p.ref,
         why: p.why,
         fourSignsClues: p.clues,
       }));
     } else if (node.gameId === 'who-said') {
-      const items = allWhoSaidItems.slice(0, 3);
+      const items = shuffle(allWhoSaidItems).slice(0, 3);
       const cast: BiblicalCharacterId[] = ['moshe', 'eliyah', 'deborah'];
       return items.map((i, idx) => ({
         prompt: 'Who spoke these words in scripture?',
         speechText: `"${i.quote}"`,
         category: 'Speaker Trivia',
         characterId: cast[idx % cast.length],
-        options: i.options,
+        options: shuffle(i.options),
         answer: i.answer,
         ref: i.ref,
         why: i.note,
       }));
     } else if (node.gameId === 'scribes-tiles') {
-      const words = allScribesTilesWords.slice(0, 3);
+      const words = shuffle(allScribesTilesWords).slice(0, 3);
       const cast: BiblicalCharacterId[] = ['ruth', 'david', 'esther'];
       return words.map((w, idx) => {
-        // create choices with 3 plausible distractors
-        const decoys = ['TEMPLE', 'COVENANT', 'PROPHET', 'BLESSING', 'WISDOM', 'PARCHMENT', 'ALTAR'].filter(
-          (d) => d !== w.answer.toUpperCase()
+        // create choices with 3 shuffled plausible distractors
+        const decoys = shuffle(
+          allScribesTilesWords
+            .map((x) => x.answer.toUpperCase())
+            .filter((d) => d !== w.answer.toUpperCase())
         );
-        const opts = [w.answer.toUpperCase(), decoys[0], decoys[1], decoys[2]].sort(() => 0.5 - Math.random());
+        const opts = shuffle([w.answer.toUpperCase(), decoys[0], decoys[1], decoys[2]]);
         return {
           prompt: 'Identify the sacred word from the clue:',
           speechText: `"${w.clue}"`,
@@ -150,22 +153,15 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
         };
       });
     } else {
-      // Default: Fake-a-Proverb / Wisdom
-      const proverbs = proverbsData.proverbs.slice(0, 3);
+      // Finish the Proverb / Wisdom (sampled randomly from full pool)
+      const allProverbs = proverbsData.proverbs;
+      const proverbs = shuffle(allProverbs).slice(0, 3);
       const cast: BiblicalCharacterId[] = ['deborah', 'moshe', 'esther'];
-      const distractors = [
-        'leadeth only to shame and bitterness.',
-        'perisheth like the morning dew.',
-        'flee when no man pursueth.',
-        'hasteneth to do evil in the gates.',
-      ];
       return proverbs.map((p, pIdx) => {
-        const opts = [
-          p.realEnding,
-          distractors[pIdx % distractors.length],
-          distractors[(pIdx + 1) % distractors.length],
-          distractors[(pIdx + 2) % distractors.length],
-        ].sort(() => 0.5 - Math.random());
+        const distractors = shuffle(
+          allProverbs.filter((x) => x.id !== p.id).map((x) => x.realEnding)
+        ).slice(0, 3);
+        const opts = shuffle([p.realEnding, ...distractors]);
         return {
           prompt: 'Complete the ancient proverb with true wisdom:',
           speechText: `"${p.firstHalf}..."`,
@@ -277,7 +273,7 @@ export const GamifiedLessonScreen: React.FC<GamifiedLessonScreenProps> = ({
   const handleScribesShuffle = () => {
     if (feedbackState !== 'idle') return;
     triggerHaptic('light');
-    setScribesRack((prev) => [...prev].sort(() => 0.5 - Math.random()));
+    setScribesRack((prev) => shuffle(prev));
   };
 
   const handleSelectOption = (opt: string) => {

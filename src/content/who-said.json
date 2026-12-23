@@ -1,1010 +1,2018 @@
 [
- {
-  "id": "ws-101",
-  "tier": 1,
-  "quote": "Am I my brother's keeper?",
-  "answer": "Cain",
-  "options": [
-   "Cain",
-   "Abel",
-   "Adam",
-   "Noah"
-  ],
-  "ref": "Genesis 4:9",
-  "note": "Cain's reply when God asked where Abel was."
- },
- {
-  "id": "ws-102",
-  "tier": 1,
-  "quote": "Ye shall not surely die.",
-  "answer": "The serpent",
-  "options": [
-   "The serpent",
-   "Eve",
-   "Adam",
-   "Cain"
-  ],
-  "ref": "Genesis 3:4",
-  "note": "The serpent's words to the woman about the forbidden fruit."
- },
- {
-  "id": "ws-103",
-  "tier": 1,
-  "quote": "The serpent beguiled me, and I did eat.",
-  "answer": "Eve",
-  "options": [
-   "Eve",
-   "Adam",
-   "Sarah",
-   "Rebekah"
-  ],
-  "ref": "Genesis 3:13",
-  "note": "Eve answers God in the garden."
- },
- {
-  "id": "ws-104",
-  "tier": 1,
-  "quote": "Who is the LORD, that I should obey his voice to let Israel go?",
-  "answer": "Pharaoh",
-  "options": [
-   "Pharaoh",
-   "Balak",
-   "Nebuchadnezzar",
-   "Haman"
-  ],
-  "ref": "Exodus 5:2",
-  "note": "Pharaoh's answer to Moses and Aaron."
- },
- {
-  "id": "ws-105",
-  "tier": 1,
-  "quote": "Choose you this day whom ye will serve; but as for me and my house, we will serve the LORD.",
-  "answer": "Joshua",
-  "options": [
-   "Joshua",
-   "Moses",
-   "Caleb",
-   "Gideon"
-  ],
-  "ref": "Joshua 24:15",
-  "note": "Joshua's challenge to Israel at Shechem."
- },
- {
-  "id": "ws-106",
-  "tier": 1,
-  "quote": "Whither thou goest, I will go; and where thou lodgest, I will lodge.",
-  "answer": "Ruth",
-  "options": [
-   "Ruth",
-   "Naomi",
-   "Orpah",
-   "Esther"
-  ],
-  "ref": "Ruth 1:16",
-  "note": "Ruth's vow to stay with Naomi."
- },
- {
-  "id": "ws-107",
-  "tier": 1,
-  "quote": "If I perish, I perish.",
-  "answer": "Esther",
-  "options": [
-   "Esther",
-   "Mordecai",
-   "Vashti",
-   "Ruth"
-  ],
-  "ref": "Esther 4:16",
-  "note": "Esther's resolve before approaching the king uninvited."
- },
- {
-  "id": "ws-108",
-  "tier": 1,
-  "quote": "The LORD gave, and the LORD hath taken away; blessed be the name of the LORD.",
-  "answer": "Job",
-  "options": [
-   "Job",
-   "Eliphaz",
-   "Elihu",
-   "Noah"
-  ],
-  "ref": "Job 1:21",
-  "note": "Job's response after losing his children and possessions."
- },
- {
-  "id": "ws-109",
-  "tier": 1,
-  "quote": "Here am I; send me.",
-  "answer": "Isaiah",
-  "options": [
-   "Isaiah",
-   "Jeremiah",
-   "Ezekiel",
-   "Amos"
-  ],
-  "ref": "Isaiah 6:8",
-  "note": "Isaiah's answer in the temple vision."
- },
- {
-  "id": "ws-110",
-  "tier": 1,
-  "quote": "Divide the living child in two, and give half to the one, and half to the other.",
-  "answer": "Solomon",
-  "options": [
-   "Solomon",
-   "David",
-   "Rehoboam",
-   "Nathan"
-  ],
-  "ref": "1 Kings 3:25",
-  "note": "Solomon's test to expose the real mother."
- },
- {
-  "id": "ws-111",
-  "tier": 1,
-  "quote": "Behold the handmaid of the Lord; be it unto me according to thy word.",
-  "answer": "Mary",
-  "options": [
-   "Mary",
-   "Elizabeth",
-   "Martha",
-   "Anna"
-  ],
-  "ref": "Luke 1:38",
-  "note": "Mary's response to the angel Gabriel."
- },
- {
-  "id": "ws-112",
-  "tier": 1,
-  "quote": "Behold the Lamb of God, which taketh away the sin of the world.",
-  "answer": "John the Baptist",
-  "options": [
-   "John the Baptist",
-   "Peter",
-   "Andrew",
-   "Simeon"
-  ],
-  "ref": "John 1:29",
-  "note": "Said when he saw Jesus coming toward him."
- },
- {
-  "id": "ws-113",
-  "tier": 1,
-  "quote": "Thou art the Christ, the Son of the living God.",
-  "answer": "Peter",
-  "options": [
-   "Peter",
-   "John",
-   "Andrew",
-   "Thomas"
-  ],
-  "ref": "Matthew 16:16",
-  "note": "Peter's confession at Caesarea Philippi."
- },
- {
-  "id": "ws-114",
-  "tier": 1,
-  "quote": "What is truth?",
-  "answer": "Pilate",
-  "options": [
-   "Pilate",
-   "Herod",
-   "Caiaphas",
-   "Nicodemus"
-  ],
-  "ref": "John 18:38",
-  "note": "Pilate to Jesus during the trial."
- },
- {
-  "id": "ws-115",
-  "tier": 1,
-  "quote": "My Lord and my God.",
-  "answer": "Thomas",
-  "options": [
-   "Thomas",
-   "Peter",
-   "Philip",
-   "Nathanael"
-  ],
-  "ref": "John 20:28",
-  "note": "Thomas after seeing the risen Jesus."
- },
- {
-  "id": "ws-116",
-  "tier": 1,
-  "quote": "He that is without sin among you, let him first cast a stone at her.",
-  "answer": "Jesus",
-  "options": [
-   "Jesus",
-   "Moses",
-   "Paul",
-   "Nathan"
-  ],
-  "ref": "John 8:7",
-  "note": "Jesus to those who brought a woman accused of adultery."
- },
- {
-  "id": "ws-117",
-  "tier": 1,
-  "quote": "Saul, Saul, why persecutest thou me?",
-  "answer": "Jesus",
-  "options": [
-   "Jesus",
-   "Ananias",
-   "Barnabas",
-   "Stephen"
-  ],
-  "ref": "Acts 9:4",
-  "note": "The voice Saul heard on the Damascus road."
- },
- {
-  "id": "ws-118",
-  "tier": 1,
-  "quote": "I have fought a good fight, I have finished my course, I have kept the faith.",
-  "answer": "Paul",
-  "options": [
-   "Paul",
-   "Peter",
-   "John",
-   "Barnabas"
-  ],
-  "ref": "2 Timothy 4:7",
-  "note": "Paul in his final letter to Timothy."
- },
- {
-  "id": "ws-201",
-  "tier": 2,
-  "quote": "Hear, O Israel: The LORD our God is one LORD.",
-  "answer": "Moses",
-  "options": [
-   "Moses",
-   "Joshua",
-   "Aaron",
-   "Samuel"
-  ],
-  "ref": "Deuteronomy 6:4",
-  "note": "Moses' charge to Israel, known as the Shema."
- },
- {
-  "id": "ws-202",
-  "tier": 2,
-  "quote": "I will not let thee go, except thou bless me.",
-  "answer": "Jacob",
-  "options": [
-   "Jacob",
-   "Esau",
-   "Isaac",
-   "Laban"
-  ],
-  "ref": "Genesis 32:26",
-  "note": "Jacob to the man who wrestled with him at the Jabbok."
- },
- {
-  "id": "ws-203",
-  "tier": 2,
-  "quote": "But as for you, ye thought evil against me; but God meant it unto good.",
-  "answer": "Joseph",
-  "options": [
-   "Joseph",
-   "Judah",
-   "Reuben",
-   "Benjamin"
-  ],
-  "ref": "Genesis 50:20",
-  "note": "Joseph to his brothers after Jacob's death."
- },
- {
-  "id": "ws-204",
-  "tier": 2,
-  "quote": "The voice is Jacob's voice, but the hands are the hands of Esau.",
-  "answer": "Isaac",
-  "options": [
-   "Isaac",
-   "Esau",
-   "Abraham",
-   "Laban"
-  ],
-  "ref": "Genesis 27:22",
-  "note": "Isaac, blind and suspicious, about the son in front of him."
- },
- {
-  "id": "ws-205",
-  "tier": 2,
-  "quote": "Thou art the man.",
-  "answer": "Nathan",
-  "options": [
-   "Nathan",
-   "Joab",
-   "Gad",
-   "Samuel"
-  ],
-  "ref": "2 Samuel 12:7",
-  "note": "Nathan confronting David about Bathsheba and Uriah."
- },
- {
-  "id": "ws-206",
-  "tier": 2,
-  "quote": "Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts.",
-  "answer": "David",
-  "options": [
-   "David",
-   "Jonathan",
-   "Eliab",
-   "Saul"
-  ],
-  "ref": "1 Samuel 17:45",
-  "note": "David to Goliath."
- },
- {
-  "id": "ws-207",
-  "tier": 2,
-  "quote": "Behold, to obey is better than sacrifice, and to hearken than the fat of rams.",
-  "answer": "Samuel",
-  "options": [
-   "Samuel",
-   "Nathan",
-   "Eli",
-   "Elijah"
-  ],
-  "ref": "1 Samuel 15:22",
-  "note": "Samuel rebuking King Saul."
- },
- {
-  "id": "ws-208",
-  "tier": 2,
-  "quote": "How long halt ye between two opinions?",
-  "answer": "Elijah",
-  "options": [
-   "Elijah",
-   "Elisha",
-   "Ahab",
-   "Obadiah"
-  ],
-  "ref": "1 Kings 18:21",
-  "note": "Elijah to the people on Mount Carmel."
- },
- {
-  "id": "ws-209",
-  "tier": 2,
-  "quote": "Who knoweth whether thou art come to the kingdom for such a time as this?",
-  "answer": "Mordecai",
-  "options": [
-   "Mordecai",
-   "Haman",
-   "Hegai",
-   "Ahasuerus"
-  ],
-  "ref": "Esther 4:14",
-  "note": "Mordecai urging Esther to act."
- },
- {
-  "id": "ws-210",
-  "tier": 2,
-  "quote": "What have I done unto thee, that thou hast smitten me these three times?",
-  "answer": "Balaam's donkey",
-  "options": [
-   "Balaam's donkey",
-   "Balaam",
-   "Balak",
-   "The angel of the LORD"
-  ],
-  "ref": "Numbers 22:28",
-  "note": "The LORD opened the donkey's mouth to speak."
- },
- {
-  "id": "ws-211",
-  "tier": 2,
-  "quote": "Doth Job fear God for nought?",
-  "answer": "Satan",
-  "options": [
-   "Satan",
-   "Eliphaz",
-   "Bildad",
-   "Elihu"
-  ],
-  "ref": "Job 1:9",
-  "note": "Satan's challenge to God about Job's loyalty."
- },
- {
-  "id": "ws-212",
-  "tier": 2,
-  "quote": "Thou art Peter, and upon this rock I will build my church.",
-  "answer": "Jesus",
-  "options": [
-   "Jesus",
-   "John the Baptist",
-   "Paul",
-   "Andrew"
-  ],
-  "ref": "Matthew 16:18",
-  "note": "Jesus to Simon after his confession."
- },
- {
-  "id": "ws-213",
-  "tier": 2,
-  "quote": "Silver and gold have I none; but such as I have give I thee.",
-  "answer": "Peter",
-  "options": [
-   "Peter",
-   "Paul",
-   "John",
-   "Stephen"
-  ],
-  "ref": "Acts 3:6",
-  "note": "Peter to the lame man at the temple gate."
- },
- {
-  "id": "ws-214",
-  "tier": 2,
-  "quote": "Can there any good thing come out of Nazareth?",
-  "answer": "Nathanael",
-  "options": [
-   "Nathanael",
-   "Philip",
-   "Thomas",
-   "Nicodemus"
-  ],
-  "ref": "John 1:46",
-  "note": "Nathanael's reaction when Philip described Jesus."
- },
- {
-  "id": "ws-215",
-  "tier": 2,
-  "quote": "How can a man be born when he is old?",
-  "answer": "Nicodemus",
-  "options": [
-   "Nicodemus",
-   "Gamaliel",
-   "Caiaphas",
-   "Joseph of Arimathaea"
-  ],
-  "ref": "John 3:4",
-  "note": "Nicodemus puzzled by being born again."
- },
- {
-  "id": "ws-216",
-  "tier": 2,
-  "quote": "Jesus, thou son of David, have mercy on me.",
-  "answer": "Bartimaeus",
-  "options": [
-   "Bartimaeus",
-   "Zacchaeus",
-   "Jairus",
-   "Lazarus"
-  ],
-  "ref": "Mark 10:47",
-  "note": "A blind beggar near Jericho."
- },
- {
-  "id": "ws-217",
-  "tier": 2,
-  "quote": "What will ye give me, and I will deliver him unto you?",
-  "answer": "Judas Iscariot",
-  "options": [
-   "Judas Iscariot",
-   "Caiaphas",
-   "Peter",
-   "Pilate"
-  ],
-  "ref": "Matthew 26:15",
-  "note": "Judas to the chief priests."
- },
- {
-  "id": "ws-218",
-  "tier": 2,
-  "quote": "He must increase, but I must decrease.",
-  "answer": "John the Baptist",
-  "options": [
-   "John the Baptist",
-   "Andrew",
-   "Peter",
-   "Simeon"
-  ],
-  "ref": "John 3:30",
-  "note": "John speaking about Jesus' growing ministry."
- },
- {
-  "id": "ws-301",
-  "tier": 3,
-  "quote": "Now therefore give me this mountain, whereof the LORD spake in that day.",
-  "answer": "Caleb",
-  "options": [
-   "Caleb",
-   "Joshua",
-   "Othniel",
-   "Gideon"
-  ],
-  "ref": "Joshua 14:12",
-  "note": "Caleb, at eighty-five, asks for Hebron's hill country."
- },
- {
-  "id": "ws-302",
-  "tier": 3,
-  "quote": "Out of the eater came forth meat, and out of the strong came forth sweetness.",
-  "answer": "Samson",
-  "options": [
-   "Samson",
-   "Delilah",
-   "Manoah",
-   "Gideon"
-  ],
-  "ref": "Judges 14:14",
-  "note": "His riddle at the wedding feast."
- },
- {
-  "id": "ws-303",
-  "tier": 3,
-  "quote": "Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.",
-  "answer": "Naomi",
-  "options": [
-   "Naomi",
-   "Ruth",
-   "Orpah",
-   "Boaz"
-  ],
-  "ref": "Ruth 1:20",
-  "note": "Naomi returning to Bethlehem."
- },
- {
-  "id": "ws-304",
-  "tier": 3,
-  "quote": "For this child I prayed; and the LORD hath given me my petition which I asked of him.",
-  "answer": "Hannah",
-  "options": [
-   "Hannah",
-   "Peninnah",
-   "Abigail",
-   "Michal"
-  ],
-  "ref": "1 Samuel 1:27",
-  "note": "Hannah presenting young Samuel at Shiloh."
- },
- {
-  "id": "ws-305",
-  "tier": 3,
-  "quote": "Behold, I have played the fool, and have erred exceedingly.",
-  "answer": "Saul",
-  "options": [
-   "Saul",
-   "Ahab",
-   "Eli",
-   "Abner"
-  ],
-  "ref": "1 Samuel 26:21",
-  "note": "Saul after David spared his life in the wilderness."
- },
- {
-  "id": "ws-306",
-  "tier": 3,
-  "quote": "How are the mighty fallen!",
-  "answer": "David",
-  "options": [
-   "David",
-   "Joab",
-   "Abner",
-   "Samuel"
-  ],
-  "ref": "2 Samuel 1:19",
-  "note": "David's lament for Saul and Jonathan."
- },
- {
-  "id": "ws-307",
-  "tier": 3,
-  "quote": "Fear not: for they that be with us are more than they that be with them.",
-  "answer": "Elisha",
-  "options": [
-   "Elisha",
-   "Elijah",
-   "Gehazi",
-   "Isaiah"
-  ],
-  "ref": "2 Kings 6:16",
-  "note": "To his frightened servant surrounded by an army at Dothan."
- },
- {
-  "id": "ws-308",
-  "tier": 3,
-  "quote": "I am doing a great work, so that I cannot come down.",
-  "answer": "Nehemiah",
-  "options": [
-   "Nehemiah",
-   "Ezra",
-   "Zerubbabel",
-   "Mordecai"
-  ],
-  "ref": "Nehemiah 6:3",
-  "note": "Replying to those who wanted him to leave the wall."
- },
- {
-  "id": "ws-309",
-  "tier": 3,
-  "quote": "Is not this great Babylon, that I have built for the house of the kingdom by the might of my power, and for the honour of my majesty?",
-  "answer": "Nebuchadnezzar",
-  "options": [
-   "Nebuchadnezzar",
-   "Belshazzar",
-   "Darius",
-   "Cyrus"
-  ],
-  "ref": "Daniel 4:30",
-  "note": "Said on his palace roof, just before he lost his reason."
- },
- {
-  "id": "ws-310",
-  "tier": 3,
-  "quote": "Our God whom we serve is able to deliver us from the burning fiery furnace.",
-  "answer": "Shadrach, Meshach and Abednego",
-  "options": [
-   "Shadrach, Meshach and Abednego",
-   "Daniel",
-   "Nebuchadnezzar",
-   "Darius"
-  ],
-  "ref": "Daniel 3:17",
-  "note": "Their answer to the king before the furnace."
- },
- {
-  "id": "ws-311",
-  "tier": 3,
-  "quote": "I fear the LORD, the God of heaven, which hath made the sea and the dry land.",
-  "answer": "Jonah",
-  "options": [
-   "Jonah",
-   "Jeremiah",
-   "Obadiah",
-   "The ship's captain"
-  ],
-  "ref": "Jonah 1:9",
-  "note": "Jonah answering the sailors who asked who he was."
- },
- {
-  "id": "ws-312",
-  "tier": 3,
-  "quote": "Ah, Lord GOD! behold, I cannot speak: for I am a child.",
-  "answer": "Jeremiah",
-  "options": [
-   "Jeremiah",
-   "Isaiah",
-   "Ezekiel",
-   "Samuel"
-  ],
-  "ref": "Jeremiah 1:6",
-  "note": "Jeremiah's response when called as a prophet."
- },
- {
-  "id": "ws-313",
-  "tier": 3,
-  "quote": "Fear not, Mary: for thou hast found favour with God.",
-  "answer": "Gabriel",
-  "options": [
-   "Gabriel",
-   "Michael",
-   "Zacharias",
-   "Joseph"
-  ],
-  "ref": "Luke 1:30",
-  "note": "The angel to Mary in Nazareth."
- },
- {
-  "id": "ws-314",
-  "tier": 3,
-  "quote": "Lord, now lettest thou thy servant depart in peace, according to thy word.",
-  "answer": "Simeon",
-  "options": [
-   "Simeon",
-   "Zacharias",
-   "Joseph",
-   "Anna"
-  ],
-  "ref": "Luke 2:29",
-  "note": "Simeon holding the infant Jesus in the temple."
- },
- {
-  "id": "ws-315",
-  "tier": 3,
-  "quote": "Lord, to whom shall we go? thou hast the words of eternal life.",
-  "answer": "Peter",
-  "options": [
-   "Peter",
-   "Judas Iscariot",
-   "Andrew",
-   "Thomas"
-  ],
-  "ref": "John 6:68",
-  "note": "Peter after many disciples turned away."
- },
- {
-  "id": "ws-316",
-  "tier": 3,
-  "quote": "Paul, thou art beside thyself; much learning doth make thee mad.",
-  "answer": "Festus",
-  "options": [
-   "Festus",
-   "Agrippa",
-   "Felix",
-   "Gamaliel"
-  ],
-  "ref": "Acts 26:24",
-  "note": "Festus interrupting Paul's defense."
- },
- {
-  "id": "ws-317",
-  "tier": 3,
-  "quote": "Behold, I see the heavens opened, and the Son of man standing on the right hand of God.",
-  "answer": "Stephen",
-  "options": [
-   "Stephen",
-   "Peter",
-   "Philip",
-   "Paul"
-  ],
-  "ref": "Acts 7:56",
-  "note": "Stephen's vision before the council."
- },
- {
-  "id": "ws-318",
-  "tier": 3,
-  "quote": "Sirs, what must I do to be saved?",
-  "answer": "The Philippian jailer",
-  "options": [
-   "The Philippian jailer",
-   "Cornelius",
-   "The Ethiopian eunuch",
-   "Lydia"
-  ],
-  "ref": "Acts 16:30",
-  "note": "After an earthquake opened the prison doors in Philippi."
- },
- {
-  "id": "ws-401",
-  "tier": 4,
-  "quote": "I will go.",
-  "answer": "Rebekah",
-  "options": [
-   "Rebekah",
-   "Rachel",
-   "Leah",
-   "Sarah"
-  ],
-  "ref": "Genesis 24:58",
-  "note": "Asked whether she would leave with Abraham's servant."
- },
- {
-  "id": "ws-402",
-  "tier": 4,
-  "quote": "I have enough, my brother; keep that thou hast unto thyself.",
-  "answer": "Esau",
-  "options": [
-   "Esau",
-   "Laban",
-   "Isaac",
-   "Jacob"
-  ],
-  "ref": "Genesis 33:9",
-  "note": "Esau declining Jacob's gift at their reunion."
- },
- {
-  "id": "ws-403",
-  "tier": 4,
-  "quote": "Can we find such a one as this is, a man in whom the Spirit of God is?",
-  "answer": "Pharaoh",
-  "options": [
-   "Pharaoh",
-   "Potiphar",
-   "The chief butler",
-   "Joseph's brothers"
-  ],
-  "ref": "Genesis 41:38",
-  "note": "Pharaoh to his servants about Joseph."
- },
- {
-  "id": "ws-404",
-  "tier": 4,
-  "quote": "Speak thou with us, and we will hear: but let not God speak with us, lest we die.",
-  "answer": "The people of Israel",
-  "options": [
-   "The people of Israel",
-   "Moses",
-   "Aaron",
-   "Joshua"
-  ],
-  "ref": "Exodus 20:19",
-  "note": "The people at the foot of Sinai after the thunder."
- },
- {
-  "id": "ws-405",
-  "tier": 4,
-  "quote": "Why hast thou troubled us? the LORD shall trouble thee this day.",
-  "answer": "Joshua",
-  "options": [
-   "Joshua",
-   "Achan",
-   "Caleb",
-   "Phinehas"
-  ],
-  "ref": "Joshua 7:25",
-  "note": "Joshua to Achan after the defeat at Ai."
- },
- {
-  "id": "ws-406",
-  "tier": 4,
-  "quote": "There is no restraint to the LORD to save by many or by few.",
-  "answer": "Jonathan",
-  "options": [
-   "Jonathan",
-   "David",
-   "Saul",
-   "Abner"
-  ],
-  "ref": "1 Samuel 14:6",
-  "note": "Jonathan proposing a raid on a Philistine outpost."
- },
- {
-  "id": "ws-407",
-  "tier": 4,
-  "quote": "Whose ox have I taken? or whose ass have I taken?",
-  "answer": "Samuel",
-  "options": [
-   "Samuel",
-   "Eli",
-   "Nathan",
-   "Gad"
-  ],
-  "ref": "1 Samuel 12:3",
-  "note": "Samuel's farewell speech to Israel."
- },
- {
-  "id": "ws-408",
-  "tier": 4,
-  "quote": "Thou hast asked a hard thing.",
-  "answer": "Elijah",
-  "options": [
-   "Elijah",
-   "Elisha",
-   "Gehazi",
-   "Jehu"
-  ],
-  "ref": "2 Kings 2:10",
-  "note": "Elijah's reply when Elisha asked for a double portion of his spirit."
- },
- {
-  "id": "ws-409",
-  "tier": 4,
-  "quote": "Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel?",
-  "answer": "Naaman",
-  "options": [
-   "Naaman",
-   "Gehazi",
-   "Ben-hadad",
-   "Jehu"
-  ],
-  "ref": "2 Kings 5:12",
-  "note": "Naaman's angry reaction to the prophet's instruction."
- },
- {
-  "id": "ws-410",
-  "tier": 4,
-  "quote": "Hast thou found me, O mine enemy?",
-  "answer": "Ahab",
-  "options": [
-   "Ahab",
-   "Jehu",
-   "Jeroboam",
-   "Omri"
-  ],
-  "ref": "1 Kings 21:20",
-  "note": "Ahab to Elijah after the seizure of Naboth's vineyard."
- },
- {
-  "id": "ws-411",
-  "tier": 4,
-  "quote": "I was no prophet, neither was I a prophet's son; but I was an herdman.",
-  "answer": "Amos",
-  "options": [
-   "Amos",
-   "Hosea",
-   "Micah",
-   "Joel"
-  ],
-  "ref": "Amos 7:14",
-  "note": "Amos to the priest Amaziah at Bethel."
- },
- {
-  "id": "ws-412",
-  "tier": 4,
-  "quote": "His name is John.",
-  "answer": "Zacharias",
-  "options": [
-   "Zacharias",
-   "Elizabeth",
-   "Joseph",
-   "Simeon"
-  ],
-  "ref": "Luke 1:63",
-  "note": "Written on a tablet while he could not speak."
- },
- {
-  "id": "ws-413",
-  "tier": 4,
-  "quote": "We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.",
-  "answer": "Philip",
-  "options": [
-   "Philip",
-   "Andrew",
-   "Nathanael",
-   "Peter"
-  ],
-  "ref": "John 1:45",
-  "note": "Philip telling Nathanael about Jesus."
- },
- {
-  "id": "ws-414",
-  "tier": 4,
-  "quote": "Behold an Israelite indeed, in whom is no guile!",
-  "answer": "Jesus",
-  "options": [
-   "Jesus",
-   "Philip",
-   "John the Baptist",
-   "Andrew"
-  ],
-  "ref": "John 1:47",
-  "note": "Said of Nathanael as he approached."
- },
- {
-  "id": "ws-415",
-  "tier": 4,
-  "quote": "Go thy way for this time; when I have a convenient season, I will call for thee.",
-  "answer": "Felix",
-  "options": [
-   "Felix",
-   "Festus",
-   "Agrippa",
-   "Lysias"
-  ],
-  "ref": "Acts 24:25",
-  "note": "Felix after Paul spoke of righteousness and judgment to come."
- },
- {
-  "id": "ws-416",
-  "tier": 4,
-  "quote": "Refrain from these men, and let them alone.",
-  "answer": "Gamaliel",
-  "options": [
-   "Gamaliel",
-   "Caiaphas",
-   "Nicodemus",
-   "Festus"
-  ],
-  "ref": "Acts 5:38",
-  "note": "Advising the council about the apostles."
- },
- {
-  "id": "ws-417",
-  "tier": 4,
-  "quote": "Sirs, ye should have hearkened unto me, and not have loosed from Crete, and to have gained this harm and loss.",
-  "answer": "Paul",
-  "options": [
-   "Paul",
-   "Luke",
-   "Julius the centurion",
-   "Aristarchus"
-  ],
-  "ref": "Acts 27:21",
-  "note": "Paul reminding the sailors of his earlier warning."
- },
- {
-  "id": "ws-418",
-  "tier": 4,
-  "quote": "Almost thou persuadest me to be a Christian.",
-  "answer": "Agrippa",
-  "options": [
-   "Agrippa",
-   "Felix",
-   "Festus",
-   "Pilate"
-  ],
-  "ref": "Acts 26:28",
-  "note": "Agrippa's reply to Paul's defense."
- }
+  {
+    "id": "ws-101",
+    "tier": 1,
+    "quote": "Am I my brother's keeper?",
+    "answer": "Cain",
+    "options": [
+      "Cain",
+      "Abel",
+      "Adam",
+      "Noah"
+    ],
+    "ref": "Genesis 4:9",
+    "note": "Cain's reply when God asked where Abel was."
+  },
+  {
+    "id": "ws-102",
+    "tier": 1,
+    "quote": "Ye shall not surely die.",
+    "answer": "The serpent",
+    "options": [
+      "The serpent",
+      "Eve",
+      "Adam",
+      "Cain"
+    ],
+    "ref": "Genesis 3:4",
+    "note": "The serpent's words to the woman about the forbidden fruit."
+  },
+  {
+    "id": "ws-103",
+    "tier": 1,
+    "quote": "The serpent beguiled me, and I did eat.",
+    "answer": "Eve",
+    "options": [
+      "Eve",
+      "Adam",
+      "Sarah",
+      "Rebekah"
+    ],
+    "ref": "Genesis 3:13",
+    "note": "Eve answers God in the garden."
+  },
+  {
+    "id": "ws-104",
+    "tier": 1,
+    "quote": "Who is the LORD, that I should obey his voice to let Israel go?",
+    "answer": "Pharaoh",
+    "options": [
+      "Pharaoh",
+      "Balak",
+      "Nebuchadnezzar",
+      "Haman"
+    ],
+    "ref": "Exodus 5:2",
+    "note": "Pharaoh's answer to Moses and Aaron."
+  },
+  {
+    "id": "ws-105",
+    "tier": 1,
+    "quote": "Choose you this day whom ye will serve; but as for me and my house, we will serve the LORD.",
+    "answer": "Joshua",
+    "options": [
+      "Joshua",
+      "Moses",
+      "Caleb",
+      "Gideon"
+    ],
+    "ref": "Joshua 24:15",
+    "note": "Joshua's challenge to Israel at Shechem."
+  },
+  {
+    "id": "ws-106",
+    "tier": 1,
+    "quote": "Whither thou goest, I will go; and where thou lodgest, I will lodge.",
+    "answer": "Ruth",
+    "options": [
+      "Ruth",
+      "Naomi",
+      "Orpah",
+      "Esther"
+    ],
+    "ref": "Ruth 1:16",
+    "note": "Ruth's vow to stay with Naomi."
+  },
+  {
+    "id": "ws-107",
+    "tier": 1,
+    "quote": "If I perish, I perish.",
+    "answer": "Esther",
+    "options": [
+      "Esther",
+      "Mordecai",
+      "Vashti",
+      "Ruth"
+    ],
+    "ref": "Esther 4:16",
+    "note": "Esther's resolve before approaching the king uninvited."
+  },
+  {
+    "id": "ws-108",
+    "tier": 1,
+    "quote": "The LORD gave, and the LORD hath taken away; blessed be the name of the LORD.",
+    "answer": "Job",
+    "options": [
+      "Job",
+      "Eliphaz",
+      "Elihu",
+      "Noah"
+    ],
+    "ref": "Job 1:21",
+    "note": "Job's response after losing his children and possessions."
+  },
+  {
+    "id": "ws-109",
+    "tier": 1,
+    "quote": "Here am I; send me.",
+    "answer": "Isaiah",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel",
+      "Amos"
+    ],
+    "ref": "Isaiah 6:8",
+    "note": "Isaiah's answer in the temple vision."
+  },
+  {
+    "id": "ws-110",
+    "tier": 1,
+    "quote": "Divide the living child in two, and give half to the one, and half to the other.",
+    "answer": "Solomon",
+    "options": [
+      "Solomon",
+      "David",
+      "Rehoboam",
+      "Nathan"
+    ],
+    "ref": "1 Kings 3:25",
+    "note": "Solomon's test to expose the real mother."
+  },
+  {
+    "id": "ws-111",
+    "tier": 1,
+    "quote": "Behold the handmaid of the Lord; be it unto me according to thy word.",
+    "answer": "Mary",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Martha",
+      "Anna"
+    ],
+    "ref": "Luke 1:38",
+    "note": "Mary's response to the angel Gabriel."
+  },
+  {
+    "id": "ws-112",
+    "tier": 1,
+    "quote": "Behold the Lamb of God, which taketh away the sin of the world.",
+    "answer": "John the Baptist",
+    "options": [
+      "John the Baptist",
+      "Peter",
+      "Andrew",
+      "Simeon"
+    ],
+    "ref": "John 1:29",
+    "note": "Said when he saw Jesus coming toward him."
+  },
+  {
+    "id": "ws-113",
+    "tier": 1,
+    "quote": "Thou art the Christ, the Son of the living God.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "John",
+      "Andrew",
+      "Thomas"
+    ],
+    "ref": "Matthew 16:16",
+    "note": "Peter's confession at Caesarea Philippi."
+  },
+  {
+    "id": "ws-114",
+    "tier": 1,
+    "quote": "What is truth?",
+    "answer": "Pilate",
+    "options": [
+      "Pilate",
+      "Herod",
+      "Caiaphas",
+      "Nicodemus"
+    ],
+    "ref": "John 18:38",
+    "note": "Pilate to Jesus during the trial."
+  },
+  {
+    "id": "ws-115",
+    "tier": 1,
+    "quote": "My Lord and my God.",
+    "answer": "Thomas",
+    "options": [
+      "Thomas",
+      "Peter",
+      "Philip",
+      "Nathanael"
+    ],
+    "ref": "John 20:28",
+    "note": "Thomas after seeing the risen Jesus."
+  },
+  {
+    "id": "ws-116",
+    "tier": 1,
+    "quote": "He that is without sin among you, let him first cast a stone at her.",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "Moses",
+      "Paul",
+      "Nathan"
+    ],
+    "ref": "John 8:7",
+    "note": "Jesus to those who brought a woman accused of adultery."
+  },
+  {
+    "id": "ws-117",
+    "tier": 1,
+    "quote": "Saul, Saul, why persecutest thou me?",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "Ananias",
+      "Barnabas",
+      "Stephen"
+    ],
+    "ref": "Acts 9:4",
+    "note": "The voice Saul heard on the Damascus road."
+  },
+  {
+    "id": "ws-118",
+    "tier": 1,
+    "quote": "I have fought a good fight, I have finished my course, I have kept the faith.",
+    "answer": "Paul",
+    "options": [
+      "Paul",
+      "Peter",
+      "John",
+      "Barnabas"
+    ],
+    "ref": "2 Timothy 4:7",
+    "note": "Paul in his final letter to Timothy."
+  },
+  {
+    "id": "ws-201",
+    "tier": 2,
+    "quote": "Hear, O Israel: The LORD our God is one LORD.",
+    "answer": "Moses",
+    "options": [
+      "Moses",
+      "Joshua",
+      "Aaron",
+      "Samuel"
+    ],
+    "ref": "Deuteronomy 6:4",
+    "note": "Moses' charge to Israel, known as the Shema."
+  },
+  {
+    "id": "ws-202",
+    "tier": 2,
+    "quote": "I will not let thee go, except thou bless me.",
+    "answer": "Jacob",
+    "options": [
+      "Jacob",
+      "Esau",
+      "Isaac",
+      "Laban"
+    ],
+    "ref": "Genesis 32:26",
+    "note": "Jacob to the man who wrestled with him at the Jabbok."
+  },
+  {
+    "id": "ws-203",
+    "tier": 2,
+    "quote": "But as for you, ye thought evil against me; but God meant it unto good.",
+    "answer": "Joseph",
+    "options": [
+      "Joseph",
+      "Judah",
+      "Reuben",
+      "Benjamin"
+    ],
+    "ref": "Genesis 50:20",
+    "note": "Joseph to his brothers after Jacob's death."
+  },
+  {
+    "id": "ws-204",
+    "tier": 2,
+    "quote": "The voice is Jacob's voice, but the hands are the hands of Esau.",
+    "answer": "Isaac",
+    "options": [
+      "Isaac",
+      "Esau",
+      "Abraham",
+      "Laban"
+    ],
+    "ref": "Genesis 27:22",
+    "note": "Isaac, blind and suspicious, about the son in front of him."
+  },
+  {
+    "id": "ws-205",
+    "tier": 2,
+    "quote": "Thou art the man.",
+    "answer": "Nathan",
+    "options": [
+      "Nathan",
+      "Joab",
+      "Gad",
+      "Samuel"
+    ],
+    "ref": "2 Samuel 12:7",
+    "note": "Nathan confronting David about Bathsheba and Uriah."
+  },
+  {
+    "id": "ws-206",
+    "tier": 2,
+    "quote": "Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts.",
+    "answer": "David",
+    "options": [
+      "David",
+      "Jonathan",
+      "Eliab",
+      "Saul"
+    ],
+    "ref": "1 Samuel 17:45",
+    "note": "David to Goliath."
+  },
+  {
+    "id": "ws-207",
+    "tier": 2,
+    "quote": "Behold, to obey is better than sacrifice, and to hearken than the fat of rams.",
+    "answer": "Samuel",
+    "options": [
+      "Samuel",
+      "Nathan",
+      "Eli",
+      "Elijah"
+    ],
+    "ref": "1 Samuel 15:22",
+    "note": "Samuel rebuking King Saul."
+  },
+  {
+    "id": "ws-208",
+    "tier": 2,
+    "quote": "How long halt ye between two opinions?",
+    "answer": "Elijah",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Ahab",
+      "Obadiah"
+    ],
+    "ref": "1 Kings 18:21",
+    "note": "Elijah to the people on Mount Carmel."
+  },
+  {
+    "id": "ws-209",
+    "tier": 2,
+    "quote": "Who knoweth whether thou art come to the kingdom for such a time as this?",
+    "answer": "Mordecai",
+    "options": [
+      "Mordecai",
+      "Haman",
+      "Hegai",
+      "Ahasuerus"
+    ],
+    "ref": "Esther 4:14",
+    "note": "Mordecai urging Esther to act."
+  },
+  {
+    "id": "ws-210",
+    "tier": 2,
+    "quote": "What have I done unto thee, that thou hast smitten me these three times?",
+    "answer": "Balaam's donkey",
+    "options": [
+      "Balaam's donkey",
+      "Balaam",
+      "Balak",
+      "The angel of the LORD"
+    ],
+    "ref": "Numbers 22:28",
+    "note": "The LORD opened the donkey's mouth to speak."
+  },
+  {
+    "id": "ws-211",
+    "tier": 2,
+    "quote": "Doth Job fear God for nought?",
+    "answer": "Satan",
+    "options": [
+      "Satan",
+      "Eliphaz",
+      "Bildad",
+      "Elihu"
+    ],
+    "ref": "Job 1:9",
+    "note": "Satan's challenge to God about Job's loyalty."
+  },
+  {
+    "id": "ws-212",
+    "tier": 2,
+    "quote": "Thou art Peter, and upon this rock I will build my church.",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "John the Baptist",
+      "Paul",
+      "Andrew"
+    ],
+    "ref": "Matthew 16:18",
+    "note": "Jesus to Simon after his confession."
+  },
+  {
+    "id": "ws-213",
+    "tier": 2,
+    "quote": "Silver and gold have I none; but such as I have give I thee.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Stephen"
+    ],
+    "ref": "Acts 3:6",
+    "note": "Peter to the lame man at the temple gate."
+  },
+  {
+    "id": "ws-214",
+    "tier": 2,
+    "quote": "Can there any good thing come out of Nazareth?",
+    "answer": "Nathanael",
+    "options": [
+      "Nathanael",
+      "Philip",
+      "Thomas",
+      "Nicodemus"
+    ],
+    "ref": "John 1:46",
+    "note": "Nathanael's reaction when Philip described Jesus."
+  },
+  {
+    "id": "ws-215",
+    "tier": 2,
+    "quote": "How can a man be born when he is old?",
+    "answer": "Nicodemus",
+    "options": [
+      "Nicodemus",
+      "Gamaliel",
+      "Caiaphas",
+      "Joseph of Arimathaea"
+    ],
+    "ref": "John 3:4",
+    "note": "Nicodemus puzzled by being born again."
+  },
+  {
+    "id": "ws-216",
+    "tier": 2,
+    "quote": "Jesus, thou son of David, have mercy on me.",
+    "answer": "Bartimaeus",
+    "options": [
+      "Bartimaeus",
+      "Zacchaeus",
+      "Jairus",
+      "Lazarus"
+    ],
+    "ref": "Mark 10:47",
+    "note": "A blind beggar near Jericho."
+  },
+  {
+    "id": "ws-217",
+    "tier": 2,
+    "quote": "What will ye give me, and I will deliver him unto you?",
+    "answer": "Judas Iscariot",
+    "options": [
+      "Judas Iscariot",
+      "Caiaphas",
+      "Peter",
+      "Pilate"
+    ],
+    "ref": "Matthew 26:15",
+    "note": "Judas to the chief priests."
+  },
+  {
+    "id": "ws-218",
+    "tier": 2,
+    "quote": "He must increase, but I must decrease.",
+    "answer": "John the Baptist",
+    "options": [
+      "John the Baptist",
+      "Andrew",
+      "Peter",
+      "Simeon"
+    ],
+    "ref": "John 3:30",
+    "note": "John speaking about Jesus' growing ministry."
+  },
+  {
+    "id": "ws-301",
+    "tier": 3,
+    "quote": "Now therefore give me this mountain, whereof the LORD spake in that day.",
+    "answer": "Caleb",
+    "options": [
+      "Caleb",
+      "Joshua",
+      "Othniel",
+      "Gideon"
+    ],
+    "ref": "Joshua 14:12",
+    "note": "Caleb, at eighty-five, asks for Hebron's hill country."
+  },
+  {
+    "id": "ws-302",
+    "tier": 3,
+    "quote": "Out of the eater came forth meat, and out of the strong came forth sweetness.",
+    "answer": "Samson",
+    "options": [
+      "Samson",
+      "Delilah",
+      "Manoah",
+      "Gideon"
+    ],
+    "ref": "Judges 14:14",
+    "note": "His riddle at the wedding feast."
+  },
+  {
+    "id": "ws-303",
+    "tier": 3,
+    "quote": "Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.",
+    "answer": "Naomi",
+    "options": [
+      "Naomi",
+      "Ruth",
+      "Orpah",
+      "Boaz"
+    ],
+    "ref": "Ruth 1:20",
+    "note": "Naomi returning to Bethlehem."
+  },
+  {
+    "id": "ws-304",
+    "tier": 3,
+    "quote": "For this child I prayed; and the LORD hath given me my petition which I asked of him.",
+    "answer": "Hannah",
+    "options": [
+      "Hannah",
+      "Peninnah",
+      "Abigail",
+      "Michal"
+    ],
+    "ref": "1 Samuel 1:27",
+    "note": "Hannah presenting young Samuel at Shiloh."
+  },
+  {
+    "id": "ws-305",
+    "tier": 3,
+    "quote": "Behold, I have played the fool, and have erred exceedingly.",
+    "answer": "Saul",
+    "options": [
+      "Saul",
+      "Ahab",
+      "Eli",
+      "Abner"
+    ],
+    "ref": "1 Samuel 26:21",
+    "note": "Saul after David spared his life in the wilderness."
+  },
+  {
+    "id": "ws-306",
+    "tier": 3,
+    "quote": "How are the mighty fallen!",
+    "answer": "David",
+    "options": [
+      "David",
+      "Joab",
+      "Abner",
+      "Samuel"
+    ],
+    "ref": "2 Samuel 1:19",
+    "note": "David's lament for Saul and Jonathan."
+  },
+  {
+    "id": "ws-307",
+    "tier": 3,
+    "quote": "Fear not: for they that be with us are more than they that be with them.",
+    "answer": "Elisha",
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Gehazi",
+      "Isaiah"
+    ],
+    "ref": "2 Kings 6:16",
+    "note": "To his frightened servant surrounded by an army at Dothan."
+  },
+  {
+    "id": "ws-308",
+    "tier": 3,
+    "quote": "I am doing a great work, so that I cannot come down.",
+    "answer": "Nehemiah",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Zerubbabel",
+      "Mordecai"
+    ],
+    "ref": "Nehemiah 6:3",
+    "note": "Replying to those who wanted him to leave the wall."
+  },
+  {
+    "id": "ws-309",
+    "tier": 3,
+    "quote": "Is not this great Babylon, that I have built for the house of the kingdom by the might of my power, and for the honour of my majesty?",
+    "answer": "Nebuchadnezzar",
+    "options": [
+      "Nebuchadnezzar",
+      "Belshazzar",
+      "Darius",
+      "Cyrus"
+    ],
+    "ref": "Daniel 4:30",
+    "note": "Said on his palace roof, just before he lost his reason."
+  },
+  {
+    "id": "ws-310",
+    "tier": 3,
+    "quote": "Our God whom we serve is able to deliver us from the burning fiery furnace.",
+    "answer": "Shadrach, Meshach and Abednego",
+    "options": [
+      "Shadrach, Meshach and Abednego",
+      "Daniel",
+      "Nebuchadnezzar",
+      "Darius"
+    ],
+    "ref": "Daniel 3:17",
+    "note": "Their answer to the king before the furnace."
+  },
+  {
+    "id": "ws-311",
+    "tier": 3,
+    "quote": "I fear the LORD, the God of heaven, which hath made the sea and the dry land.",
+    "answer": "Jonah",
+    "options": [
+      "Jonah",
+      "Jeremiah",
+      "Obadiah",
+      "The ship's captain"
+    ],
+    "ref": "Jonah 1:9",
+    "note": "Jonah answering the sailors who asked who he was."
+  },
+  {
+    "id": "ws-312",
+    "tier": 3,
+    "quote": "Ah, Lord GOD! behold, I cannot speak: for I am a child.",
+    "answer": "Jeremiah",
+    "options": [
+      "Jeremiah",
+      "Isaiah",
+      "Ezekiel",
+      "Samuel"
+    ],
+    "ref": "Jeremiah 1:6",
+    "note": "Jeremiah's response when called as a prophet."
+  },
+  {
+    "id": "ws-313",
+    "tier": 3,
+    "quote": "Fear not, Mary: for thou hast found favour with God.",
+    "answer": "Gabriel",
+    "options": [
+      "Gabriel",
+      "Michael",
+      "Zacharias",
+      "Joseph"
+    ],
+    "ref": "Luke 1:30",
+    "note": "The angel to Mary in Nazareth."
+  },
+  {
+    "id": "ws-314",
+    "tier": 3,
+    "quote": "Lord, now lettest thou thy servant depart in peace, according to thy word.",
+    "answer": "Simeon",
+    "options": [
+      "Simeon",
+      "Zacharias",
+      "Joseph",
+      "Anna"
+    ],
+    "ref": "Luke 2:29",
+    "note": "Simeon holding the infant Jesus in the temple."
+  },
+  {
+    "id": "ws-315",
+    "tier": 3,
+    "quote": "Lord, to whom shall we go? thou hast the words of eternal life.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "Judas Iscariot",
+      "Andrew",
+      "Thomas"
+    ],
+    "ref": "John 6:68",
+    "note": "Peter after many disciples turned away."
+  },
+  {
+    "id": "ws-316",
+    "tier": 3,
+    "quote": "Paul, thou art beside thyself; much learning doth make thee mad.",
+    "answer": "Festus",
+    "options": [
+      "Festus",
+      "Agrippa",
+      "Felix",
+      "Gamaliel"
+    ],
+    "ref": "Acts 26:24",
+    "note": "Festus interrupting Paul's defense."
+  },
+  {
+    "id": "ws-317",
+    "tier": 3,
+    "quote": "Behold, I see the heavens opened, and the Son of man standing on the right hand of God.",
+    "answer": "Stephen",
+    "options": [
+      "Stephen",
+      "Peter",
+      "Philip",
+      "Paul"
+    ],
+    "ref": "Acts 7:56",
+    "note": "Stephen's vision before the council."
+  },
+  {
+    "id": "ws-318",
+    "tier": 3,
+    "quote": "Sirs, what must I do to be saved?",
+    "answer": "The Philippian jailer",
+    "options": [
+      "The Philippian jailer",
+      "Cornelius",
+      "The Ethiopian eunuch",
+      "Lydia"
+    ],
+    "ref": "Acts 16:30",
+    "note": "After an earthquake opened the prison doors in Philippi."
+  },
+  {
+    "id": "ws-401",
+    "tier": 4,
+    "quote": "I will go.",
+    "answer": "Rebekah",
+    "options": [
+      "Rebekah",
+      "Rachel",
+      "Leah",
+      "Sarah"
+    ],
+    "ref": "Genesis 24:58",
+    "note": "Asked whether she would leave with Abraham's servant."
+  },
+  {
+    "id": "ws-402",
+    "tier": 4,
+    "quote": "I have enough, my brother; keep that thou hast unto thyself.",
+    "answer": "Esau",
+    "options": [
+      "Esau",
+      "Laban",
+      "Isaac",
+      "Jacob"
+    ],
+    "ref": "Genesis 33:9",
+    "note": "Esau declining Jacob's gift at their reunion."
+  },
+  {
+    "id": "ws-403",
+    "tier": 4,
+    "quote": "Can we find such a one as this is, a man in whom the Spirit of God is?",
+    "answer": "Pharaoh",
+    "options": [
+      "Pharaoh",
+      "Potiphar",
+      "The chief butler",
+      "Joseph's brothers"
+    ],
+    "ref": "Genesis 41:38",
+    "note": "Pharaoh to his servants about Joseph."
+  },
+  {
+    "id": "ws-404",
+    "tier": 4,
+    "quote": "Speak thou with us, and we will hear: but let not God speak with us, lest we die.",
+    "answer": "The people of Israel",
+    "options": [
+      "The people of Israel",
+      "Moses",
+      "Aaron",
+      "Joshua"
+    ],
+    "ref": "Exodus 20:19",
+    "note": "The people at the foot of Sinai after the thunder."
+  },
+  {
+    "id": "ws-405",
+    "tier": 4,
+    "quote": "Why hast thou troubled us? the LORD shall trouble thee this day.",
+    "answer": "Joshua",
+    "options": [
+      "Joshua",
+      "Achan",
+      "Caleb",
+      "Phinehas"
+    ],
+    "ref": "Joshua 7:25",
+    "note": "Joshua to Achan after the defeat at Ai."
+  },
+  {
+    "id": "ws-406",
+    "tier": 4,
+    "quote": "There is no restraint to the LORD to save by many or by few.",
+    "answer": "Jonathan",
+    "options": [
+      "Jonathan",
+      "David",
+      "Saul",
+      "Abner"
+    ],
+    "ref": "1 Samuel 14:6",
+    "note": "Jonathan proposing a raid on a Philistine outpost."
+  },
+  {
+    "id": "ws-407",
+    "tier": 4,
+    "quote": "Whose ox have I taken? or whose ass have I taken?",
+    "answer": "Samuel",
+    "options": [
+      "Samuel",
+      "Eli",
+      "Nathan",
+      "Gad"
+    ],
+    "ref": "1 Samuel 12:3",
+    "note": "Samuel's farewell speech to Israel."
+  },
+  {
+    "id": "ws-408",
+    "tier": 4,
+    "quote": "Thou hast asked a hard thing.",
+    "answer": "Elijah",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Gehazi",
+      "Jehu"
+    ],
+    "ref": "2 Kings 2:10",
+    "note": "Elijah's reply when Elisha asked for a double portion of his spirit."
+  },
+  {
+    "id": "ws-409",
+    "tier": 4,
+    "quote": "Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel?",
+    "answer": "Naaman",
+    "options": [
+      "Naaman",
+      "Gehazi",
+      "Ben-hadad",
+      "Jehu"
+    ],
+    "ref": "2 Kings 5:12",
+    "note": "Naaman's angry reaction to the prophet's instruction."
+  },
+  {
+    "id": "ws-410",
+    "tier": 4,
+    "quote": "Hast thou found me, O mine enemy?",
+    "answer": "Ahab",
+    "options": [
+      "Ahab",
+      "Jehu",
+      "Jeroboam",
+      "Omri"
+    ],
+    "ref": "1 Kings 21:20",
+    "note": "Ahab to Elijah after the seizure of Naboth's vineyard."
+  },
+  {
+    "id": "ws-411",
+    "tier": 4,
+    "quote": "I was no prophet, neither was I a prophet's son; but I was an herdman.",
+    "answer": "Amos",
+    "options": [
+      "Amos",
+      "Hosea",
+      "Micah",
+      "Joel"
+    ],
+    "ref": "Amos 7:14",
+    "note": "Amos to the priest Amaziah at Bethel."
+  },
+  {
+    "id": "ws-412",
+    "tier": 4,
+    "quote": "His name is John.",
+    "answer": "Zacharias",
+    "options": [
+      "Zacharias",
+      "Elizabeth",
+      "Joseph",
+      "Simeon"
+    ],
+    "ref": "Luke 1:63",
+    "note": "Written on a tablet while he could not speak."
+  },
+  {
+    "id": "ws-413",
+    "tier": 4,
+    "quote": "We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.",
+    "answer": "Philip",
+    "options": [
+      "Philip",
+      "Andrew",
+      "Nathanael",
+      "Peter"
+    ],
+    "ref": "John 1:45",
+    "note": "Philip telling Nathanael about Jesus."
+  },
+  {
+    "id": "ws-414",
+    "tier": 4,
+    "quote": "Behold an Israelite indeed, in whom is no guile!",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "Philip",
+      "John the Baptist",
+      "Andrew"
+    ],
+    "ref": "John 1:47",
+    "note": "Said of Nathanael as he approached."
+  },
+  {
+    "id": "ws-415",
+    "tier": 4,
+    "quote": "Go thy way for this time; when I have a convenient season, I will call for thee.",
+    "answer": "Felix",
+    "options": [
+      "Felix",
+      "Festus",
+      "Agrippa",
+      "Lysias"
+    ],
+    "ref": "Acts 24:25",
+    "note": "Felix after Paul spoke of righteousness and judgment to come."
+  },
+  {
+    "id": "ws-416",
+    "tier": 4,
+    "quote": "Refrain from these men, and let them alone.",
+    "answer": "Gamaliel",
+    "options": [
+      "Gamaliel",
+      "Caiaphas",
+      "Nicodemus",
+      "Festus"
+    ],
+    "ref": "Acts 5:38",
+    "note": "Advising the council about the apostles."
+  },
+  {
+    "id": "ws-417",
+    "tier": 4,
+    "quote": "Sirs, ye should have hearkened unto me, and not have loosed from Crete, and to have gained this harm and loss.",
+    "answer": "Paul",
+    "options": [
+      "Paul",
+      "Luke",
+      "Julius the centurion",
+      "Aristarchus"
+    ],
+    "ref": "Acts 27:21",
+    "note": "Paul reminding the sailors of his earlier warning."
+  },
+  {
+    "id": "ws-418",
+    "tier": 4,
+    "quote": "Almost thou persuadest me to be a Christian.",
+    "answer": "Agrippa",
+    "options": [
+      "Agrippa",
+      "Felix",
+      "Festus",
+      "Pilate"
+    ],
+    "ref": "Acts 26:28",
+    "note": "Agrippa's reply to Paul's defense."
+  },
+  {
+    "id": "ws-119",
+    "tier": 1,
+    "quote": "Where is Abel your brother?",
+    "answer": "God",
+    "options": [
+      "God",
+      "Adam",
+      "Cain",
+      "Seth"
+    ],
+    "ref": "Genesis 4:9",
+    "note": "Asked to Cain immediately after Abel's death."
+  },
+  {
+    "id": "ws-120",
+    "tier": 1,
+    "quote": "I have seen the Lord face to face.",
+    "answer": "Jacob",
+    "options": [
+      "Jacob",
+      "Isaac",
+      "Abraham",
+      "Joseph"
+    ],
+    "ref": "Genesis 32:30",
+    "note": "Spoken at Peniel after wrestling through the night."
+  },
+  {
+    "id": "ws-121",
+    "tier": 1,
+    "quote": "Let my people go, that they may hold a feast for Me.",
+    "answer": "Moses",
+    "options": [
+      "Moses",
+      "Aaron",
+      "Joshua",
+      "Caleb"
+    ],
+    "ref": "Exodus 5:1",
+    "note": "Moses' bold opening demand to Pharaoh."
+  },
+  {
+    "id": "ws-122",
+    "tier": 1,
+    "quote": "Choose this day whom you will serve.",
+    "answer": "Joshua",
+    "options": [
+      "Joshua",
+      "Moses",
+      "Samuel",
+      "David"
+    ],
+    "ref": "Joshua 24:15",
+    "note": "Part of Joshua's farewell challenge at Shechem."
+  },
+  {
+    "id": "ws-123",
+    "tier": 1,
+    "quote": "Speak, Lord, for Your servant is listening.",
+    "answer": "Samuel",
+    "options": [
+      "Samuel",
+      "Eli",
+      "David",
+      "Saul"
+    ],
+    "ref": "1 Samuel 3:9",
+    "note": "Eli instructed young Samuel to answer God this way."
+  },
+  {
+    "id": "ws-124",
+    "tier": 1,
+    "quote": "You come against me with sword and spear, but I come in the name of the Lord.",
+    "answer": "David",
+    "options": [
+      "David",
+      "Jonathan",
+      "Saul",
+      "Gideon"
+    ],
+    "ref": "1 Samuel 17:45",
+    "note": "Spoken to Goliath in the Valley of Elah."
+  },
+  {
+    "id": "ws-125",
+    "tier": 1,
+    "quote": "Give Your servant a discerning heart to govern Your people.",
+    "answer": "Solomon",
+    "options": [
+      "Solomon",
+      "David",
+      "Josiah",
+      "Hezekiah"
+    ],
+    "ref": "1 Kings 3:9",
+    "note": "Solomon's request when God appeared in a dream."
+  },
+  {
+    "id": "ws-126",
+    "tier": 1,
+    "quote": "How long will you waver between two opinions?",
+    "answer": "Elijah",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Moses"
+    ],
+    "ref": "1 Kings 18:21",
+    "note": "Elijah challenged the people on Mount Carmel."
+  },
+  {
+    "id": "ws-127",
+    "tier": 1,
+    "quote": "Do not be afraid; those who are with us are more than those with them.",
+    "answer": "Elisha",
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Joshua",
+      "Gideon"
+    ],
+    "ref": "2 Kings 6:16",
+    "note": "Reassuring his servant at Dothan."
+  },
+  {
+    "id": "ws-129",
+    "tier": 1,
+    "quote": "Where you go I will go, and where you stay I will stay.",
+    "answer": "Ruth",
+    "options": [
+      "Ruth",
+      "Naomi",
+      "Esther",
+      "Hannah"
+    ],
+    "ref": "Ruth 1:16",
+    "note": "Ruth's vow of loyalty to Naomi."
+  },
+  {
+    "id": "ws-130",
+    "tier": 1,
+    "quote": "You intended to harm me, but God intended it for good.",
+    "answer": "Joseph",
+    "options": [
+      "Joseph",
+      "Jacob",
+      "Judah",
+      "Benjamin"
+    ],
+    "ref": "Genesis 50:20",
+    "note": "Joseph forgiving his brothers in Egypt."
+  },
+  {
+    "id": "ws-131",
+    "tier": 1,
+    "quote": "Here I am. Send me!",
+    "answer": "Isaiah",
+    "options": [
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel"
+    ],
+    "ref": "Isaiah 6:8",
+    "note": "Isaiah's response to God's heavenly vision."
+  },
+  {
+    "id": "ws-132",
+    "tier": 1,
+    "quote": "Salvation comes from the Lord.",
+    "answer": "Jonah",
+    "options": [
+      "Jonah",
+      "Noah",
+      "Job",
+      "Daniel"
+    ],
+    "ref": "Jonah 2:9",
+    "note": "Jonah's closing declaration from inside the fish."
+  },
+  {
+    "id": "ws-133",
+    "tier": 1,
+    "quote": "Prepare the way for the Lord, make straight paths for Him.",
+    "answer": "John the Baptist",
+    "options": [
+      "John the Baptist",
+      "Isaiah",
+      "Peter",
+      "Paul"
+    ],
+    "ref": "Matthew 3:3",
+    "note": "Preaching in the wilderness of Judea."
+  },
+  {
+    "id": "ws-134",
+    "tier": 1,
+    "quote": "You are the Messiah, the Son of the living God.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "John",
+      "Thomas",
+      "Andrew"
+    ],
+    "ref": "Matthew 16:16",
+    "note": "Peter's confession near Caesarea Philippi."
+  },
+  {
+    "id": "ws-135",
+    "tier": 1,
+    "quote": "My Lord and my God!",
+    "answer": "Thomas",
+    "options": [
+      "Thomas",
+      "Peter",
+      "Philip",
+      "James"
+    ],
+    "ref": "John 20:28",
+    "note": "Thomas' confession upon seeing the risen Christ."
+  },
+  {
+    "id": "ws-136",
+    "tier": 1,
+    "quote": "I can do all things through Christ who strengthens me.",
+    "answer": "Paul",
+    "options": [
+      "Paul",
+      "Peter",
+      "John",
+      "James"
+    ],
+    "ref": "Philippians 4:13",
+    "note": "Written from prison in a letter of joy."
+  },
+  {
+    "id": "ws-219",
+    "tier": 2,
+    "quote": "The woman You put here with me gave me the fruit.",
+    "answer": "Adam",
+    "options": [
+      "Adam",
+      "Cain",
+      "Abel",
+      "Noah"
+    ],
+    "ref": "Genesis 3:12",
+    "note": "Adam's excuse in the Garden of Eden."
+  },
+  {
+    "id": "ws-220",
+    "tier": 2,
+    "quote": "The serpent deceived me, and I ate.",
+    "answer": "Eve",
+    "options": [
+      "Eve",
+      "Sarah",
+      "Rebekah",
+      "Rachel"
+    ],
+    "ref": "Genesis 3:13",
+    "note": "Eve's reply to God in Eden."
+  },
+  {
+    "id": "ws-221",
+    "tier": 2,
+    "quote": "God Himself will provide the lamb for the burnt offering.",
+    "answer": "Abraham",
+    "options": [
+      "Abraham",
+      "Isaac",
+      "Jacob",
+      "Moses"
+    ],
+    "ref": "Genesis 22:8",
+    "note": "Spoken to Isaac on the way up Mount Moriah."
+  },
+  {
+    "id": "ws-222",
+    "tier": 2,
+    "quote": "Surely the Lord is in this place, and I was not aware of it.",
+    "answer": "Jacob",
+    "options": [
+      "Jacob",
+      "Abraham",
+      "Moses",
+      "Samuel"
+    ],
+    "ref": "Genesis 28:16",
+    "note": "Upon waking from the ladder dream at Bethel."
+  },
+  {
+    "id": "ws-223",
+    "tier": 2,
+    "quote": "I will not let you go unless you bless me.",
+    "answer": "Jacob",
+    "options": [
+      "Jacob",
+      "Esau",
+      "Joseph",
+      "Joshua"
+    ],
+    "ref": "Genesis 32:26",
+    "note": "Spoken while wrestling at the Jabbok crossing."
+  },
+  {
+    "id": "ws-224",
+    "tier": 2,
+    "quote": "Nothing can hinder the Lord from saving, whether by many or by few.",
+    "answer": "Jonathan",
+    "options": [
+      "Jonathan",
+      "David",
+      "Joab",
+      "Caleb"
+    ],
+    "ref": "1 Samuel 14:12",
+    "note": "Encouraging his armor-bearer before climbing the pass."
+  },
+  {
+    "id": "ws-225",
+    "tier": 2,
+    "quote": "Does not the Lord have power to give victory to His servant?",
+    "answer": "Caleb",
+    "options": [
+      "Caleb",
+      "Joshua",
+      "Gideon",
+      "Samson"
+    ],
+    "ref": "Numbers 14:8",
+    "note": "Encouraging Israel to enter the promised land."
+  },
+  {
+    "id": "ws-226",
+    "tier": 2,
+    "quote": "Out of the eater, something to eat; out of the strong, something sweet.",
+    "answer": "Samson",
+    "options": [
+      "Samson",
+      "Gideon",
+      "David",
+      "Solomon"
+    ],
+    "ref": "Judges 14:14",
+    "note": "Samson's wedding riddle about honey in a lion."
+  },
+  {
+    "id": "ws-227",
+    "tier": 2,
+    "quote": "Look! There is a cloud as small as a man's hand rising from the sea.",
+    "answer": "Elijah's servant",
+    "options": [
+      "Elijah's servant",
+      "Elisha",
+      "Obadiah",
+      "Ahab"
+    ],
+    "ref": "1 Kings 18:44",
+    "note": "Spotted from Mount Carmel as the drought ended."
+  },
+  {
+    "id": "ws-228",
+    "tier": 2,
+    "quote": "I am carrying on a great project and cannot go down.",
+    "answer": "Nehemiah",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Zerubbabel",
+      "Daniel"
+    ],
+    "ref": "Nehemiah 6:3",
+    "note": "Nehemiah refusing distraction while rebuilding the wall."
+  },
+  {
+    "id": "ws-229",
+    "tier": 2,
+    "quote": "Though He slay me, yet will I hope in Him.",
+    "answer": "Job",
+    "options": [
+      "Job",
+      "Eliphaz",
+      "Elihu",
+      "David"
+    ],
+    "ref": "Job 13:15",
+    "note": "Job's steadfast declaration in suffering."
+  },
+  {
+    "id": "ws-230",
+    "tier": 2,
+    "quote": "I know that I am too young to speak.",
+    "answer": "Jeremiah",
+    "options": [
+      "Jeremiah",
+      "Samuel",
+      "Timothy",
+      "Daniel"
+    ],
+    "ref": "Jeremiah 1:6",
+    "note": "Jeremiah's hesitation when called as a prophet."
+  },
+  {
+    "id": "ws-231",
+    "tier": 2,
+    "quote": "Our God is able to deliver us from the blazing furnace.",
+    "answer": "Shadrach, Meshach, and Abednego",
+    "options": [
+      "Shadrach, Meshach, and Abednego",
+      "Daniel",
+      "Ezekiel",
+      "Nehemiah"
+    ],
+    "ref": "Daniel 3:17",
+    "note": "Defying Nebuchadnezzar's golden statue decree."
+  },
+  {
+    "id": "ws-232",
+    "tier": 2,
+    "quote": "My God sent His angel, and He shut the mouths of the lions.",
+    "answer": "Daniel",
+    "options": [
+      "Daniel",
+      "Darius",
+      "Cyrus",
+      "Ezekiel"
+    ],
+    "ref": "Daniel 6:22",
+    "note": "Daniel calling out safely from the den at dawn."
+  },
+  {
+    "id": "ws-233",
+    "tier": 2,
+    "quote": "Greetings, you who are highly favored! The Lord is with you.",
+    "answer": "Gabriel",
+    "options": [
+      "Gabriel",
+      "Michael",
+      "Zechariah",
+      "Joseph"
+    ],
+    "ref": "Luke 1:28",
+    "note": "The angel's greeting to Mary in Nazareth."
+  },
+  {
+    "id": "ws-234",
+    "tier": 2,
+    "quote": "Do whatever He tells you.",
+    "answer": "Mary",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Martha",
+      "Anna"
+    ],
+    "ref": "John 2:5",
+    "note": "Mary's instruction to the servants at Cana."
+  },
+  {
+    "id": "ws-235",
+    "tier": 2,
+    "quote": "Look, here is water. What can stand in the way of my being baptized?",
+    "answer": "Ethiopian eunuch",
+    "options": [
+      "Ethiopian eunuch",
+      "Cornelius",
+      "Zacchaeus",
+      "Nicodemus"
+    ],
+    "ref": "Acts 8:36",
+    "note": "Spoken to Philip along the desert road."
+  },
+  {
+    "id": "ws-236",
+    "tier": 2,
+    "quote": "I am not ashamed of the gospel, because it is the power of God.",
+    "answer": "Paul",
+    "options": [
+      "Paul",
+      "Peter",
+      "Barnabas",
+      "Stephen"
+    ],
+    "ref": "Romans 1:16",
+    "note": "Core theme opening Paul's letter to Rome."
+  },
+  {
+    "id": "ws-319",
+    "tier": 3,
+    "quote": "I know not the man!",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "Judas",
+      "Pilate",
+      "Caiaphas"
+    ],
+    "ref": "Matthew 26:72",
+    "note": "Peter's second denial in the courtyard."
+  },
+  {
+    "id": "ws-320",
+    "tier": 3,
+    "quote": "Look, I have no gold or silver, but what I do have I give you.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "John",
+      "Paul",
+      "Barnabas"
+    ],
+    "ref": "Acts 3:6",
+    "note": "Speaking to the lame man at the Beautiful Gate."
+  },
+  {
+    "id": "ws-321",
+    "tier": 3,
+    "quote": "Lord, do not hold this sin against them.",
+    "answer": "Stephen",
+    "options": [
+      "Stephen",
+      "James",
+      "Paul",
+      "Peter"
+    ],
+    "ref": "Acts 7:60",
+    "note": "Stephen's final prayer as the first martyr."
+  },
+  {
+    "id": "ws-322",
+    "tier": 3,
+    "quote": "Why do you persecute Me?",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "Stephen",
+      "Ananias",
+      "Barnabas"
+    ],
+    "ref": "Acts 9:4",
+    "note": "Heard by Saul on the road to Damascus."
+  },
+  {
+    "id": "ws-323",
+    "tier": 3,
+    "quote": "What must I do to be saved?",
+    "answer": "Philippian jailer",
+    "options": [
+      "Philippian jailer",
+      "Cornelius",
+      "Nicodemus",
+      "Rich young ruler"
+    ],
+    "ref": "Acts 16:30",
+    "note": "Asked to Paul and Silas after the midnight earthquake."
+  },
+  {
+    "id": "ws-324",
+    "tier": 3,
+    "quote": "You must be born again.",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "John the Baptist",
+      "Nicodemus",
+      "Paul"
+    ],
+    "ref": "John 3:7",
+    "note": "Spoken to Nicodemus during a night visit."
+  },
+  {
+    "id": "ws-325",
+    "tier": 3,
+    "quote": "He must become greater; I must become less.",
+    "answer": "John the Baptist",
+    "options": [
+      "John the Baptist",
+      "Peter",
+      "Andrew",
+      "Paul"
+    ],
+    "ref": "John 3:30",
+    "note": "John's humble witness regarding Jesus."
+  },
+  {
+    "id": "ws-326",
+    "tier": 3,
+    "quote": "Come and see a man who told me everything I ever did.",
+    "answer": "Samaritan woman",
+    "options": [
+      "Samaritan woman",
+      "Mary Magdalene",
+      "Martha",
+      "Lydia"
+    ],
+    "ref": "John 4:29",
+    "note": "Inviting her townspeople after meeting Jesus at the well."
+  },
+  {
+    "id": "ws-327",
+    "tier": 3,
+    "quote": "Lord, to whom shall we go? You have the words of eternal life.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "John",
+      "Andrew",
+      "Philip"
+    ],
+    "ref": "John 6:68",
+    "note": "When many disciples turned back."
+  },
+  {
+    "id": "ws-328",
+    "tier": 3,
+    "quote": "Even the dogs eat the crumbs from their master's table.",
+    "answer": "Canaanite woman",
+    "options": [
+      "Canaanite woman",
+      "Widow of Zarephath",
+      "Ruth",
+      "Rahab"
+    ],
+    "ref": "Matthew 15:27",
+    "note": "Her persistent faith commended by Jesus."
+  },
+  {
+    "id": "ws-329",
+    "tier": 3,
+    "quote": "I do believe; help me overcome my unbelief!",
+    "answer": "Boy's father",
+    "options": [
+      "Boy's father",
+      "Jairus",
+      "Bartimaeus",
+      "Centurion"
+    ],
+    "ref": "Mark 9:24",
+    "note": "Honest plea for his afflicted son."
+  },
+  {
+    "id": "ws-330",
+    "tier": 3,
+    "quote": "Jesus, remember me when You come into Your kingdom.",
+    "answer": "Penitent thief",
+    "options": [
+      "Penitent thief",
+      "Centurion",
+      "Joseph of Arimathea",
+      "Nicodemus"
+    ],
+    "ref": "Luke 23:42",
+    "note": "Spoken from the cross beside Jesus."
+  },
+  {
+    "id": "ws-331",
+    "tier": 3,
+    "quote": "Truly this man was the Son of God!",
+    "answer": "Roman centurion",
+    "options": [
+      "Roman centurion",
+      "Pilate",
+      "Herod",
+      "Simon of Cyrene"
+    ],
+    "ref": "Mark 15:39",
+    "note": "Standing at the foot of the cross."
+  },
+  {
+    "id": "ws-332",
+    "tier": 3,
+    "quote": "Why do you look for the living among the dead?",
+    "answer": "Angels at the tomb",
+    "options": [
+      "Angels at the tomb",
+      "Mary Magdalene",
+      "Peter",
+      "John"
+    ],
+    "ref": "Luke 24:5",
+    "note": "Greeted the women at dawn on Resurrection morning."
+  },
+  {
+    "id": "ws-333",
+    "tier": 3,
+    "quote": "I am innocent of this man's blood. It is your responsibility.",
+    "answer": "Pilate",
+    "options": [
+      "Pilate",
+      "Herod",
+      "Caiaphas",
+      "Judas"
+    ],
+    "ref": "Matthew 27:24",
+    "note": "Washing his hands before the crowd."
+  },
+  {
+    "id": "ws-334",
+    "tier": 3,
+    "quote": "Do you think that in such a short time you can persuade me to be a Christian?",
+    "answer": "King Agrippa",
+    "options": [
+      "King Agrippa",
+      "Festus",
+      "Felix",
+      "Caesar"
+    ],
+    "ref": "Acts 26:28",
+    "note": "Responding to Paul's courtroom defense."
+  },
+  {
+    "id": "ws-335",
+    "tier": 3,
+    "quote": "Let justice roll on like a river, righteousness like a never-failing stream!",
+    "answer": "Amos",
+    "options": [
+      "Amos",
+      "Micah",
+      "Hosea",
+      "Isaiah"
+    ],
+    "ref": "Amos 5:24",
+    "note": "Call to faithful justice in northern Israel."
+  },
+  {
+    "id": "ws-336",
+    "tier": 3,
+    "quote": "What does the Lord require of you? To act justly and to love mercy.",
+    "answer": "Micah",
+    "options": [
+      "Micah",
+      "Amos",
+      "Joel",
+      "Zechariah"
+    ],
+    "ref": "Micah 6:8",
+    "note": "Summary of true covenant faithfulness."
+  },
+  {
+    "id": "ws-419",
+    "tier": 4,
+    "quote": "Sing to the Lord, for He has triumphed gloriously!",
+    "answer": "Miriam",
+    "options": [
+      "Miriam",
+      "Deborah",
+      "Hannah",
+      "Judith"
+    ],
+    "ref": "Exodus 15:21",
+    "note": "Led Israel's women with timbrels after the Red Sea."
+  },
+  {
+    "id": "ws-420",
+    "tier": 4,
+    "quote": "The Lord gives strength to His people and blesses them with peace.",
+    "answer": "David",
+    "options": [
+      "David",
+      "Asaph",
+      "Moses",
+      "Solomon"
+    ],
+    "ref": "Psalm 29:11",
+    "note": "Closing blessing of a storm psalm."
+  },
+  {
+    "id": "ws-421",
+    "tier": 4,
+    "quote": "If the Lord is with us, why has all this happened to us?",
+    "answer": "Gideon",
+    "options": [
+      "Gideon",
+      "Samson",
+      "Jephthah",
+      "Barak"
+    ],
+    "ref": "Judges 6:13",
+    "note": "Questioning the angel at the winepress."
+  },
+  {
+    "id": "ws-422",
+    "tier": 4,
+    "quote": "We should go up and take possession of the land, for we can certainly do it.",
+    "answer": "Caleb",
+    "options": [
+      "Caleb",
+      "Joshua",
+      "Moses",
+      "Aaron"
+    ],
+    "ref": "Numbers 13:30",
+    "note": "Caleb's faithful minority report after spying Canaan."
+  },
+  {
+    "id": "ws-423",
+    "tier": 4,
+    "quote": "I pray that the Lord may open his eyes so that he may see.",
+    "answer": "Elisha",
+    "options": [
+      "Elisha",
+      "Elijah",
+      "Samuel",
+      "Nathan"
+    ],
+    "ref": "2 Kings 6:17",
+    "note": "Revealing fiery chariots surrounding the hill."
+  },
+  {
+    "id": "ws-424",
+    "tier": 4,
+    "quote": "My soul glorifies the Lord and my spirit rejoices in God my Savior.",
+    "answer": "Mary",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Hannah",
+      "Miriam"
+    ],
+    "ref": "Luke 1:46-47",
+    "note": "Opening of the Magnificat song of praise."
+  },
+  {
+    "id": "ws-425",
+    "tier": 4,
+    "quote": "How is it that the mother of my Lord should come to me?",
+    "answer": "Elizabeth",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Anna",
+      "Martha"
+    ],
+    "ref": "Luke 1:43",
+    "note": "Greeting Mary in the hill country of Judea."
+  },
+  {
+    "id": "ws-426",
+    "tier": 4,
+    "quote": "Sovereign Lord, as You have promised, You may now dismiss Your servant in peace.",
+    "answer": "Simeon",
+    "options": [
+      "Simeon",
+      "Zechariah",
+      "Joseph",
+      "Nicodemus"
+    ],
+    "ref": "Luke 2:29",
+    "note": "Holding the infant Jesus in the Temple courts."
+  },
+  {
+    "id": "ws-427",
+    "tier": 4,
+    "quote": "I have fought the good fight, I have finished the race.",
+    "answer": "Paul",
+    "options": [
+      "Paul",
+      "Peter",
+      "James",
+      "Jude"
+    ],
+    "ref": "2 Timothy 4:7",
+    "note": "Paul's poignant final reflection to Timothy."
+  },
+  {
+    "id": "ws-428",
+    "tier": 4,
+    "quote": "Faith without works is dead.",
+    "answer": "James",
+    "options": [
+      "James",
+      "Paul",
+      "Peter",
+      "John"
+    ],
+    "ref": "James 2:26",
+    "note": "Emphasizing active, living obedience."
+  },
+  {
+    "id": "ws-429",
+    "tier": 4,
+    "quote": "Beloved, let us love one another, for love comes from God.",
+    "answer": "John",
+    "options": [
+      "John",
+      "Paul",
+      "Peter",
+      "James"
+    ],
+    "ref": "1 John 4:7",
+    "note": "Signature exhortation of the Apostle of love."
+  },
+  {
+    "id": "ws-430",
+    "tier": 4,
+    "quote": "He is not here; He has risen, just as He said.",
+    "answer": "Angel of the Lord",
+    "options": [
+      "Angel of the Lord",
+      "Peter",
+      "Mary Magdalene",
+      "Thomas"
+    ],
+    "ref": "Matthew 28:6",
+    "note": "Proclaimed at the empty tomb."
+  },
+  {
+    "id": "ws-431",
+    "tier": 4,
+    "quote": "Not by might nor by power, but by My Spirit.",
+    "answer": "Zechariah",
+    "options": [
+      "Zechariah",
+      "Haggai",
+      "Ezra",
+      "Nehemiah"
+    ],
+    "ref": "Zechariah 4:6",
+    "note": "Word given to governor Zerubbabel."
+  },
+  {
+    "id": "ws-432",
+    "tier": 4,
+    "quote": "Consider it pure joy whenever you face trials of many kinds.",
+    "answer": "James",
+    "options": [
+      "James",
+      "Peter",
+      "Paul",
+      "John"
+    ],
+    "ref": "James 1:2",
+    "note": "Opening counsel of James' epistle."
+  },
+  {
+    "id": "ws-433",
+    "tier": 4,
+    "quote": "Be strong and very courageous.",
+    "answer": "God",
+    "options": [
+      "God",
+      "Moses",
+      "Joshua",
+      "David"
+    ],
+    "ref": "Joshua 1:7",
+    "note": "Encouraging Joshua before crossing the Jordan."
+  },
+  {
+    "id": "ws-434",
+    "tier": 4,
+    "quote": "I have hidden Your word in my heart that I might not sin against You.",
+    "answer": "Psalmist",
+    "options": [
+      "Psalmist",
+      "Solomon",
+      "Isaiah",
+      "Moses"
+    ],
+    "ref": "Psalm 119:11",
+    "note": "Verse inside the longest chapter of Scripture."
+  },
+  {
+    "id": "ws-435",
+    "tier": 4,
+    "quote": "Cast all your anxiety on Him because He cares for you.",
+    "answer": "Peter",
+    "options": [
+      "Peter",
+      "Paul",
+      "James",
+      "John"
+    ],
+    "ref": "1 Peter 5:7",
+    "note": "Comforting scattered believers under trial."
+  },
+  {
+    "id": "ws-436",
+    "tier": 4,
+    "quote": "Look, I am coming soon! My reward is with Me.",
+    "answer": "Jesus",
+    "options": [
+      "Jesus",
+      "John",
+      "Gabriel",
+      "Michael"
+    ],
+    "ref": "Revelation 22:12",
+    "note": "Promise near the closing lines of Revelation."
+  },
+  {
+    "id": "ws-137",
+    "tier": 1,
+    "quote": "The Lord is my shepherd; I shall not want.",
+    "answer": "David",
+    "options": [
+      "David",
+      "Solomon",
+      "Moses",
+      "Asaph"
+    ],
+    "ref": "Psalm 23:1",
+    "note": "Opening verse of Israel's best-known psalm of comfort."
+  }
 ]

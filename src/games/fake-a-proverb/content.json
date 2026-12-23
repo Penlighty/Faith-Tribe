@@ -197,6 +197,204 @@
       "translation": "KJV",
       "difficulty": "easy",
       "needsReview": true
+    },
+    {
+      "id": "prov_23",
+      "firstHalf": "Trust in the LORD with all thine heart; and lean not",
+      "realEnding": "unto thine own understanding.",
+      "reference": "Proverbs 3:5",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_24",
+      "firstHalf": "Train up a child in the way he should go: and when he is old,",
+      "realEnding": "he will not depart from it.",
+      "reference": "Proverbs 22:6",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_25",
+      "firstHalf": "A merry heart doeth good like a medicine: but a broken spirit",
+      "realEnding": "drieth the bones.",
+      "reference": "Proverbs 17:22",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_26",
+      "firstHalf": "The name of the LORD is a strong tower: the righteous runneth into it,",
+      "realEnding": "and is safe.",
+      "reference": "Proverbs 18:10",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_27",
+      "firstHalf": "The fear of the LORD is the beginning of knowledge: but fools",
+      "realEnding": "despise wisdom and instruction.",
+      "reference": "Proverbs 1:7",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_28",
+      "firstHalf": "A friend loveth at all times, and a brother is born",
+      "realEnding": "for adversity.",
+      "reference": "Proverbs 17:17",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_29",
+      "firstHalf": "Commit thy works unto the LORD, and thy thoughts",
+      "realEnding": "shall be established.",
+      "reference": "Proverbs 16:3",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_30",
+      "firstHalf": "A man's heart deviseth his way: but the LORD",
+      "realEnding": "directeth his steps.",
+      "reference": "Proverbs 16:9",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_31",
+      "firstHalf": "Where there is no vision, the people perish: but he that keepeth the law,",
+      "realEnding": "happy is he.",
+      "reference": "Proverbs 29:18",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_32",
+      "firstHalf": "Death and life are in the power of the tongue: and they that love it",
+      "realEnding": "shall eat the fruit thereof.",
+      "reference": "Proverbs 18:21",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_33",
+      "firstHalf": "Hope deferred maketh the heart sick: but when the desire cometh,",
+      "realEnding": "it is a tree of life.",
+      "reference": "Proverbs 13:12",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_34",
+      "firstHalf": "The wicked flee when no man pursueth: but the righteous are bold",
+      "realEnding": "as a lion.",
+      "reference": "Proverbs 28:1",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_35",
+      "firstHalf": "Even a child is known by his doings, whether his work be pure,",
+      "realEnding": "and whether it be right.",
+      "reference": "Proverbs 20:11",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_36",
+      "firstHalf": "He that is slow to anger is better than the mighty; and he that ruleth his spirit",
+      "realEnding": "than he that taketh a city.",
+      "reference": "Proverbs 16:32",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_37",
+      "firstHalf": "A good name is rather to be chosen than great riches, and loving favour",
+      "realEnding": "rather than silver and gold.",
+      "reference": "Proverbs 22:1",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_38",
+      "firstHalf": "Go to the ant, thou sluggard; consider her ways,",
+      "realEnding": "and be wise.",
+      "reference": "Proverbs 6:6",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_39",
+      "firstHalf": "Whoso findeth a wife findeth a good thing, and obtaineth favour",
+      "realEnding": "of the LORD.",
+      "reference": "Proverbs 18:22",
+      "translation": "KJV",
+      "difficulty": "easy",
+      "needsReview": false
+    },
+    {
+      "id": "prov_40",
+      "firstHalf": "Hatred stirreth up strifes: but love",
+      "realEnding": "covereth all sins.",
+      "reference": "Proverbs 10:12",
+      "translation": "KJV",
+      "difficulty": "medium",
+      "needsReview": false
+    },
+    {
+      "id": "prov_41",
+      "firstHalf": "Stolen waters are sweet, and bread eaten in secret",
+      "realEnding": "is pleasant.",
+      "reference": "Proverbs 9:17",
+      "translation": "KJV",
+      "difficulty": "hard",
+      "needsReview": false
+    },
+    {
+      "id": "prov_42",
+      "firstHalf": "As cold waters to a thirsty soul, so is good news",
+      "realEnding": "from a far country.",
+      "reference": "Proverbs 25:25",
+      "translation": "KJV",
+      "difficulty": "hard",
+      "needsReview": false
+    },
+    {
+      "id": "prov_43",
+      "firstHalf": "Open rebuke is better than",
+      "realEnding": "secret love.",
+      "reference": "Proverbs 27:5",
+      "translation": "KJV",
+      "difficulty": "hard",
+      "needsReview": false
+    },
+    {
+      "id": "prov_44",
+      "firstHalf": "He that hath pity upon the poor lendeth unto the LORD; and that which he hath given",
+      "realEnding": "will he pay him again.",
+      "reference": "Proverbs 19:17",
+      "translation": "KJV",
+      "difficulty": "hard",
+      "needsReview": false
     }
   ]
 }

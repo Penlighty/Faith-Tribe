@@ -178,5 +178,185 @@
     ],
     "targetScore": 750,
     "gridSize": 12
+  },
+  {
+    "level": 11,
+    "theme": "Beatitudes Blessings",
+    "scripture": "Matthew 5:3-10",
+    "clue": "Blessed are the meek, merciful, pure in heart, and peacemakers.",
+    "words": [
+      "BLESSED",
+      "MEEK",
+      "MERCY",
+      "PURE",
+      "PEACE",
+      "HUNGER",
+      "KINGDOM",
+      "COMFORT"
+    ],
+    "targetScore": 650,
+    "gridSize": 11
+  },
+  {
+    "level": 12,
+    "theme": "Names of God",
+    "scripture": "Exodus 3:14 & Psalm 23",
+    "clue": "Titles revealing the Lord's holiness, refuge, and faithfulness.",
+    "words": [
+      "SHALOM",
+      "ADONAI",
+      "ELOHIM",
+      "SHEPHERD",
+      "REDEEMER",
+      "CREATOR",
+      "FATHER",
+      "SAVIOR"
+    ],
+    "targetScore": 650,
+    "gridSize": 11
+  },
+  {
+    "level": 13,
+    "theme": "Tribes of Israel",
+    "scripture": "Genesis 49 & Revelation 7",
+    "clue": "The twelve sons of Jacob whose families formed the covenant nation.",
+    "words": [
+      "JUDAH",
+      "REUBEN",
+      "SIMEON",
+      "LEVI",
+      "JOSEPH",
+      "BENJAMIN",
+      "ASHER",
+      "DAN"
+    ],
+    "targetScore": 650,
+    "gridSize": 10
+  },
+  {
+    "level": 14,
+    "theme": "Books of the Law",
+    "scripture": "Luke 24:44",
+    "clue": "The Pentateuch and early foundational books of Scripture.",
+    "words": [
+      "GENESIS",
+      "EXODUS",
+      "NUMBERS",
+      "JOSHUA",
+      "JUDGES",
+      "RUTH",
+      "MOSES",
+      "SINAI"
+    ],
+    "targetScore": 650,
+    "gridSize": 11
+  },
+  {
+    "level": 15,
+    "theme": "Minor Prophets",
+    "scripture": "Hosea \u2013 Malachi",
+    "clue": "Faithful messengers who called Israel back to justice and mercy.",
+    "words": [
+      "HOSEA",
+      "JOEL",
+      "AMOS",
+      "JONAH",
+      "MICAH",
+      "NAHUM",
+      "HAGGAI",
+      "MALACHI"
+    ],
+    "targetScore": 700,
+    "gridSize": 11
+  },
+  {
+    "level": 16,
+    "theme": "Early Church Leaders",
+    "scripture": "Acts 6\u201315",
+    "clue": "Servants and missionaries who carried the Gospel across the nations.",
+    "words": [
+      "STEPHEN",
+      "PHILIP",
+      "BARNABAS",
+      "TIMOTHY",
+      "TITUS",
+      "SILAS",
+      "LYDIA",
+      "AQUILA"
+    ],
+    "targetScore": 700,
+    "gridSize": 11
+  },
+  {
+    "level": 17,
+    "theme": "Parables of the Kingdom",
+    "scripture": "Matthew 13 & Luke 15",
+    "clue": "Symbols from Jesus' teachings on growth, grace, and treasure.",
+    "words": [
+      "SOWER",
+      "MUSTARD",
+      "PEARL",
+      "TREASURE",
+      "VINEYARD",
+      "TALENTS",
+      "SHEEP",
+      "HARVEST"
+    ],
+    "targetScore": 700,
+    "gridSize": 11
+  },
+  {
+    "level": 18,
+    "theme": "Creation Days",
+    "scripture": "Genesis 1:1-31",
+    "clue": "All that God spoke into being and declared very good.",
+    "words": [
+      "LIGHT",
+      "WATERS",
+      "EARTH",
+      "STARS",
+      "OCEANS",
+      "TREES",
+      "BIRDS",
+      "REST"
+    ],
+    "targetScore": 650,
+    "gridSize": 10
+  },
+  {
+    "level": 19,
+    "theme": "Tabernacle Furnishings",
+    "scripture": "Exodus 25\u201330",
+    "clue": "Sacred objects crafted according to the pattern on Mount Sinai.",
+    "words": [
+      "ALTAR",
+      "ARK",
+      "VEIL",
+      "BASIN",
+      "LAMP",
+      "TABLE",
+      "INCENSE",
+      "EPHOD"
+    ],
+    "targetScore": 700,
+    "gridSize": 11
+  },
+  {
+    "level": 20,
+    "theme": "New Jerusalem",
+    "scripture": "Revelation 21\u201322",
+    "clue": "The eternal dwelling of God with His redeemed people.",
+    "words": [
+      "GATES",
+      "THRONE",
+      "CRYSTAL",
+      "PEARL",
+      "CROWN",
+      "GLORY",
+      "RIVER",
+      "ALPHA"
+    ],
+    "targetScore": 750,
+    "gridSize": 11
   }
 ]

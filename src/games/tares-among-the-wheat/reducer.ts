@@ -62,7 +62,7 @@ export function setupTares(
   } else {
     // Individuals mode: 1 tare for up to 8 players, 2 for 9+
     const count = players.length >= 9 ? 2 : 1;
-    const shuffled = [...players].sort(() => 0.5 - Math.random());
+    const shuffled = shuffle(players);
     shuffled.slice(0, count).forEach((p) => tareIds.push(p.id));
   }
 

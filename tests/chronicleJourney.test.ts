@@ -63,7 +63,9 @@ describe('365-Day Biblical Chronicle Curriculum Engine', () => {
       expect(day.questions.length).toBeGreaterThanOrEqual(10);
       day.questions.forEach((q) => {
         expect(q.prompt).toBeTruthy();
-        expect(q.speechText).toBeTruthy();
+        if (q.questionType !== 'four-signs') {
+          expect(q.speechText).toBeTruthy();
+        }
         expect(q.options.length).toBeGreaterThanOrEqual(2);
         expect(q.options).toContain(q.answer);
         expect(q.ref).toBeTruthy();
