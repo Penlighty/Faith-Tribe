@@ -4,7 +4,7 @@ android {
     namespace = "app.faithtribe.games"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "app.faithtribe.games"
+        applicationId "com.faithtribe.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

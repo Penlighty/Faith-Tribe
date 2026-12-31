@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'app.faithtribe.games',
+  appId: 'com.faithtribe.app',
   appName: 'Faith Tribe',
   webDir: 'dist',
   server: {
@@ -25,6 +25,10 @@ const config: CapacitorConfig = {
     StatusBar: {
       style: 'LIGHT',
       backgroundColor: '#2F5D3A',
+    },
+    FirebaseAuthentication: {
+      skipNativeAuth: true,
+      providers: ['google.com'],
     },
   },
 };

@@ -4,6 +4,7 @@ import {
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   signInWithPopup,
+  signInWithCredential,
   GoogleAuthProvider,
   signOut as fbSignOut,
   onAuthStateChanged,
@@ -11,6 +12,8 @@ import {
 } from 'firebase/auth';
 import { getApps, initializeApp, FirebaseApp } from 'firebase/app';
 import { getDatabase, ref, get, set, update, Database } from 'firebase/database';
+import { FirebaseAuthentication } from '@capacitor-firebase/authentication';
+import { isNativePlatform } from '../services/nativeAndroid';
 import { UserProfile, UserStats, AuthContextType } from './types';
 
 const AuthContext = createContext<AuthContextType | null>(null);
@@ -326,6 +329,20 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           'Firebase Authentication is unavailable. Please ensure VITE_FIREBASE_API_KEY is configured in your Vercel Project Environment Variables.'
         );
       }
+      if (isNativePlatform()) {
+        const result = await FirebaseAuthentication.signInWithGoogle({
+          skipNativeAuth: true,
+        });
+        const idToken = result.credential?.idToken;
+        if (!idToken) {
+          throw new Error('Google Sign-In did not return an ID token.');
+        }
+        const credential = GoogleAuthProvider.credential(idToken);
+        const cred = await signInWithCredential(auth, credential);
+        await syncProfileFromDb(cred.user);
+        return { success: true };
+      }
+
       const provider = new GoogleAuthProvider();
       provider.setCustomParameters({ prompt: 'select_account' });
       const cred = await signInWithPopup(auth, provider);
@@ -367,6 +384,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       const auth = getAuthInstance();
       if (auth) {
         await fbSignOut(auth);
+      }
+      if (isNativePlatform()) {
+        await FirebaseAuthentication.signOut();
       }
     } finally {
       saveProfileLocally(null);
