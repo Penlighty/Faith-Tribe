@@ -22,6 +22,14 @@ allprojects {
         google()
         mavenCentral()
     }
+    configurations.all {
+        resolutionStrategy {
+            force 'com.google.android.gms:play-services-auth:22.0.0'
+            force 'androidx.credentials:credentials:1.6.0'
+            force 'androidx.credentials:credentials-play-services-auth:1.6.0'
+            force 'com.google.android.libraries.identity.googleid:googleid:1.2.1'
+        }
+    }
 }
 
 task clean(type: Delete) {
